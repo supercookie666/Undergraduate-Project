@@ -1,0 +1,2 @@
+epoch,cars_ap,cars_ap50,cars_ap75,coco_ap,coco_ap50,coco_ap75,minilvis_ap,minilvis_ap50,minilvis_ap75
+20,0.896,0.93,0.926,0.008,0.012,0.008,0.005,0.007,0.004

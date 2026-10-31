@@ -1,0 +1,2 @@
+role,epoch,cars_ap,cars_ap50,cars_ap75,coco_ap,coco_ap50,coco_ap75,minilvis_ap,minilvis_ap50,minilvis_ap75,harmonic_ap50
+best_cars,19,0.703,0.738,0.733,0.067,0.108,0.069,0.026,0.043,0.025,0.08857373236160646

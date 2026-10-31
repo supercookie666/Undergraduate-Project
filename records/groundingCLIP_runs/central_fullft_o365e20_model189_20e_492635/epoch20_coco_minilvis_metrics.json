@@ -1,0 +1,12 @@
+{
+  "epoch": 20,
+  "cars_ap": 0.896,
+  "cars_ap50": 0.93,
+  "cars_ap75": 0.926,
+  "coco_ap": 0.008,
+  "coco_ap50": 0.012,
+  "coco_ap75": 0.008,
+  "minilvis_ap": 0.005,
+  "minilvis_ap50": 0.007,
+  "minilvis_ap75": 0.004
+}

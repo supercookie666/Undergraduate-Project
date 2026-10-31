@@ -1,0 +1,159 @@
+{
+  "method": "Central-OSP-GC-v2",
+  "selection_rule": "Cars validation AP only",
+  "zero_shot": {
+    "cars": {
+      "AP": 0.019,
+      "AP50": 0.02,
+      "AP75": 0.02
+    },
+    "coco": {
+      "AP": 0.487,
+      "AP50": 0.647,
+      "AP75": 0.536
+    },
+    "minilvis": {
+      "AP": 0.254,
+      "AP50": 0.315,
+      "AP75": 0.27
+    }
+  },
+  "cars_curve": [
+    {
+      "epoch": 1,
+      "cars_ap": 0.12,
+      "cars_ap50": 0.126,
+      "cars_ap75": 0.124
+    },
+    {
+      "epoch": 2,
+      "cars_ap": 0.182,
+      "cars_ap50": 0.194,
+      "cars_ap75": 0.193
+    },
+    {
+      "epoch": 3,
+      "cars_ap": 0.203,
+      "cars_ap50": 0.219,
+      "cars_ap75": 0.214
+    },
+    {
+      "epoch": 4,
+      "cars_ap": 0.246,
+      "cars_ap50": 0.263,
+      "cars_ap75": 0.259
+    },
+    {
+      "epoch": 5,
+      "cars_ap": 0.279,
+      "cars_ap50": 0.297,
+      "cars_ap75": 0.294
+    },
+    {
+      "epoch": 6,
+      "cars_ap": 0.314,
+      "cars_ap50": 0.341,
+      "cars_ap75": 0.338
+    },
+    {
+      "epoch": 7,
+      "cars_ap": 0.339,
+      "cars_ap50": 0.364,
+      "cars_ap75": 0.36
+    },
+    {
+      "epoch": 8,
+      "cars_ap": 0.386,
+      "cars_ap50": 0.416,
+      "cars_ap75": 0.406
+    },
+    {
+      "epoch": 9,
+      "cars_ap": 0.438,
+      "cars_ap50": 0.467,
+      "cars_ap75": 0.463
+    },
+    {
+      "epoch": 10,
+      "cars_ap": 0.491,
+      "cars_ap50": 0.526,
+      "cars_ap75": 0.52
+    },
+    {
+      "epoch": 11,
+      "cars_ap": 0.528,
+      "cars_ap50": 0.565,
+      "cars_ap75": 0.556
+    },
+    {
+      "epoch": 12,
+      "cars_ap": 0.569,
+      "cars_ap50": 0.608,
+      "cars_ap75": 0.597
+    },
+    {
+      "epoch": 13,
+      "cars_ap": 0.603,
+      "cars_ap50": 0.641,
+      "cars_ap75": 0.633
+    },
+    {
+      "epoch": 14,
+      "cars_ap": 0.609,
+      "cars_ap50": 0.652,
+      "cars_ap75": 0.639
+    },
+    {
+      "epoch": 15,
+      "cars_ap": 0.658,
+      "cars_ap50": 0.699,
+      "cars_ap75": 0.691
+    },
+    {
+      "epoch": 16,
+      "cars_ap": 0.694,
+      "cars_ap50": 0.73,
+      "cars_ap75": 0.724
+    },
+    {
+      "epoch": 17,
+      "cars_ap": 0.695,
+      "cars_ap50": 0.731,
+      "cars_ap75": 0.725
+    },
+    {
+      "epoch": 18,
+      "cars_ap": 0.693,
+      "cars_ap50": 0.73,
+      "cars_ap75": 0.725
+    },
+    {
+      "epoch": 19,
+      "cars_ap": 0.703,
+      "cars_ap50": 0.738,
+      "cars_ap75": 0.733
+    },
+    {
+      "epoch": 20,
+      "cars_ap": 0.699,
+      "cars_ap50": 0.736,
+      "cars_ap75": 0.728
+    }
+  ],
+  "checkpoints": [
+    {
+      "role": "best_cars",
+      "epoch": 19,
+      "cars_ap": 0.703,
+      "cars_ap50": 0.738,
+      "cars_ap75": 0.733,
+      "coco_ap": 0.067,
+      "coco_ap50": 0.108,
+      "coco_ap75": 0.069,
+      "minilvis_ap": 0.026,
+      "minilvis_ap50": 0.043,
+      "minilvis_ap75": 0.025,
+      "harmonic_ap50": 0.08857373236160646
+    }
+  ]
+}

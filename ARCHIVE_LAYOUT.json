@@ -1,0 +1,15 @@
+{
+  "paths": {
+    "framework": "Research orchestration and experiments",
+    "vendor/yoloe": "Pinned YOLOE dependency where applicable",
+    "yolov9": "YOLOv9 research checkout where applicable",
+    "groundingCLIP": "GD-family central study where applicable",
+    "records": "Historical compact records and code/config snapshots",
+    "data_manifests": "Dataset partitions/configuration metadata; raw data excluded",
+    "analysis/object_size": "Shared size/difficulty analysis tools",
+    "config/paths.example.sh": "User-overridable storage/environment mapping",
+    "RESEARCH_MANIFEST.json": "Per-file role, source template and before/after hashes",
+    "FILE_INDEX.csv": "Searchable file catalogue"
+  },
+  "historical_outputs": "Scripts/config snapshots embedded in run directories remain next to their record context, not promoted to current default entry points."
+}
