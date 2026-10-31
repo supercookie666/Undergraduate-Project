@@ -1,0 +1,53 @@
+{
+  "repository": "Undergraduate-Project",
+  "organization_date": "2026-11-01",
+  "readme_status": "Deferred by owner",
+  "research_branches": [
+    {
+      "branch": "codex/yolov9-size-domain",
+      "topics": [
+        3,
+        4
+      ],
+      "url": "https://github.com/supercookie666/Undergraduate-Project/tree/codex/yolov9-size-domain"
+    },
+    {
+      "branch": "codex/yoloe-federated-adaptation",
+      "topics": [
+        4,
+        5,
+        6
+      ],
+      "url": "https://github.com/supercookie666/Undergraduate-Project/tree/codex/yoloe-federated-adaptation"
+    },
+    {
+      "branch": "codex/yoloe-ovod-forgetting",
+      "topics": [
+        7,
+        8
+      ],
+      "url": "https://github.com/supercookie666/Undergraduate-Project/tree/codex/yoloe-ovod-forgetting"
+    },
+    {
+      "branch": "codex/groundingclip-central",
+      "topics": [
+        9
+      ],
+      "url": "https://github.com/supercookie666/Undergraduate-Project/tree/codex/groundingclip-central"
+    }
+  ],
+  "excluded_topics": [
+    1,
+    2
+  ],
+  "entry_metadata": [
+    "RESEARCH_MANIFEST.json",
+    "FILE_INDEX.csv",
+    "ARCHIVE_LAYOUT.json",
+    "ARCHIVE_PROVENANCE.json",
+    "PUBLICATION_CHECKS.json"
+  ],
+  "scope": "Four independent research snapshots sharing this catalogue commit; not feature branches intended to merge into a single training pipeline.",
+  "privacy": "No original personal account configuration, raw training data, model checkpoints or installed environments are bundled.",
+  "validation_limit": "Static syntax, privacy-pattern, content-hash and non-string AST structure checks; not a GPU training or dependency-installation test."
+}
