@@ -1,0 +1,28 @@
+{
+  "dataset_name": "kitti",
+  "dataset_root": "${WORK_ROOT}/KITTI/KITTI",
+  "split": "train",
+  "split_file": "${WORK_ROOT}/KITTI/KITTI/ImageSets/Main/train.txt",
+  "size_mode": "relative",
+  "small_threshold": 0.01,
+  "medium_threshold": 0.05,
+  "dominant_min_ratio": 0.5,
+  "num_requested_images": 5984,
+  "num_valid_images": 5984,
+  "num_missing_xml": 0,
+  "num_parse_errors": 0,
+  "num_total_objects": 31625,
+  "avg_objects_per_image": 5.2849264705882355,
+  "median_objects_per_image": 4.0,
+  "small_object_ratio": 0.5658498023715415,
+  "medium_object_ratio": 0.29432411067193676,
+  "large_object_ratio": 0.13982608695652174,
+  "dominant_size_distribution": {
+    "small": 3622,
+    "mixed": 1215,
+    "medium": 1003,
+    "large": 144
+  },
+  "missing_xml_examples": [],
+  "parse_error_examples": []
+}

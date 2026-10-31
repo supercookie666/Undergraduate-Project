@@ -1,0 +1,27 @@
+#!/bin/bash
+#SBATCH --ntasks-per-node=1
+
+set -euo pipefail
+
+if [ "$#" -lt 1 ]; then
+    echo "Usage: client_train.sb <executor_script> [args...]"
+    exit 1
+fi
+
+executor_script="$1"
+shift
+
+echo "============================================================"
+echo "YOLOE FL Client Job"
+echo "Job ID:       ${SLURM_JOB_ID:-N/A}"
+echo "Node:         $(hostname)"
+echo "Executor:     ${executor_script}"
+echo "Arguments:    $*"
+echo "Started at:   $(date)"
+echo "============================================================"
+
+bash "${executor_script}" "$@"
+
+echo "============================================================"
+echo "Client job completed at $(date)"
+echo "============================================================"

@@ -1,0 +1,49 @@
+{
+  "algorithm": "fedavg",
+  "client_sizes": [
+    1496,
+    1496,
+    1496,
+    1496
+  ],
+  "client_weight_mode": "examples",
+  "clients": [
+    {
+      "checkpoint": "${YOLOE_FRAMEWORK_ROOT}/experiments/kitti_fedavg_full_4C_6R_20260514172729/client_outputs/kitti_fedavg_full_4C_6R_20260514172729/r5_c1/weights/last.pt",
+      "client_id": 1,
+      "local_steps": 374,
+      "sample_count": 1496,
+      "upload_artifact_bytes": 87612787,
+      "upload_artifact_mb": 83.55406475067139
+    },
+    {
+      "checkpoint": "${YOLOE_FRAMEWORK_ROOT}/experiments/kitti_fedavg_full_4C_6R_20260514172729/client_outputs/kitti_fedavg_full_4C_6R_20260514172729/r5_c2/weights/last.pt",
+      "client_id": 2,
+      "local_steps": 374,
+      "sample_count": 1496,
+      "upload_artifact_bytes": 87612787,
+      "upload_artifact_mb": 83.55406475067139
+    },
+    {
+      "checkpoint": "${YOLOE_FRAMEWORK_ROOT}/experiments/kitti_fedavg_full_4C_6R_20260514172729/client_outputs/kitti_fedavg_full_4C_6R_20260514172729/r5_c3/weights/last.pt",
+      "client_id": 3,
+      "local_steps": 374,
+      "sample_count": 1496,
+      "upload_artifact_bytes": 87612787,
+      "upload_artifact_mb": 83.55406475067139
+    },
+    {
+      "checkpoint": "${YOLOE_FRAMEWORK_ROOT}/experiments/kitti_fedavg_full_4C_6R_20260514172729/client_outputs/kitti_fedavg_full_4C_6R_20260514172729/r5_c4/weights/last.pt",
+      "client_id": 4,
+      "local_steps": 374,
+      "sample_count": 1496,
+      "upload_artifact_bytes": 87612787,
+      "upload_artifact_mb": 83.55406475067139
+    }
+  ],
+  "expected_clients": 4,
+  "round": 5,
+  "transfer_bytes": 350451148,
+  "transfer_mb": 334.21625900268555,
+  "update_mode": "full"
+}

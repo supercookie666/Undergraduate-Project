@@ -1,0 +1,12 @@
+train: ${WORK_ROOT}/bdd100k_yolov9/images/train
+val: ${WORK_ROOT}/bdd100k_yolov9/images/val
+
+names:
+  0: person
+  1: car
+  2: truck
+  3: rider
+  4: motorcycle
+  5: bicycle
+  6: bus
+  7: train

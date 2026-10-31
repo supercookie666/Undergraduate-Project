@@ -1,0 +1,28 @@
+{
+  "dataset_name": "kitti_5cla_all",
+  "dataset_root": "${WORK_ROOT}/KITTI/KITTI_5cla",
+  "split": "all",
+  "split_file": "${WORK_ROOT}/KITTI/KITTI_5cla/ImageSets/Main/all.txt",
+  "size_mode": "relative",
+  "small_threshold": 0.01,
+  "medium_threshold": 0.05,
+  "dominant_min_ratio": 0.5,
+  "num_requested_images": 7481,
+  "num_valid_images": 7481,
+  "num_missing_xml": 0,
+  "num_parse_errors": 0,
+  "num_total_objects": 39597,
+  "avg_objects_per_image": 5.2930089560219225,
+  "median_objects_per_image": 4.0,
+  "small_object_ratio": 0.5646892441346567,
+  "medium_object_ratio": 0.29583049220900576,
+  "large_object_ratio": 0.1394802636563376,
+  "dominant_size_distribution": {
+    "small": 4525,
+    "mixed": 1500,
+    "medium": 1264,
+    "large": 192
+  },
+  "missing_xml_examples": [],
+  "parse_error_examples": []
+}

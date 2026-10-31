@@ -1,0 +1,22 @@
+{
+  "mode": "trained",
+  "checkpoint": "${WORK_ROOT}/yoloe_ms_car_pe_fl/yoloe_ms_car_pe_30e_v1/client_outputs/r1_c3/weights/last.pt",
+  "data": "${WORK_ROOT}/yoloe_multisource_car/bdd.yaml",
+  "class_names": [
+    "car"
+  ],
+  "precision": 0.742151179797796,
+  "recall": 0.5689061824470385,
+  "mAP50": 0.5962110903515971,
+  "mAP50-95": 0.3472971337263358,
+  "speed_ms_per_image": {
+    "preprocess": 0.05295064432079595,
+    "inference": 1.3859813410141206,
+    "loss": 0.00033033080044786667,
+    "postprocess": 0.3663830631991764
+  },
+  "baseline_mAP50": 0.6065453304203301,
+  "baseline_mAP50-95": 0.3464317168163659,
+  "delta_mAP50": -0.010334240068732958,
+  "delta_mAP50-95": 0.000865416909969885
+}

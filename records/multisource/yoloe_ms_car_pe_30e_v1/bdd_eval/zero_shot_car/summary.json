@@ -1,0 +1,18 @@
+{
+  "mode": "zero-shot",
+  "checkpoint": "${YOLOE_REPO}/yoloe-v8l-seg-det.pt",
+  "data": "${WORK_ROOT}/yoloe_multisource_car/bdd.yaml",
+  "class_names": [
+    "car"
+  ],
+  "precision": 0.745989762477071,
+  "recall": 0.523833335732214,
+  "mAP50": 0.6065453304203301,
+  "mAP50-95": 0.3464317168163659,
+  "speed_ms_per_image": {
+    "preprocess": 0.05220664050833904,
+    "inference": 1.3871754290441816,
+    "loss": 0.0003064345297771699,
+    "postprocess": 0.328849821137856
+  }
+}

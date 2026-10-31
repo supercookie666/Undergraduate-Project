@@ -1,0 +1,52 @@
+{
+  "protocol": "multi-source federated domain generalization, car-only",
+  "seed": 114160,
+  "train_images_per_client": 2372,
+  "val_images_per_client": 500,
+  "target_used_for_training": false,
+  "domains": {
+    "city": {
+      "train": {
+        "images": 2372,
+        "car_boxes": 21733,
+        "background_images": 102
+      },
+      "val": {
+        "images": 500,
+        "car_boxes": 4639,
+        "background_images": 26
+      }
+    },
+    "kitti": {
+      "train": {
+        "images": 2372,
+        "car_boxes": 9836,
+        "background_images": 215
+      },
+      "val": {
+        "images": 500,
+        "car_boxes": 2269,
+        "background_images": 42
+      }
+    },
+    "sim10k": {
+      "train": {
+        "images": 2372,
+        "car_boxes": 13622,
+        "background_images": 7
+      },
+      "val": {
+        "images": 500,
+        "car_boxes": 2835,
+        "background_images": 0
+      }
+    },
+    "bdd": {
+      "val": {
+        "images": 5258,
+        "car_boxes": 57825,
+        "background_images": 52
+      }
+    }
+  }
+}

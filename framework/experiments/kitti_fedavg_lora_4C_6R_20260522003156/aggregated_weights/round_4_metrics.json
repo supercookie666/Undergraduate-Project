@@ -1,0 +1,49 @@
+{
+  "algorithm": "fedavg",
+  "client_sizes": [
+    1496,
+    1496,
+    1496,
+    1496
+  ],
+  "client_weight_mode": "examples",
+  "clients": [
+    {
+      "checkpoint": "${YOLOE_FRAMEWORK_ROOT}/experiments/kitti_fedavg_lora_4C_6R_20260522003156/client_outputs/kitti_fedavg_lora_4C_6R_20260522003156/r4_c1/weights/lora_adapter.pt",
+      "client_id": 1,
+      "local_steps": 374,
+      "sample_count": 1496,
+      "upload_artifact_bytes": 15930,
+      "upload_artifact_mb": 0.015192031860351562
+    },
+    {
+      "checkpoint": "${YOLOE_FRAMEWORK_ROOT}/experiments/kitti_fedavg_lora_4C_6R_20260522003156/client_outputs/kitti_fedavg_lora_4C_6R_20260522003156/r4_c2/weights/lora_adapter.pt",
+      "client_id": 2,
+      "local_steps": 374,
+      "sample_count": 1496,
+      "upload_artifact_bytes": 15930,
+      "upload_artifact_mb": 0.015192031860351562
+    },
+    {
+      "checkpoint": "${YOLOE_FRAMEWORK_ROOT}/experiments/kitti_fedavg_lora_4C_6R_20260522003156/client_outputs/kitti_fedavg_lora_4C_6R_20260522003156/r4_c3/weights/lora_adapter.pt",
+      "client_id": 3,
+      "local_steps": 374,
+      "sample_count": 1496,
+      "upload_artifact_bytes": 15930,
+      "upload_artifact_mb": 0.015192031860351562
+    },
+    {
+      "checkpoint": "${YOLOE_FRAMEWORK_ROOT}/experiments/kitti_fedavg_lora_4C_6R_20260522003156/client_outputs/kitti_fedavg_lora_4C_6R_20260522003156/r4_c4/weights/lora_adapter.pt",
+      "client_id": 4,
+      "local_steps": 374,
+      "sample_count": 1496,
+      "upload_artifact_bytes": 15930,
+      "upload_artifact_mb": 0.015192031860351562
+    }
+  ],
+  "expected_clients": 4,
+  "round": 4,
+  "transfer_bytes": 63720,
+  "transfer_mb": 0.06076812744140625,
+  "update_mode": "lora"
+}

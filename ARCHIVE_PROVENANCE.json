@@ -1,0 +1,51 @@
+{
+  "source": "Owner-authorized Nano4 research archive; private account names and credentials removed.",
+  "scope": "yoloe-federated-adaptation",
+  "included_topics": [
+    4,
+    5,
+    6
+  ],
+  "excluded_topics": [
+    1,
+    2
+  ],
+  "dependency_exception": "The C2B study retains its required fed_aggregate.py helper, not the excluded standalone early FL study.",
+  "upstream_sources": [
+    {
+      "name": "YOLOE",
+      "url": "https://github.com/THU-MIG/yoloe",
+      "revision": "40cd606cabdbe2b566d6f14a6b162c89206e9a1b"
+    },
+    {
+      "name": "YOLOv9",
+      "url": "https://github.com/WongKinYiu/yolov9",
+      "research_checkout_revision": "1b51f4c5c73fc06a59c79ea9844d9a47d6a177b0"
+    },
+    {
+      "name": "GroundingCLIP",
+      "url": "https://github.com/ccuvislab/groundingCLIP",
+      "reported_revision": "55f2ab0"
+    },
+    {
+      "name": "MMDetection",
+      "url": "https://github.com/open-mmlab/mmdetection",
+      "release": "v3.3.0"
+    }
+  ],
+  "attribution": "Upstream code and public copyright notices are not claimed as original student contributions. Existing licenses are preserved; this archive does not impose a new blanket license on the laboratory fork.",
+  "readmes": "New branch READMEs are deferred by the owner. Existing upstream/historical documents may describe obsolete recipes; refer to experiment-specific configurations and manifests.",
+  "runtime": "Source config/paths.example.sh before invoking scripts. scripts/submit_job.sh forwards user-supplied Slurm allocation. Storage and environment paths are examples, not installed dependencies.",
+  "excluded_artifacts": [
+    "training images",
+    "full annotation payloads",
+    "model checkpoints",
+    "container images",
+    "installed environments",
+    "credentials",
+    "W&B caches",
+    "large per-box predictions"
+  ],
+  "records": "Historical numerical results are retained; identifiers and paths may be sanitized. Stored original hashes describe the private source, published hashes describe the release copy.",
+  "reproduction_limit": "Static publication validation only. No fresh GPU experiment, model-score confirmation, or complete environment build has been performed."
+}

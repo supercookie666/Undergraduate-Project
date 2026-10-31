@@ -1,0 +1,10 @@
+path: ${YOLOE_FRAMEWORK_ROOT}/federated_data/kitti_4
+train: images/c2
+val: images/val
+
+names:
+  0: car
+  1: person
+  2: rider
+  3: truck
+  4: train
