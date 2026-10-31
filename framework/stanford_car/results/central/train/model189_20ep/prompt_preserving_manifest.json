@@ -1,0 +1,1734 @@
+{
+  "aliases": [
+    "AM General Hummer SUV",
+    "Acura Integra Type R",
+    "Acura RL Sedan",
+    "Acura TL Sedan",
+    "Acura TL Type-S",
+    "Acura TSX Sedan",
+    "Acura ZDX Hatchback",
+    "Aston Martin V8 Vantage Convertible",
+    "Aston Martin V8 Vantage Coupe",
+    "Aston Martin Virage Convertible",
+    "Aston Martin Virage Coupe",
+    "Audi 100 Sedan",
+    "Audi 100 Wagon",
+    "Audi A5 Coupe",
+    "Audi R8 Coupe",
+    "Audi RS 4 Convertible",
+    "Audi S4 Sedan",
+    "Audi S5 Convertible",
+    "Audi S5 Coupe",
+    "Audi S6 Sedan",
+    "Audi TT Hatchback",
+    "Audi TT RS Coupe",
+    "Audi TTS Coupe",
+    "Audi V8 Sedan",
+    "BMW 1 Series Convertible",
+    "BMW 1 Series Coupe",
+    "BMW 3 Series Sedan",
+    "BMW 3 Series Wagon",
+    "BMW 6 Series Convertible",
+    "BMW ActiveHybrid 5 Sedan",
+    "BMW M3 Coupe",
+    "BMW M5 Sedan",
+    "BMW M6 Convertible",
+    "BMW X3 SUV",
+    "BMW X5 SUV",
+    "BMW X6 SUV",
+    "BMW Z4 Convertible",
+    "Bentley Arnage Sedan",
+    "Bentley Continental Flying Spur Sedan",
+    "Bentley Continental GT Coupe",
+    "Bentley Continental Supersports Conv. Convertible",
+    "Bentley Mulsanne Sedan",
+    "Bugatti Veyron 16.4 Convertible",
+    "Bugatti Veyron 16.4 Coupe",
+    "Buick Enclave SUV",
+    "Buick Rainier SUV",
+    "Buick Regal GS",
+    "Buick Verano Sedan",
+    "Cadillac CTS-V Sedan",
+    "Cadillac Escalade EXT Crew Cab",
+    "Cadillac SRX SUV",
+    "Chevrolet Avalanche Crew Cab",
+    "Chevrolet Camaro Convertible",
+    "Chevrolet Cobalt SS",
+    "Chevrolet Corvette Convertible",
+    "Chevrolet Corvette Ron Fellows Edition Z06",
+    "Chevrolet Corvette ZR1",
+    "Chevrolet Express Cargo Van",
+    "Chevrolet Express Van",
+    "Chevrolet HHR SS",
+    "Chevrolet Impala Sedan",
+    "Chevrolet Malibu Hybrid Sedan",
+    "Chevrolet Malibu Sedan",
+    "Chevrolet Monte Carlo Coupe",
+    "Chevrolet Silverado 1500 Classic Extended Cab",
+    "Chevrolet Silverado 1500 Extended Cab",
+    "Chevrolet Silverado 1500 Hybrid Crew Cab",
+    "Chevrolet Silverado 1500 Regular Cab",
+    "Chevrolet Silverado 2500HD Regular Cab",
+    "Chevrolet Sonic Sedan",
+    "Chevrolet Tahoe Hybrid SUV",
+    "Chevrolet TrailBlazer SS",
+    "Chevrolet Traverse SUV",
+    "Chrysler 300 SRT-8",
+    "Chrysler Aspen SUV",
+    "Chrysler Crossfire Convertible",
+    "Chrysler PT Cruiser Convertible",
+    "Chrysler Sebring Convertible",
+    "Chrysler Town and Country Minivan",
+    "Daewoo Nubira Wagon",
+    "Dodge Caliber Wagon",
+    "Dodge Caravan Minivan",
+    "Dodge Challenger SRT8",
+    "Dodge Charger SRT-8",
+    "Dodge Charger Sedan",
+    "Dodge Dakota Club Cab",
+    "Dodge Dakota Crew Cab",
+    "Dodge Durango SUV",
+    "Dodge Journey SUV",
+    "Dodge Magnum Wagon",
+    "Dodge Ram Pickup 3500 Crew Cab",
+    "Dodge Ram Pickup 3500 Quad Cab",
+    "Dodge Sprinter Cargo Van",
+    "Eagle Talon Hatchback",
+    "FIAT 500 Abarth",
+    "FIAT 500 Convertible",
+    "Ferrari 458 Italia Convertible",
+    "Ferrari 458 Italia Coupe",
+    "Ferrari California Convertible",
+    "Ferrari FF Coupe",
+    "Fisker Karma Sedan",
+    "Ford E-Series Wagon Van",
+    "Ford Edge SUV",
+    "Ford Expedition EL SUV",
+    "Ford F-150 Regular Cab",
+    "Ford F-450 Super Duty Crew Cab",
+    "Ford Fiesta Sedan",
+    "Ford Focus Sedan",
+    "Ford Freestar Minivan",
+    "Ford GT Coupe",
+    "Ford Mustang Convertible",
+    "Ford Ranger SuperCab",
+    "GMC Acadia SUV",
+    "GMC Canyon Extended Cab",
+    "GMC Savana Van",
+    "GMC Terrain SUV",
+    "GMC Yukon Hybrid SUV",
+    "Geo Metro Convertible",
+    "HUMMER H2 SUT Crew Cab",
+    "HUMMER H3T Crew Cab",
+    "Honda Accord Coupe",
+    "Honda Accord Sedan",
+    "Honda Odyssey Minivan",
+    "Hyundai Accent Sedan",
+    "Hyundai Azera Sedan",
+    "Hyundai Elantra Sedan",
+    "Hyundai Elantra Touring Hatchback",
+    "Hyundai Genesis Sedan",
+    "Hyundai Santa Fe SUV",
+    "Hyundai Sonata Hybrid Sedan",
+    "Hyundai Sonata Sedan",
+    "Hyundai Tucson SUV",
+    "Hyundai Veloster Hatchback",
+    "Hyundai Veracruz SUV",
+    "Infiniti G Coupe IPL",
+    "Infiniti QX56 SUV",
+    "Isuzu Ascender SUV",
+    "Jaguar XK XKR",
+    "Jeep Compass SUV",
+    "Jeep Grand Cherokee SUV",
+    "Jeep Liberty SUV",
+    "Jeep Patriot SUV",
+    "Jeep Wrangler SUV",
+    "Lamborghini Aventador Coupe",
+    "Lamborghini Diablo Coupe",
+    "Lamborghini Gallardo LP 570-4 Superleggera",
+    "Lamborghini Reventon Coupe",
+    "Land Rover LR2 SUV",
+    "Land Rover Range Rover SUV",
+    "Lincoln Town Car Sedan",
+    "MINI Cooper Roadster Convertible",
+    "Maybach Landaulet Convertible",
+    "Mazda Tribute SUV",
+    "McLaren MP4-12C Coupe",
+    "Mercedes-Benz 300-Class Convertible",
+    "Mercedes-Benz C-Class Sedan",
+    "Mercedes-Benz E-Class Sedan",
+    "Mercedes-Benz S-Class Sedan",
+    "Mercedes-Benz SL-Class Coupe",
+    "Mercedes-Benz Sprinter Van",
+    "Mitsubishi Lancer Sedan",
+    "Nissan 240SX Coupe",
+    "Nissan Juke Hatchback",
+    "Nissan Leaf Hatchback",
+    "Nissan NV Passenger Van",
+    "Plymouth Neon Coupe",
+    "Porsche Panamera Sedan",
+    "Ram C",
+    "V Cargo Van Minivan",
+    "Rolls-Royce Ghost Sedan",
+    "Rolls-Royce Phantom Drophead Coupe Convertible",
+    "Rolls-Royce Phantom Sedan",
+    "Scion xD Hatchback",
+    "Spyker C8 Convertible",
+    "Spyker C8 Coupe",
+    "Suzuki Aerio Sedan",
+    "Suzuki Kizashi Sedan",
+    "Suzuki SX4 Hatchback",
+    "Suzuki SX4 Sedan",
+    "Tesla Model S Sedan",
+    "Toyota 4Runner SUV",
+    "Toyota Camry Sedan",
+    "Toyota Corolla Sedan",
+    "Toyota Sequoia SUV",
+    "Volkswagen Beetle Hatchback",
+    "Volkswagen Golf Hatchback",
+    "Volvo 240 Sedan",
+    "Volvo C30 Hatchback",
+    "Volvo XC90 SUV",
+    "smart fortwo Convertible"
+  ],
+  "best_checkpoint": {
+    "head": {
+      "class": "ultralytics.nn.modules.head.YOLOEDetect",
+      "cv3_out_channels": [
+        512,
+        512,
+        512
+      ],
+      "embed": 512,
+      "has_lrpc": false,
+      "is_fused": false,
+      "nc": 189,
+      "parameter_shapes": {
+        "cv2.0.0.bn.bias": [
+          64
+        ],
+        "cv2.0.0.bn.weight": [
+          64
+        ],
+        "cv2.0.0.conv.weight": [
+          64,
+          256,
+          3,
+          3
+        ],
+        "cv2.0.1.bn.bias": [
+          64
+        ],
+        "cv2.0.1.bn.weight": [
+          64
+        ],
+        "cv2.0.1.conv.weight": [
+          64,
+          64,
+          3,
+          3
+        ],
+        "cv2.0.2.bias": [
+          64
+        ],
+        "cv2.0.2.weight": [
+          64,
+          64,
+          1,
+          1
+        ],
+        "cv2.1.0.bn.bias": [
+          64
+        ],
+        "cv2.1.0.bn.weight": [
+          64
+        ],
+        "cv2.1.0.conv.weight": [
+          64,
+          512,
+          3,
+          3
+        ],
+        "cv2.1.1.bn.bias": [
+          64
+        ],
+        "cv2.1.1.bn.weight": [
+          64
+        ],
+        "cv2.1.1.conv.weight": [
+          64,
+          64,
+          3,
+          3
+        ],
+        "cv2.1.2.bias": [
+          64
+        ],
+        "cv2.1.2.weight": [
+          64,
+          64,
+          1,
+          1
+        ],
+        "cv2.2.0.bn.bias": [
+          64
+        ],
+        "cv2.2.0.bn.weight": [
+          64
+        ],
+        "cv2.2.0.conv.weight": [
+          64,
+          512,
+          3,
+          3
+        ],
+        "cv2.2.1.bn.bias": [
+          64
+        ],
+        "cv2.2.1.bn.weight": [
+          64
+        ],
+        "cv2.2.1.conv.weight": [
+          64,
+          64,
+          3,
+          3
+        ],
+        "cv2.2.2.bias": [
+          64
+        ],
+        "cv2.2.2.weight": [
+          64,
+          64,
+          1,
+          1
+        ],
+        "cv3.0.0.bn.bias": [
+          256
+        ],
+        "cv3.0.0.bn.weight": [
+          256
+        ],
+        "cv3.0.0.conv.weight": [
+          256,
+          256,
+          3,
+          3
+        ],
+        "cv3.0.1.bn.bias": [
+          256
+        ],
+        "cv3.0.1.bn.weight": [
+          256
+        ],
+        "cv3.0.1.conv.weight": [
+          256,
+          256,
+          3,
+          3
+        ],
+        "cv3.0.2.bias": [
+          512
+        ],
+        "cv3.0.2.weight": [
+          512,
+          256,
+          1,
+          1
+        ],
+        "cv3.1.0.bn.bias": [
+          256
+        ],
+        "cv3.1.0.bn.weight": [
+          256
+        ],
+        "cv3.1.0.conv.weight": [
+          256,
+          512,
+          3,
+          3
+        ],
+        "cv3.1.1.bn.bias": [
+          256
+        ],
+        "cv3.1.1.bn.weight": [
+          256
+        ],
+        "cv3.1.1.conv.weight": [
+          256,
+          256,
+          3,
+          3
+        ],
+        "cv3.1.2.bias": [
+          512
+        ],
+        "cv3.1.2.weight": [
+          512,
+          256,
+          1,
+          1
+        ],
+        "cv3.2.0.bn.bias": [
+          256
+        ],
+        "cv3.2.0.bn.weight": [
+          256
+        ],
+        "cv3.2.0.conv.weight": [
+          256,
+          512,
+          3,
+          3
+        ],
+        "cv3.2.1.bn.bias": [
+          256
+        ],
+        "cv3.2.1.bn.weight": [
+          256
+        ],
+        "cv3.2.1.conv.weight": [
+          256,
+          256,
+          3,
+          3
+        ],
+        "cv3.2.2.bias": [
+          512
+        ],
+        "cv3.2.2.weight": [
+          512,
+          256,
+          1,
+          1
+        ],
+        "cv4.0.bias": [
+          1
+        ],
+        "cv4.0.logit_scale": [],
+        "cv4.0.norm.bias": [
+          512
+        ],
+        "cv4.0.norm.weight": [
+          512
+        ],
+        "cv4.1.bias": [
+          1
+        ],
+        "cv4.1.logit_scale": [],
+        "cv4.1.norm.bias": [
+          512
+        ],
+        "cv4.1.norm.weight": [
+          512
+        ],
+        "cv4.2.bias": [
+          1
+        ],
+        "cv4.2.logit_scale": [],
+        "cv4.2.norm.bias": [
+          512
+        ],
+        "cv4.2.norm.weight": [
+          512
+        ],
+        "dfl.conv.weight": [
+          1,
+          16,
+          1,
+          1
+        ],
+        "reprta.m.w12.bias": [
+          2048
+        ],
+        "reprta.m.w12.weight": [
+          2048,
+          512
+        ],
+        "reprta.m.w3.bias": [
+          512
+        ],
+        "reprta.m.w3.weight": [
+          512,
+          1024
+        ],
+        "savpe.cv1.0.0.bn.bias": [
+          256
+        ],
+        "savpe.cv1.0.0.bn.weight": [
+          256
+        ],
+        "savpe.cv1.0.0.conv.weight": [
+          256,
+          256,
+          3,
+          3
+        ],
+        "savpe.cv1.0.1.bn.bias": [
+          256
+        ],
+        "savpe.cv1.0.1.bn.weight": [
+          256
+        ],
+        "savpe.cv1.0.1.conv.weight": [
+          256,
+          256,
+          3,
+          3
+        ],
+        "savpe.cv1.1.0.bn.bias": [
+          256
+        ],
+        "savpe.cv1.1.0.bn.weight": [
+          256
+        ],
+        "savpe.cv1.1.0.conv.weight": [
+          256,
+          512,
+          3,
+          3
+        ],
+        "savpe.cv1.1.1.bn.bias": [
+          256
+        ],
+        "savpe.cv1.1.1.bn.weight": [
+          256
+        ],
+        "savpe.cv1.1.1.conv.weight": [
+          256,
+          256,
+          3,
+          3
+        ],
+        "savpe.cv1.2.0.bn.bias": [
+          256
+        ],
+        "savpe.cv1.2.0.bn.weight": [
+          256
+        ],
+        "savpe.cv1.2.0.conv.weight": [
+          256,
+          512,
+          3,
+          3
+        ],
+        "savpe.cv1.2.1.bn.bias": [
+          256
+        ],
+        "savpe.cv1.2.1.bn.weight": [
+          256
+        ],
+        "savpe.cv1.2.1.conv.weight": [
+          256,
+          256,
+          3,
+          3
+        ],
+        "savpe.cv2.0.0.bn.bias": [
+          256
+        ],
+        "savpe.cv2.0.0.bn.weight": [
+          256
+        ],
+        "savpe.cv2.0.0.conv.weight": [
+          256,
+          256,
+          1,
+          1
+        ],
+        "savpe.cv2.1.0.bn.bias": [
+          256
+        ],
+        "savpe.cv2.1.0.bn.weight": [
+          256
+        ],
+        "savpe.cv2.1.0.conv.weight": [
+          256,
+          512,
+          1,
+          1
+        ],
+        "savpe.cv2.2.0.bn.bias": [
+          256
+        ],
+        "savpe.cv2.2.0.bn.weight": [
+          256
+        ],
+        "savpe.cv2.2.0.conv.weight": [
+          256,
+          512,
+          1,
+          1
+        ],
+        "savpe.cv3.bias": [
+          512
+        ],
+        "savpe.cv3.weight": [
+          512,
+          768,
+          1,
+          1
+        ],
+        "savpe.cv4.bias": [
+          16
+        ],
+        "savpe.cv4.weight": [
+          16,
+          768,
+          3,
+          3
+        ],
+        "savpe.cv5.bias": [
+          16
+        ],
+        "savpe.cv5.weight": [
+          16,
+          1,
+          3,
+          3
+        ],
+        "savpe.cv6.0.bn.bias": [
+          16
+        ],
+        "savpe.cv6.0.bn.weight": [
+          16
+        ],
+        "savpe.cv6.0.conv.weight": [
+          16,
+          32,
+          3,
+          3
+        ],
+        "savpe.cv6.1.bias": [
+          16
+        ],
+        "savpe.cv6.1.weight": [
+          16,
+          16,
+          3,
+          3
+        ]
+      },
+      "python_object_id": 23345427608480,
+      "reprta_class": "Residual"
+    },
+    "path": "${YOLOE_FRAMEWORK_ROOT}/stanford_car/results/central/train/model189_20ep/weights/best.pt",
+    "sha256": "d5d084e6b146140d1e2a737888730e0c70439a85a7629acd288d61e178c11f73",
+    "state_sha256": "7adaa9bcc01dd744bcd62b553810129c98d5b4b7f25f2e3ab984d3dc304cfdfd"
+  },
+  "class_count": 189,
+  "client_id": null,
+  "data": "${DATA_ROOT}/stanford_car_model189/config/model189_central.yaml",
+  "embedding_cache": {
+    "added": [
+      "AM General Hummer SUV",
+      "Acura Integra Type R",
+      "Acura RL Sedan",
+      "Acura TL Sedan",
+      "Acura TL Type-S",
+      "Acura TSX Sedan",
+      "Acura ZDX Hatchback",
+      "Aston Martin V8 Vantage Convertible",
+      "Aston Martin V8 Vantage Coupe",
+      "Aston Martin Virage Convertible",
+      "Aston Martin Virage Coupe",
+      "Audi 100 Sedan",
+      "Audi 100 Wagon",
+      "Audi A5 Coupe",
+      "Audi R8 Coupe",
+      "Audi RS 4 Convertible",
+      "Audi S4 Sedan",
+      "Audi S5 Convertible",
+      "Audi S5 Coupe",
+      "Audi S6 Sedan",
+      "Audi TT Hatchback",
+      "Audi TT RS Coupe",
+      "Audi TTS Coupe",
+      "Audi V8 Sedan",
+      "BMW 1 Series Convertible",
+      "BMW 1 Series Coupe",
+      "BMW 3 Series Sedan",
+      "BMW 3 Series Wagon",
+      "BMW 6 Series Convertible",
+      "BMW ActiveHybrid 5 Sedan",
+      "BMW M3 Coupe",
+      "BMW M5 Sedan",
+      "BMW M6 Convertible",
+      "BMW X3 SUV",
+      "BMW X5 SUV",
+      "BMW X6 SUV",
+      "BMW Z4 Convertible",
+      "Bentley Arnage Sedan",
+      "Bentley Continental Flying Spur Sedan",
+      "Bentley Continental GT Coupe",
+      "Bentley Continental Supersports Conv. Convertible",
+      "Bentley Mulsanne Sedan",
+      "Bugatti Veyron 16.4 Convertible",
+      "Bugatti Veyron 16.4 Coupe",
+      "Buick Enclave SUV",
+      "Buick Rainier SUV",
+      "Buick Regal GS",
+      "Buick Verano Sedan",
+      "Cadillac CTS-V Sedan",
+      "Cadillac Escalade EXT Crew Cab",
+      "Cadillac SRX SUV",
+      "Chevrolet Avalanche Crew Cab",
+      "Chevrolet Camaro Convertible",
+      "Chevrolet Cobalt SS",
+      "Chevrolet Corvette Convertible",
+      "Chevrolet Corvette Ron Fellows Edition Z06",
+      "Chevrolet Corvette ZR1",
+      "Chevrolet Express Cargo Van",
+      "Chevrolet Express Van",
+      "Chevrolet HHR SS",
+      "Chevrolet Impala Sedan",
+      "Chevrolet Malibu Hybrid Sedan",
+      "Chevrolet Malibu Sedan",
+      "Chevrolet Monte Carlo Coupe",
+      "Chevrolet Silverado 1500 Classic Extended Cab",
+      "Chevrolet Silverado 1500 Extended Cab",
+      "Chevrolet Silverado 1500 Hybrid Crew Cab",
+      "Chevrolet Silverado 1500 Regular Cab",
+      "Chevrolet Silverado 2500HD Regular Cab",
+      "Chevrolet Sonic Sedan",
+      "Chevrolet Tahoe Hybrid SUV",
+      "Chevrolet TrailBlazer SS",
+      "Chevrolet Traverse SUV",
+      "Chrysler 300 SRT-8",
+      "Chrysler Aspen SUV",
+      "Chrysler Crossfire Convertible",
+      "Chrysler PT Cruiser Convertible",
+      "Chrysler Sebring Convertible",
+      "Chrysler Town and Country Minivan",
+      "Daewoo Nubira Wagon",
+      "Dodge Caliber Wagon",
+      "Dodge Caravan Minivan",
+      "Dodge Challenger SRT8",
+      "Dodge Charger SRT-8",
+      "Dodge Charger Sedan",
+      "Dodge Dakota Club Cab",
+      "Dodge Dakota Crew Cab",
+      "Dodge Durango SUV",
+      "Dodge Journey SUV",
+      "Dodge Magnum Wagon",
+      "Dodge Ram Pickup 3500 Crew Cab",
+      "Dodge Ram Pickup 3500 Quad Cab",
+      "Dodge Sprinter Cargo Van",
+      "Eagle Talon Hatchback",
+      "FIAT 500 Abarth",
+      "FIAT 500 Convertible",
+      "Ferrari 458 Italia Convertible",
+      "Ferrari 458 Italia Coupe",
+      "Ferrari California Convertible",
+      "Ferrari FF Coupe",
+      "Fisker Karma Sedan",
+      "Ford E-Series Wagon Van",
+      "Ford Edge SUV",
+      "Ford Expedition EL SUV",
+      "Ford F-150 Regular Cab",
+      "Ford F-450 Super Duty Crew Cab",
+      "Ford Fiesta Sedan",
+      "Ford Focus Sedan",
+      "Ford Freestar Minivan",
+      "Ford GT Coupe",
+      "Ford Mustang Convertible",
+      "Ford Ranger SuperCab",
+      "GMC Acadia SUV",
+      "GMC Canyon Extended Cab",
+      "GMC Savana Van",
+      "GMC Terrain SUV",
+      "GMC Yukon Hybrid SUV",
+      "Geo Metro Convertible",
+      "HUMMER H2 SUT Crew Cab",
+      "HUMMER H3T Crew Cab",
+      "Honda Accord Coupe",
+      "Honda Accord Sedan",
+      "Honda Odyssey Minivan",
+      "Hyundai Accent Sedan",
+      "Hyundai Azera Sedan",
+      "Hyundai Elantra Sedan",
+      "Hyundai Elantra Touring Hatchback",
+      "Hyundai Genesis Sedan",
+      "Hyundai Santa Fe SUV",
+      "Hyundai Sonata Hybrid Sedan",
+      "Hyundai Sonata Sedan",
+      "Hyundai Tucson SUV",
+      "Hyundai Veloster Hatchback",
+      "Hyundai Veracruz SUV",
+      "Infiniti G Coupe IPL",
+      "Infiniti QX56 SUV",
+      "Isuzu Ascender SUV",
+      "Jaguar XK XKR",
+      "Jeep Compass SUV",
+      "Jeep Grand Cherokee SUV",
+      "Jeep Liberty SUV",
+      "Jeep Patriot SUV",
+      "Jeep Wrangler SUV",
+      "Lamborghini Aventador Coupe",
+      "Lamborghini Diablo Coupe",
+      "Lamborghini Gallardo LP 570-4 Superleggera",
+      "Lamborghini Reventon Coupe",
+      "Land Rover LR2 SUV",
+      "Land Rover Range Rover SUV",
+      "Lincoln Town Car Sedan",
+      "MINI Cooper Roadster Convertible",
+      "Maybach Landaulet Convertible",
+      "Mazda Tribute SUV",
+      "McLaren MP4-12C Coupe",
+      "Mercedes-Benz 300-Class Convertible",
+      "Mercedes-Benz C-Class Sedan",
+      "Mercedes-Benz E-Class Sedan",
+      "Mercedes-Benz S-Class Sedan",
+      "Mercedes-Benz SL-Class Coupe",
+      "Mercedes-Benz Sprinter Van",
+      "Mitsubishi Lancer Sedan",
+      "Nissan 240SX Coupe",
+      "Nissan Juke Hatchback",
+      "Nissan Leaf Hatchback",
+      "Nissan NV Passenger Van",
+      "Plymouth Neon Coupe",
+      "Porsche Panamera Sedan",
+      "Ram C",
+      "V Cargo Van Minivan",
+      "Rolls-Royce Ghost Sedan",
+      "Rolls-Royce Phantom Drophead Coupe Convertible",
+      "Rolls-Royce Phantom Sedan",
+      "Scion xD Hatchback",
+      "Spyker C8 Convertible",
+      "Spyker C8 Coupe",
+      "Suzuki Aerio Sedan",
+      "Suzuki Kizashi Sedan",
+      "Suzuki SX4 Hatchback",
+      "Suzuki SX4 Sedan",
+      "Tesla Model S Sedan",
+      "Toyota 4Runner SUV",
+      "Toyota Camry Sedan",
+      "Toyota Corolla Sedan",
+      "Toyota Sequoia SUV",
+      "Volkswagen Beetle Hatchback",
+      "Volkswagen Golf Hatchback",
+      "Volvo 240 Sedan",
+      "Volvo C30 Hatchback",
+      "Volvo XC90 SUV",
+      "smart fortwo Convertible"
+    ],
+    "aliases": 190,
+    "path": "${YOLOE_REPO}/tools/mobileclip:blt/train_label_embeddings.pt",
+    "sha256": "da6e3a37413400c234c82e534f46d74b8b2fc206c63fa4fe78ddde021a544719",
+    "width": 512
+  },
+  "input_checkpoint": {
+    "head": {
+      "class": "ultralytics.nn.modules.head.YOLOEDetect",
+      "cv3_out_channels": [
+        512,
+        512,
+        512
+      ],
+      "embed": 512,
+      "has_lrpc": false,
+      "is_fused": false,
+      "nc": 80,
+      "parameter_shapes": {
+        "cv2.0.0.bn.bias": [
+          64
+        ],
+        "cv2.0.0.bn.weight": [
+          64
+        ],
+        "cv2.0.0.conv.weight": [
+          64,
+          256,
+          3,
+          3
+        ],
+        "cv2.0.1.bn.bias": [
+          64
+        ],
+        "cv2.0.1.bn.weight": [
+          64
+        ],
+        "cv2.0.1.conv.weight": [
+          64,
+          64,
+          3,
+          3
+        ],
+        "cv2.0.2.bias": [
+          64
+        ],
+        "cv2.0.2.weight": [
+          64,
+          64,
+          1,
+          1
+        ],
+        "cv2.1.0.bn.bias": [
+          64
+        ],
+        "cv2.1.0.bn.weight": [
+          64
+        ],
+        "cv2.1.0.conv.weight": [
+          64,
+          512,
+          3,
+          3
+        ],
+        "cv2.1.1.bn.bias": [
+          64
+        ],
+        "cv2.1.1.bn.weight": [
+          64
+        ],
+        "cv2.1.1.conv.weight": [
+          64,
+          64,
+          3,
+          3
+        ],
+        "cv2.1.2.bias": [
+          64
+        ],
+        "cv2.1.2.weight": [
+          64,
+          64,
+          1,
+          1
+        ],
+        "cv2.2.0.bn.bias": [
+          64
+        ],
+        "cv2.2.0.bn.weight": [
+          64
+        ],
+        "cv2.2.0.conv.weight": [
+          64,
+          512,
+          3,
+          3
+        ],
+        "cv2.2.1.bn.bias": [
+          64
+        ],
+        "cv2.2.1.bn.weight": [
+          64
+        ],
+        "cv2.2.1.conv.weight": [
+          64,
+          64,
+          3,
+          3
+        ],
+        "cv2.2.2.bias": [
+          64
+        ],
+        "cv2.2.2.weight": [
+          64,
+          64,
+          1,
+          1
+        ],
+        "cv3.0.0.bn.bias": [
+          256
+        ],
+        "cv3.0.0.bn.weight": [
+          256
+        ],
+        "cv3.0.0.conv.weight": [
+          256,
+          256,
+          3,
+          3
+        ],
+        "cv3.0.1.bn.bias": [
+          256
+        ],
+        "cv3.0.1.bn.weight": [
+          256
+        ],
+        "cv3.0.1.conv.weight": [
+          256,
+          256,
+          3,
+          3
+        ],
+        "cv3.0.2.bias": [
+          512
+        ],
+        "cv3.0.2.weight": [
+          512,
+          256,
+          1,
+          1
+        ],
+        "cv3.1.0.bn.bias": [
+          256
+        ],
+        "cv3.1.0.bn.weight": [
+          256
+        ],
+        "cv3.1.0.conv.weight": [
+          256,
+          512,
+          3,
+          3
+        ],
+        "cv3.1.1.bn.bias": [
+          256
+        ],
+        "cv3.1.1.bn.weight": [
+          256
+        ],
+        "cv3.1.1.conv.weight": [
+          256,
+          256,
+          3,
+          3
+        ],
+        "cv3.1.2.bias": [
+          512
+        ],
+        "cv3.1.2.weight": [
+          512,
+          256,
+          1,
+          1
+        ],
+        "cv3.2.0.bn.bias": [
+          256
+        ],
+        "cv3.2.0.bn.weight": [
+          256
+        ],
+        "cv3.2.0.conv.weight": [
+          256,
+          512,
+          3,
+          3
+        ],
+        "cv3.2.1.bn.bias": [
+          256
+        ],
+        "cv3.2.1.bn.weight": [
+          256
+        ],
+        "cv3.2.1.conv.weight": [
+          256,
+          256,
+          3,
+          3
+        ],
+        "cv3.2.2.bias": [
+          512
+        ],
+        "cv3.2.2.weight": [
+          512,
+          256,
+          1,
+          1
+        ],
+        "cv4.0.bias": [
+          1
+        ],
+        "cv4.0.logit_scale": [],
+        "cv4.0.norm.bias": [
+          512
+        ],
+        "cv4.0.norm.weight": [
+          512
+        ],
+        "cv4.1.bias": [
+          1
+        ],
+        "cv4.1.logit_scale": [],
+        "cv4.1.norm.bias": [
+          512
+        ],
+        "cv4.1.norm.weight": [
+          512
+        ],
+        "cv4.2.bias": [
+          1
+        ],
+        "cv4.2.logit_scale": [],
+        "cv4.2.norm.bias": [
+          512
+        ],
+        "cv4.2.norm.weight": [
+          512
+        ],
+        "dfl.conv.weight": [
+          1,
+          16,
+          1,
+          1
+        ],
+        "reprta.m.w12.bias": [
+          2048
+        ],
+        "reprta.m.w12.weight": [
+          2048,
+          512
+        ],
+        "reprta.m.w3.bias": [
+          512
+        ],
+        "reprta.m.w3.weight": [
+          512,
+          1024
+        ],
+        "savpe.cv1.0.0.bn.bias": [
+          256
+        ],
+        "savpe.cv1.0.0.bn.weight": [
+          256
+        ],
+        "savpe.cv1.0.0.conv.weight": [
+          256,
+          256,
+          3,
+          3
+        ],
+        "savpe.cv1.0.1.bn.bias": [
+          256
+        ],
+        "savpe.cv1.0.1.bn.weight": [
+          256
+        ],
+        "savpe.cv1.0.1.conv.weight": [
+          256,
+          256,
+          3,
+          3
+        ],
+        "savpe.cv1.1.0.bn.bias": [
+          256
+        ],
+        "savpe.cv1.1.0.bn.weight": [
+          256
+        ],
+        "savpe.cv1.1.0.conv.weight": [
+          256,
+          512,
+          3,
+          3
+        ],
+        "savpe.cv1.1.1.bn.bias": [
+          256
+        ],
+        "savpe.cv1.1.1.bn.weight": [
+          256
+        ],
+        "savpe.cv1.1.1.conv.weight": [
+          256,
+          256,
+          3,
+          3
+        ],
+        "savpe.cv1.2.0.bn.bias": [
+          256
+        ],
+        "savpe.cv1.2.0.bn.weight": [
+          256
+        ],
+        "savpe.cv1.2.0.conv.weight": [
+          256,
+          512,
+          3,
+          3
+        ],
+        "savpe.cv1.2.1.bn.bias": [
+          256
+        ],
+        "savpe.cv1.2.1.bn.weight": [
+          256
+        ],
+        "savpe.cv1.2.1.conv.weight": [
+          256,
+          256,
+          3,
+          3
+        ],
+        "savpe.cv2.0.0.bn.bias": [
+          256
+        ],
+        "savpe.cv2.0.0.bn.weight": [
+          256
+        ],
+        "savpe.cv2.0.0.conv.weight": [
+          256,
+          256,
+          1,
+          1
+        ],
+        "savpe.cv2.1.0.bn.bias": [
+          256
+        ],
+        "savpe.cv2.1.0.bn.weight": [
+          256
+        ],
+        "savpe.cv2.1.0.conv.weight": [
+          256,
+          512,
+          1,
+          1
+        ],
+        "savpe.cv2.2.0.bn.bias": [
+          256
+        ],
+        "savpe.cv2.2.0.bn.weight": [
+          256
+        ],
+        "savpe.cv2.2.0.conv.weight": [
+          256,
+          512,
+          1,
+          1
+        ],
+        "savpe.cv3.bias": [
+          512
+        ],
+        "savpe.cv3.weight": [
+          512,
+          768,
+          1,
+          1
+        ],
+        "savpe.cv4.bias": [
+          16
+        ],
+        "savpe.cv4.weight": [
+          16,
+          768,
+          3,
+          3
+        ],
+        "savpe.cv5.bias": [
+          16
+        ],
+        "savpe.cv5.weight": [
+          16,
+          1,
+          3,
+          3
+        ],
+        "savpe.cv6.0.bn.bias": [
+          16
+        ],
+        "savpe.cv6.0.bn.weight": [
+          16
+        ],
+        "savpe.cv6.0.conv.weight": [
+          16,
+          32,
+          3,
+          3
+        ],
+        "savpe.cv6.1.bias": [
+          16
+        ],
+        "savpe.cv6.1.weight": [
+          16,
+          16,
+          3,
+          3
+        ]
+      },
+      "python_object_id": 23348095908976,
+      "reprta_class": "Residual"
+    },
+    "path": "${YOLOE_REPO}/yoloe-v8l-seg-det.pt",
+    "sha256": "654db9322833dcd3b71893938edb181500fe17abb381d1b37d25c2b823fa6c4a",
+    "state_sha256": "cb6532a74d8f1447c5a8003ceb7d54c30450dc97bf99bb03e6c331c9a7084679"
+  },
+  "last_checkpoint": {
+    "head": {
+      "class": "ultralytics.nn.modules.head.YOLOEDetect",
+      "cv3_out_channels": [
+        512,
+        512,
+        512
+      ],
+      "embed": 512,
+      "has_lrpc": false,
+      "is_fused": false,
+      "nc": 189,
+      "parameter_shapes": {
+        "cv2.0.0.bn.bias": [
+          64
+        ],
+        "cv2.0.0.bn.weight": [
+          64
+        ],
+        "cv2.0.0.conv.weight": [
+          64,
+          256,
+          3,
+          3
+        ],
+        "cv2.0.1.bn.bias": [
+          64
+        ],
+        "cv2.0.1.bn.weight": [
+          64
+        ],
+        "cv2.0.1.conv.weight": [
+          64,
+          64,
+          3,
+          3
+        ],
+        "cv2.0.2.bias": [
+          64
+        ],
+        "cv2.0.2.weight": [
+          64,
+          64,
+          1,
+          1
+        ],
+        "cv2.1.0.bn.bias": [
+          64
+        ],
+        "cv2.1.0.bn.weight": [
+          64
+        ],
+        "cv2.1.0.conv.weight": [
+          64,
+          512,
+          3,
+          3
+        ],
+        "cv2.1.1.bn.bias": [
+          64
+        ],
+        "cv2.1.1.bn.weight": [
+          64
+        ],
+        "cv2.1.1.conv.weight": [
+          64,
+          64,
+          3,
+          3
+        ],
+        "cv2.1.2.bias": [
+          64
+        ],
+        "cv2.1.2.weight": [
+          64,
+          64,
+          1,
+          1
+        ],
+        "cv2.2.0.bn.bias": [
+          64
+        ],
+        "cv2.2.0.bn.weight": [
+          64
+        ],
+        "cv2.2.0.conv.weight": [
+          64,
+          512,
+          3,
+          3
+        ],
+        "cv2.2.1.bn.bias": [
+          64
+        ],
+        "cv2.2.1.bn.weight": [
+          64
+        ],
+        "cv2.2.1.conv.weight": [
+          64,
+          64,
+          3,
+          3
+        ],
+        "cv2.2.2.bias": [
+          64
+        ],
+        "cv2.2.2.weight": [
+          64,
+          64,
+          1,
+          1
+        ],
+        "cv3.0.0.bn.bias": [
+          256
+        ],
+        "cv3.0.0.bn.weight": [
+          256
+        ],
+        "cv3.0.0.conv.weight": [
+          256,
+          256,
+          3,
+          3
+        ],
+        "cv3.0.1.bn.bias": [
+          256
+        ],
+        "cv3.0.1.bn.weight": [
+          256
+        ],
+        "cv3.0.1.conv.weight": [
+          256,
+          256,
+          3,
+          3
+        ],
+        "cv3.0.2.bias": [
+          512
+        ],
+        "cv3.0.2.weight": [
+          512,
+          256,
+          1,
+          1
+        ],
+        "cv3.1.0.bn.bias": [
+          256
+        ],
+        "cv3.1.0.bn.weight": [
+          256
+        ],
+        "cv3.1.0.conv.weight": [
+          256,
+          512,
+          3,
+          3
+        ],
+        "cv3.1.1.bn.bias": [
+          256
+        ],
+        "cv3.1.1.bn.weight": [
+          256
+        ],
+        "cv3.1.1.conv.weight": [
+          256,
+          256,
+          3,
+          3
+        ],
+        "cv3.1.2.bias": [
+          512
+        ],
+        "cv3.1.2.weight": [
+          512,
+          256,
+          1,
+          1
+        ],
+        "cv3.2.0.bn.bias": [
+          256
+        ],
+        "cv3.2.0.bn.weight": [
+          256
+        ],
+        "cv3.2.0.conv.weight": [
+          256,
+          512,
+          3,
+          3
+        ],
+        "cv3.2.1.bn.bias": [
+          256
+        ],
+        "cv3.2.1.bn.weight": [
+          256
+        ],
+        "cv3.2.1.conv.weight": [
+          256,
+          256,
+          3,
+          3
+        ],
+        "cv3.2.2.bias": [
+          512
+        ],
+        "cv3.2.2.weight": [
+          512,
+          256,
+          1,
+          1
+        ],
+        "cv4.0.bias": [
+          1
+        ],
+        "cv4.0.logit_scale": [],
+        "cv4.0.norm.bias": [
+          512
+        ],
+        "cv4.0.norm.weight": [
+          512
+        ],
+        "cv4.1.bias": [
+          1
+        ],
+        "cv4.1.logit_scale": [],
+        "cv4.1.norm.bias": [
+          512
+        ],
+        "cv4.1.norm.weight": [
+          512
+        ],
+        "cv4.2.bias": [
+          1
+        ],
+        "cv4.2.logit_scale": [],
+        "cv4.2.norm.bias": [
+          512
+        ],
+        "cv4.2.norm.weight": [
+          512
+        ],
+        "dfl.conv.weight": [
+          1,
+          16,
+          1,
+          1
+        ],
+        "reprta.m.w12.bias": [
+          2048
+        ],
+        "reprta.m.w12.weight": [
+          2048,
+          512
+        ],
+        "reprta.m.w3.bias": [
+          512
+        ],
+        "reprta.m.w3.weight": [
+          512,
+          1024
+        ],
+        "savpe.cv1.0.0.bn.bias": [
+          256
+        ],
+        "savpe.cv1.0.0.bn.weight": [
+          256
+        ],
+        "savpe.cv1.0.0.conv.weight": [
+          256,
+          256,
+          3,
+          3
+        ],
+        "savpe.cv1.0.1.bn.bias": [
+          256
+        ],
+        "savpe.cv1.0.1.bn.weight": [
+          256
+        ],
+        "savpe.cv1.0.1.conv.weight": [
+          256,
+          256,
+          3,
+          3
+        ],
+        "savpe.cv1.1.0.bn.bias": [
+          256
+        ],
+        "savpe.cv1.1.0.bn.weight": [
+          256
+        ],
+        "savpe.cv1.1.0.conv.weight": [
+          256,
+          512,
+          3,
+          3
+        ],
+        "savpe.cv1.1.1.bn.bias": [
+          256
+        ],
+        "savpe.cv1.1.1.bn.weight": [
+          256
+        ],
+        "savpe.cv1.1.1.conv.weight": [
+          256,
+          256,
+          3,
+          3
+        ],
+        "savpe.cv1.2.0.bn.bias": [
+          256
+        ],
+        "savpe.cv1.2.0.bn.weight": [
+          256
+        ],
+        "savpe.cv1.2.0.conv.weight": [
+          256,
+          512,
+          3,
+          3
+        ],
+        "savpe.cv1.2.1.bn.bias": [
+          256
+        ],
+        "savpe.cv1.2.1.bn.weight": [
+          256
+        ],
+        "savpe.cv1.2.1.conv.weight": [
+          256,
+          256,
+          3,
+          3
+        ],
+        "savpe.cv2.0.0.bn.bias": [
+          256
+        ],
+        "savpe.cv2.0.0.bn.weight": [
+          256
+        ],
+        "savpe.cv2.0.0.conv.weight": [
+          256,
+          256,
+          1,
+          1
+        ],
+        "savpe.cv2.1.0.bn.bias": [
+          256
+        ],
+        "savpe.cv2.1.0.bn.weight": [
+          256
+        ],
+        "savpe.cv2.1.0.conv.weight": [
+          256,
+          512,
+          1,
+          1
+        ],
+        "savpe.cv2.2.0.bn.bias": [
+          256
+        ],
+        "savpe.cv2.2.0.bn.weight": [
+          256
+        ],
+        "savpe.cv2.2.0.conv.weight": [
+          256,
+          512,
+          1,
+          1
+        ],
+        "savpe.cv3.bias": [
+          512
+        ],
+        "savpe.cv3.weight": [
+          512,
+          768,
+          1,
+          1
+        ],
+        "savpe.cv4.bias": [
+          16
+        ],
+        "savpe.cv4.weight": [
+          16,
+          768,
+          3,
+          3
+        ],
+        "savpe.cv5.bias": [
+          16
+        ],
+        "savpe.cv5.weight": [
+          16,
+          1,
+          3,
+          3
+        ],
+        "savpe.cv6.0.bn.bias": [
+          16
+        ],
+        "savpe.cv6.0.bn.weight": [
+          16
+        ],
+        "savpe.cv6.0.conv.weight": [
+          16,
+          32,
+          3,
+          3
+        ],
+        "savpe.cv6.1.bias": [
+          16
+        ],
+        "savpe.cv6.1.weight": [
+          16,
+          16,
+          3,
+          3
+        ]
+      },
+      "python_object_id": 23345427969456,
+      "reprta_class": "Residual"
+    },
+    "path": "${YOLOE_FRAMEWORK_ROOT}/stanford_car/results/central/train/model189_20ep/weights/last.pt",
+    "sha256": "dbe45aa981332845d3cffdac17fe9b6b601c08cd60f9a6b57d7d5c42f0b02451",
+    "state_sha256": "7adaa9bcc01dd744bcd62b553810129c98d5b4b7f25f2e3ab984d3dc304cfdfd"
+  },
+  "mode": "central",
+  "prompt_preserving": true,
+  "repo_root": "${YOLOE_REPO}",
+  "results_csv": {
+    "path": "${YOLOE_FRAMEWORK_ROOT}/stanford_car/results/central/train/model189_20ep/results.csv",
+    "sha256": "77f3ecff931d5b3117f541825e6ec4d8f62e6091d992f054cc58d6f1918fcd54"
+  },
+  "schema_version": 1,
+  "status": "complete",
+  "train_args": {
+    "amp": true,
+    "batch": 64,
+    "cache": "false",
+    "checkpoint": "${YOLOE_REPO}/yoloe-v8l-seg-det.pt",
+    "client_id": null,
+    "close_mosaic": 5,
+    "data": "${DATA_ROOT}/stanford_car_model189/config/model189_central.yaml",
+    "deterministic": true,
+    "device": "0,1,2,3",
+    "embedding_cache_policy": "ensure",
+    "embedding_device": "cpu",
+    "epochs": 20,
+    "exist_ok": false,
+    "expected_classes": 189,
+    "expected_embed": 512,
+    "imgsz": 640,
+    "lr0": 0.0001,
+    "lrf": 0.01,
+    "mode": "central",
+    "name": "model189_20ep",
+    "optimizer": "AdamW",
+    "patience": 0,
+    "plots": false,
+    "project": "${YOLOE_FRAMEWORK_ROOT}/stanford_car/results/central/train",
+    "repo_root": "${YOLOE_REPO}",
+    "save_period": -1,
+    "seed": 0,
+    "text_model": "mobileclip:blt",
+    "trainer_wandb": false,
+    "val": true,
+    "val_interval": 1,
+    "wandb_group": "stanford-car-model189",
+    "wandb_job_type": "central",
+    "wandb_mode": "online",
+    "wandb_project": "fgovd_stanford_central",
+    "wandb_required": true,
+    "wandb_run_id": "stanford_model189_central",
+    "wandb_run_name": "E0_E1_Model189_central",
+    "warmup_epochs": 1.0,
+    "weight_decay": 0.0005,
+    "workers": 8
+  },
+  "trainer": "ultralytics.models.yolo.yoloe.train.YOLOETrainer",
+  "ultralytics_origin": "${YOLOE_REPO}/ultralytics/__init__.py",
+  "wandb": {
+    "entity": null,
+    "group": "stanford-car-model189",
+    "mode": "online",
+    "project": "fgovd_stanford_central",
+    "results_csv_uploaded": true,
+    "run_id": "stanford_model189_central",
+    "run_name": "E0_E1_Model189_central",
+    "trainer_integration": false
+  }
+}

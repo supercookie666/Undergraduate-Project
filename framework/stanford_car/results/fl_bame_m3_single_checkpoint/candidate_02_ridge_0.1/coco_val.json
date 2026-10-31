@@ -1,0 +1,39 @@
+{
+  "schema_version": 2,
+  "dataset": "coco_val",
+  "evaluator": "coco",
+  "checkpoint": "/tmp/fl_bame_m3_380732/candidate_ridge_0.1.pt",
+  "checkpoint_sha256": "51c6bbe14383f808e2ada0eef6efd2bb5b12cbdf54c87df821b4af1641a28296",
+  "annotation": "${DATA_ROOT}/coco/annotations/instances_val2017.json",
+  "annotation_sha256": "e8c7f7908f1d7278341fae127d0da654f102f11bd7b21d8aeefa635b8c810b6f",
+  "classes": 80,
+  "class_names_sha256": "d7654b26101572841ed1cd80aa03aa60e35f1b8acb4aea6906c4066886f16e07",
+  "images": 5000,
+  "predictions": 598101,
+  "metrics": {
+    "AP": 0.3072230342461718,
+    "AP50": 0.41971320814234786,
+    "AP75": 0.3330685738034731,
+    "AP_small": 0.10904132514674991,
+    "AP_medium": 0.35770829422443035,
+    "AP_large": 0.4614085196260328,
+    "AR_1": 0.2780754371928546,
+    "AR_10": 0.437483318822543,
+    "AR_100": 0.4638155721775324,
+    "AR_small": 0.21422713382703917,
+    "AR_medium": 0.5256441922940404,
+    "AR_large": 0.6681350616328825
+  },
+  "retention": {
+    "method": "ordinary_yoloe"
+  },
+  "inference": {
+    "device": "0",
+    "batch": 16,
+    "imgsz": 640,
+    "conf": 0.001,
+    "iou": 0.7,
+    "max_det": 300,
+    "fuse": false
+  }
+}

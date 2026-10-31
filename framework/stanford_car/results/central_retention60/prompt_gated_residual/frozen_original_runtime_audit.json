@@ -1,0 +1,8 @@
+{
+  "status": "pass_bit_exact",
+  "stage": "custom_model_train_start_vs_train_end",
+  "original_tensors_checked": 688,
+  "original_tensors_missing": 0,
+  "original_tensors_extra": 0,
+  "original_tensors_changed": 0
+}

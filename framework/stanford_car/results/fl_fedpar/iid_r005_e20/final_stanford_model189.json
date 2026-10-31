@@ -1,0 +1,51 @@
+{
+  "schema_version": 2,
+  "dataset": "stanford_model189",
+  "evaluator": "coco",
+  "checkpoint": "${YOLOE_FRAMEWORK_ROOT}/stanford_car/results/fl_baseline100/iid_r005_e20/model189_fl_iid_final.pt",
+  "checkpoint_sha256": "0022cc7d347af8cc7ef80b46415093170c1f1b7003d96cd98d6c12133649b2af",
+  "annotation": "${DATA_ROOT}/stanford_car_model189/annotations/val.json",
+  "annotation_sha256": "95c8f49bfac3f54ab6ef9b1ac68e1eec9f2c6effb7a2a59b6edacbda5dae9cb3",
+  "classes": 189,
+  "class_names_sha256": "f79243904604a89ca52ffeca84a2e08ced87ac91b63d16d31340feed21709295",
+  "images": 1629,
+  "predictions": 5736,
+  "metrics": {
+    "AP": 0.723246996049878,
+    "AP50": 0.7566853474445547,
+    "AP75": 0.7516905128253292,
+    "AP_small": -1.0,
+    "AP_medium": 0.7334433443344335,
+    "AP_large": 0.7240434566565065,
+    "AR_1": 0.8171051269192455,
+    "AR_10": 0.8171051269192455,
+    "AR_100": 0.8171051269192455,
+    "AR_small": -1.0,
+    "AR_medium": 0.7333333333333333,
+    "AR_large": 0.8177961853734619
+  },
+  "retention": {
+    "method": "ordinary_yoloe"
+  },
+  "inference": {
+    "device": "0",
+    "batch": 16,
+    "imgsz": 640,
+    "conf": 0.001,
+    "iou": 0.7,
+    "max_det": 300,
+    "fuse": false
+  },
+  "method": "Fed-PAR-FullDelta",
+  "routing": {
+    "selected_route": "target_full_delta",
+    "policy": "exact_normalized_membership_in_supervised_target_vocabulary",
+    "target_classes": 189,
+    "general_classes": 0,
+    "base_checkpoint": "${YOLOE_REPO}/yoloe-v8l-seg-det.pt",
+    "base_sha256": "654db9322833dcd3b71893938edb181500fe17abb381d1b37d25c2b823fa6c4a",
+    "specialist_checkpoint": "${YOLOE_FRAMEWORK_ROOT}/stanford_car/results/fl_baseline100/iid_r005_e20/model189_fl_iid_final.pt",
+    "specialist_sha256": "0022cc7d347af8cc7ef80b46415093170c1f1b7003d96cd98d6c12133649b2af",
+    "uses_coco_or_lvis_for_routing": false
+  }
+}

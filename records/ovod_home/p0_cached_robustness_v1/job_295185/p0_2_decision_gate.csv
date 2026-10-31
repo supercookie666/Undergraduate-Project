@@ -1,0 +1,5 @@
+endpoint,localization_state,ranking_state,semantic_discrimination_state,calibration_state,localization_signal,ranking_signal,semantic_discrimination_signal,calibration_only_signal
+central,STABLE,PASS,PASS,UNAVAILABLE,False,True,True,False
+fl_iid,STABLE,PASS,PASS,UNAVAILABLE,False,True,True,False
+dirichlet_severe,STABLE,PASS,PASS,UNAVAILABLE,False,True,True,False
+owner_extreme,STABLE,PASS,PASS,UNAVAILABLE,False,True,True,False

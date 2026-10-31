@@ -1,0 +1,15 @@
+{
+  "regular_file_count": 20,
+  "regular_file_bytes": 19397643,
+  "symlink_count": 8,
+  "copies_images": false,
+  "copies_yolo_labels": false,
+  "writes_client_coco_json": false,
+  "work_bytes_written_by_program": 0,
+  "external_read_only_references": [
+    "${DATA_ROOT}/ovcoco_yoloe/annotations/ovd_ins_train2017_b.json",
+    "${DATA_ROOT}/coco/train2017",
+    "${DATA_ROOT}/ovcoco_yoloe/partitions/seed_3407/yolo_shared/labels/train2017",
+    "${DATA_ROOT}/ovcoco_yoloe/central/val_base.txt"
+  ]
+}

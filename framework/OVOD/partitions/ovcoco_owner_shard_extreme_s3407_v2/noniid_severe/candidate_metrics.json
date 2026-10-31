@@ -1,0 +1,3634 @@
+{
+  "selection_protocol": [
+    "candidate_a_exact_equal_capacity",
+    "candidate_b_capacity_plus_or_minus_10_percent"
+  ],
+  "selection_rule": "first_candidate_passing_predeclared_QA",
+  "selected": "candidate_a_exact_equal_capacity",
+  "candidates": {
+    "candidate_a_exact_equal_capacity": {
+      "policy": "exact_equal_image_capacity",
+      "pass": true,
+      "metrics": {
+        "pass": true,
+        "condition": "noniid_severe",
+        "checks": {
+          "assignment_length_matches_universe": true,
+          "all_client_ids_valid": true,
+          "image_union_count_matches": true,
+          "client_capacity_bounds_hold": true,
+          "presence_totals_preserved": true,
+          "annotation_totals_preserved": true,
+          "all_annotations_preserved": true,
+          "owner_groups_are_12_each": true,
+          "presence_severity_at_least_threshold": true,
+          "presence_severity_improves_reference": true,
+          "box_severity_at_least_threshold": true,
+          "macro_owner_presence_share_at_least_threshold": true,
+          "concentrated_category_count_at_least_threshold": true,
+          "median_effective_clients_at_most_threshold": true,
+          "image_count_cv_at_most_threshold": true,
+          "box_count_cv_at_most_threshold": true,
+          "each_client_has_minimum_fraction": true
+        },
+        "thresholds": {
+          "min_presence_severity": 0.7,
+          "min_reference_improvement": 0.2,
+          "min_box_severity": 0.6,
+          "min_macro_owner_share": 0.875,
+          "concentrated_share_threshold": 0.85,
+          "min_concentrated_categories": 34,
+          "max_median_effective_clients": 1.7,
+          "max_image_count_cv": 0.001,
+          "max_box_count_cv": 0.17,
+          "min_client_image_fraction": 0.2
+        },
+        "reference_presence_severity": 0.408364909661187,
+        "presence_severity_improvement_over_reference": 0.3082860146795634,
+        "presence_severity_normalized_entropy_complement": 0.7166509243407504,
+        "box_severity_normalized_entropy_complement": 0.7620894271728792,
+        "macro_owner_presence_share": 0.8762334586503515,
+        "macro_owner_box_share": 0.9011035945919096,
+        "macro_max_client_presence_share": 0.8764553905955541,
+        "macro_max_client_box_share": 0.9018379588210182,
+        "categories_at_or_above_concentration_threshold": 34,
+        "median_effective_clients": 1.3347626093208431,
+        "mean_effective_clients": 1.5812433499302223,
+        "image_counts": [
+          26941,
+          26940,
+          26940,
+          26940
+        ],
+        "image_fractions": [
+          0.2500069598463266,
+          0.24999768005122447,
+          0.24999768005122447,
+          0.24999768005122447
+        ],
+        "image_count_cv": 1.6073076600707836e-05,
+        "box_counts": [
+          158145,
+          208574,
+          135867,
+          153645
+        ],
+        "box_count_cv": 0.16468341734533923,
+        "category_coverage_per_client": [
+          46,
+          42,
+          48,
+          45
+        ],
+        "zero_client_category_pairs": 11,
+        "client_pairwise_presence_jsd_bits": {
+          "client_0_vs_1": 0.4406343337765752,
+          "client_0_vs_2": 0.4903102479318804,
+          "client_0_vs_3": 0.5234844147398443,
+          "client_1_vs_2": 0.4867279439969241,
+          "client_1_vs_3": 0.5090704284905707,
+          "client_2_vs_3": 0.36401041923232025
+        },
+        "client_pairwise_box_jsd_bits": {
+          "client_0_vs_1": 0.33887189926288397,
+          "client_0_vs_2": 0.4626426625304948,
+          "client_0_vs_3": 0.48949245051469137,
+          "client_1_vs_2": 0.4401208203967689,
+          "client_1_vs_3": 0.47468127983865904,
+          "client_2_vs_3": 0.36098724481766115
+        },
+        "per_category": [
+          {
+            "yolo_index": 0,
+            "coco_category_id": 1,
+            "name": "person",
+            "owner_client": 0,
+            "presence_counts": [
+              16709,
+              17392,
+              15677,
+              14337
+            ],
+            "presence_shares": [
+              0.260609841690712,
+              0.27126257506043827,
+              0.24451376432972002,
+              0.22361381891912968
+            ],
+            "owner_presence_share": 0.260609841690712,
+            "max_presence_share": 0.27126257506043827,
+            "effective_clients": 3.9895876937581822,
+            "box_counts": [
+              83690,
+              92758,
+              37750,
+              43054
+            ],
+            "box_shares": [
+              0.3253230295585651,
+              0.3605725125557819,
+              0.14674327118933964,
+              0.16736118669631334
+            ],
+            "owner_box_share": 0.3253230295585651,
+            "max_box_share": 0.3605725125557819
+          },
+          {
+            "yolo_index": 1,
+            "coco_category_id": 2,
+            "name": "bicycle",
+            "owner_client": 1,
+            "presence_counts": [
+              129,
+              2908,
+              67,
+              148
+            ],
+            "presence_shares": [
+              0.03966789667896679,
+              0.8942189421894219,
+              0.02060270602706027,
+              0.04551045510455105
+            ],
+            "owner_presence_share": 0.8942189421894219,
+            "max_presence_share": 0.8942189421894219,
+            "effective_clients": 1.566117992979071,
+            "box_counts": [
+              206,
+              6558,
+              93,
+              199
+            ],
+            "box_shares": [
+              0.02919501133786848,
+              0.9294217687074829,
+              0.013180272108843538,
+              0.028202947845804988
+            ],
+            "owner_box_share": 0.9294217687074829,
+            "max_box_share": 0.9294217687074829
+          },
+          {
+            "yolo_index": 2,
+            "coco_category_id": 3,
+            "name": "car",
+            "owner_client": 1,
+            "presence_counts": [
+              1532,
+              6891,
+              3175,
+              653
+            ],
+            "presence_shares": [
+              0.12505101624357196,
+              0.5624846951269284,
+              0.2591625173455228,
+              0.05330177128397682
+            ],
+            "owner_presence_share": 0.5624846951269284,
+            "max_presence_share": 0.5624846951269284,
+            "effective_clients": 2.973829699838576,
+            "box_counts": [
+              5386,
+              26564,
+              9571,
+              2012
+            ],
+            "box_shares": [
+              0.12372223370776193,
+              0.6102037534743757,
+              0.219856201042887,
+              0.046217811774975304
+            ],
+            "owner_box_share": 0.6102037534743757,
+            "max_box_share": 0.6102037534743757
+          },
+          {
+            "yolo_index": 3,
+            "coco_category_id": 4,
+            "name": "motorcycle",
+            "owner_client": 1,
+            "presence_counts": [
+              30,
+              3372,
+              29,
+              71
+            ],
+            "presence_shares": [
+              0.008566533409480296,
+              0.9628783552255854,
+              0.008280982295830954,
+              0.02027412906910337
+            ],
+            "owner_presence_share": 0.9628783552255854,
+            "max_presence_share": 0.9628783552255854,
+            "effective_clients": 1.2164465012316448,
+            "box_counts": [
+              49,
+              8431,
+              44,
+              130
+            ],
+            "box_shares": [
+              0.005662121562283337,
+              0.9742315692165473,
+              0.005084354055927894,
+              0.015021955165241506
+            ],
+            "owner_box_share": 0.9742315692165473,
+            "max_box_share": 0.9742315692165473
+          },
+          {
+            "yolo_index": 4,
+            "coco_category_id": 7,
+            "name": "train",
+            "owner_client": 1,
+            "presence_counts": [
+              13,
+              3547,
+              6,
+              22
+            ],
+            "presence_shares": [
+              0.0036231884057971015,
+              0.9885730211817169,
+              0.0016722408026755853,
+              0.006131549609810479
+            ],
+            "owner_presence_share": 0.9885730211817169,
+            "max_presence_share": 0.9885730211817169,
+            "effective_clients": 1.076433042024455,
+            "box_counts": [
+              15,
+              4527,
+              6,
+              22
+            ],
+            "box_shares": [
+              0.0032822757111597373,
+              0.9905908096280087,
+              0.001312910284463895,
+              0.004814004376367615
+            ],
+            "owner_box_share": 0.9905908096280087,
+            "max_box_share": 0.9905908096280087
+          },
+          {
+            "yolo_index": 5,
+            "coco_category_id": 8,
+            "name": "truck",
+            "owner_client": 1,
+            "presence_counts": [
+              399,
+              4686,
+              863,
+              179
+            ],
+            "presence_shares": [
+              0.06512159294924107,
+              0.7648114901256733,
+              0.14085196670474948,
+              0.029214950220336218
+            ],
+            "owner_presence_share": 0.7648114901256733,
+            "max_presence_share": 0.7648114901256733,
+            "effective_clients": 2.1430718571405394,
+            "box_counts": [
+              576,
+              8292,
+              886,
+              216
+            ],
+            "box_shares": [
+              0.05777331995987964,
+              0.8316950852557673,
+              0.08886659979939819,
+              0.021664994984954864
+            ],
+            "owner_box_share": 0.8316950852557673,
+            "max_box_share": 0.8316950852557673
+          },
+          {
+            "yolo_index": 6,
+            "coco_category_id": 9,
+            "name": "boat",
+            "owner_client": 1,
+            "presence_counts": [
+              317,
+              2600,
+              36,
+              72
+            ],
+            "presence_shares": [
+              0.10479338842975207,
+              0.859504132231405,
+              0.011900826446280991,
+              0.023801652892561982
+            ],
+            "owner_presence_share": 0.859504132231405,
+            "max_presence_share": 0.859504132231405,
+            "effective_clients": 1.6623341652826642,
+            "box_counts": [
+              616,
+              9724,
+              72,
+              164
+            ],
+            "box_shares": [
+              0.058245083207261725,
+              0.9194402420574886,
+              0.00680786686838124,
+              0.015506807866868382
+            ],
+            "owner_box_share": 0.9194402420574886,
+            "max_box_share": 0.9194402420574886
+          },
+          {
+            "yolo_index": 7,
+            "coco_category_id": 15,
+            "name": "bench",
+            "owner_client": 1,
+            "presence_counts": [
+              371,
+              4531,
+              272,
+              396
+            ],
+            "presence_shares": [
+              0.06660682226211849,
+              0.8134649910233394,
+              0.04883303411131059,
+              0.0710951526032316
+            ],
+            "owner_presence_share": 0.8134649910233394,
+            "max_presence_share": 0.8134649910233394,
+            "effective_clients": 1.9813471378841174,
+            "box_counts": [
+              630,
+              8205,
+              410,
+              575
+            ],
+            "box_shares": [
+              0.06415478615071284,
+              0.8355397148676171,
+              0.04175152749490835,
+              0.05855397148676171
+            ],
+            "owner_box_share": 0.8355397148676171,
+            "max_box_share": 0.8355397148676171
+          },
+          {
+            "yolo_index": 8,
+            "coco_category_id": 16,
+            "name": "bird",
+            "owner_client": 1,
+            "presence_counts": [
+              366,
+              2600,
+              69,
+              202
+            ],
+            "presence_shares": [
+              0.11306765523632993,
+              0.8032128514056225,
+              0.021316033364226137,
+              0.062403459993821436
+            ],
+            "owner_presence_share": 0.8032128514056225,
+            "max_presence_share": 0.8032128514056225,
+            "effective_clients": 1.96918515451554,
+            "box_counts": [
+              1008,
+              9162,
+              98,
+              274
+            ],
+            "box_shares": [
+              0.09561752988047809,
+              0.869095048377917,
+              0.009296148738379814,
+              0.025991273003225193
+            ],
+            "owner_box_share": 0.869095048377917,
+            "max_box_share": 0.869095048377917
+          },
+          {
+            "yolo_index": 9,
+            "coco_category_id": 19,
+            "name": "horse",
+            "owner_client": 1,
+            "presence_counts": [
+              94,
+              2798,
+              18,
+              31
+            ],
+            "presence_shares": [
+              0.031961917715062904,
+              0.9513770826249575,
+              0.006120367222033322,
+              0.010540632437946278
+            ],
+            "owner_presence_share": 0.9513770826249575,
+            "max_presence_share": 0.9513770826249575,
+            "effective_clients": 1.2669968394459477,
+            "box_counts": [
+              162,
+              6346,
+              22,
+              37
+            ],
+            "box_shares": [
+              0.02466879853814527,
+              0.9663468859448759,
+              0.0033500837520938024,
+              0.005634231764885031
+            ],
+            "owner_box_share": 0.9663468859448759,
+            "max_box_share": 0.9663468859448759
+          },
+          {
+            "yolo_index": 10,
+            "coco_category_id": 20,
+            "name": "sheep",
+            "owner_client": 0,
+            "presence_counts": [
+              1523,
+              2,
+              1,
+              3
+            ],
+            "presence_shares": [
+              0.9960758665794637,
+              0.0013080444735120995,
+              0.0006540222367560497,
+              0.001962066710268149
+            ],
+            "owner_presence_share": 0.9960758665794637,
+            "max_presence_share": 0.9960758665794637,
+            "effective_clients": 1.0300706591784852,
+            "box_counts": [
+              9214,
+              4,
+              1,
+              4
+            ],
+            "box_shares": [
+              0.9990241786837255,
+              0.0004336983627886805,
+              0.00010842459069717012,
+              0.0004336983627886805
+            ],
+            "owner_box_share": 0.9990241786837255,
+            "max_box_share": 0.9990241786837255
+          },
+          {
+            "yolo_index": 11,
+            "coco_category_id": 23,
+            "name": "bear",
+            "owner_client": 0,
+            "presence_counts": [
+              959,
+              0,
+              1,
+              0
+            ],
+            "presence_shares": [
+              0.9989583333333333,
+              0.0,
+              0.0010416666666666667,
+              0.0
+            ],
+            "owner_presence_share": 0.9989583333333333,
+            "max_presence_share": 0.9989583333333333,
+            "effective_clients": 1.0082278436238046,
+            "box_counts": [
+              1293,
+              0,
+              1,
+              0
+            ],
+            "box_shares": [
+              0.999227202472952,
+              0.0,
+              0.0007727975270479134,
+              0.0
+            ],
+            "owner_box_share": 0.999227202472952,
+            "max_box_share": 0.999227202472952
+          },
+          {
+            "yolo_index": 12,
+            "coco_category_id": 24,
+            "name": "zebra",
+            "owner_client": 0,
+            "presence_counts": [
+              1913,
+              2,
+              1,
+              0
+            ],
+            "presence_shares": [
+              0.9984342379958246,
+              0.0010438413361169101,
+              0.0005219206680584551,
+              0.0
+            ],
+            "owner_presence_share": 0.9984342379958246,
+            "max_presence_share": 0.9984342379958246,
+            "effective_clients": 1.0127556897595653,
+            "box_counts": [
+              5265,
+              3,
+              1,
+              0
+            ],
+            "box_shares": [
+              0.9992408426646422,
+              0.0005693680015183147,
+              0.0001897893338394382,
+              0.0
+            ],
+            "owner_box_share": 0.9992408426646422,
+            "max_box_share": 0.9992408426646422
+          },
+          {
+            "yolo_index": 13,
+            "coco_category_id": 25,
+            "name": "giraffe",
+            "owner_client": 0,
+            "presence_counts": [
+              2527,
+              5,
+              11,
+              3
+            ],
+            "presence_shares": [
+              0.9925373134328358,
+              0.0019638648860958365,
+              0.00432050274941084,
+              0.001178318931657502
+            ],
+            "owner_presence_share": 0.9925373134328358,
+            "max_presence_share": 0.9925373134328358,
+            "effective_clients": 1.0524743253550841,
+            "box_counts": [
+              5100,
+              9,
+              13,
+              6
+            ],
+            "box_shares": [
+              0.9945397815912637,
+              0.0017550702028081124,
+              0.0025351014040561623,
+              0.001170046801872075
+            ],
+            "owner_box_share": 0.9945397815912637,
+            "max_box_share": 0.9945397815912637
+          },
+          {
+            "yolo_index": 14,
+            "coco_category_id": 27,
+            "name": "backpack",
+            "owner_client": 1,
+            "presence_counts": [
+              1055,
+              3697,
+              211,
+              565
+            ],
+            "presence_shares": [
+              0.1908465991316932,
+              0.6687771345875543,
+              0.03816931982633864,
+              0.10220694645441389
+            ],
+            "owner_presence_share": 0.6687771345875543,
+            "max_presence_share": 0.6687771345875543,
+            "effective_clients": 2.5674364534134533,
+            "box_counts": [
+              1723,
+              6035,
+              255,
+              701
+            ],
+            "box_shares": [
+              0.19772779435391324,
+              0.692563690612807,
+              0.029263254532935507,
+              0.08044526050034427
+            ],
+            "owner_box_share": 0.692563690612807,
+            "max_box_share": 0.692563690612807
+          },
+          {
+            "yolo_index": 15,
+            "coco_category_id": 31,
+            "name": "handbag",
+            "owner_client": 1,
+            "presence_counts": [
+              703,
+              4199,
+              1001,
+              938
+            ],
+            "presence_shares": [
+              0.10276275398333577,
+              0.6137991521707352,
+              0.14632363689519076,
+              0.1371144569507382
+            ],
+            "owner_presence_share": 0.6137991521707352,
+            "max_presence_share": 0.6137991521707352,
+            "effective_clients": 2.9655711637351647,
+            "box_counts": [
+              997,
+              8832,
+              1177,
+              1336
+            ],
+            "box_shares": [
+              0.08078107275968238,
+              0.7156052503646086,
+              0.09536541889483066,
+              0.1082482579808783
+            ],
+            "owner_box_share": 0.7156052503646086,
+            "max_box_share": 0.7156052503646086
+          },
+          {
+            "yolo_index": 16,
+            "coco_category_id": 33,
+            "name": "suitcase",
+            "owner_client": 1,
+            "presence_counts": [
+              22,
+              2174,
+              43,
+              163
+            ],
+            "presence_shares": [
+              0.009159034138218152,
+              0.9050791007493755,
+              0.017901748542880933,
+              0.0678601165695254
+            ],
+            "owner_presence_share": 0.9050791007493755,
+            "max_presence_share": 0.9050791007493755,
+            "effective_clients": 1.4737797822542522,
+            "box_counts": [
+              27,
+              5829,
+              51,
+              205
+            ],
+            "box_shares": [
+              0.004417539267015707,
+              0.9536976439790575,
+              0.008344240837696335,
+              0.033540575916230365
+            ],
+            "owner_box_share": 0.9536976439790575,
+            "max_box_share": 0.9536976439790575
+          },
+          {
+            "yolo_index": 17,
+            "coco_category_id": 34,
+            "name": "frisbee",
+            "owner_client": 0,
+            "presence_counts": [
+              2154,
+              20,
+              5,
+              5
+            ],
+            "presence_shares": [
+              0.9862637362637363,
+              0.009157509157509158,
+              0.0022893772893772895,
+              0.0022893772893772895
+            ],
+            "owner_presence_share": 0.9862637362637363,
+            "max_presence_share": 0.9862637362637363,
+            "effective_clients": 1.0881247054052716,
+            "box_counts": [
+              2651,
+              20,
+              5,
+              5
+            ],
+            "box_shares": [
+              0.988810145468109,
+              0.007459903021260724,
+              0.001864975755315181,
+              0.001864975755315181
+            ],
+            "owner_box_share": 0.988810145468109,
+            "max_box_share": 0.988810145468109
+          },
+          {
+            "yolo_index": 18,
+            "coco_category_id": 35,
+            "name": "skis",
+            "owner_client": 0,
+            "presence_counts": [
+              3060,
+              16,
+              1,
+              5
+            ],
+            "presence_shares": [
+              0.9928617780661908,
+              0.005191434133679429,
+              0.0003244646333549643,
+              0.0016223231667748216
+            ],
+            "owner_presence_share": 0.9928617780661908,
+            "max_presence_share": 0.9928617780661908,
+            "effective_clients": 1.0485955159498535,
+            "box_counts": [
+              6581,
+              32,
+              1,
+              9
+            ],
+            "box_shares": [
+              0.9936584629322059,
+              0.004831647289747849,
+              0.00015098897780462027,
+              0.0013589008002415823
+            ],
+            "owner_box_share": 0.9936584629322059,
+            "max_box_share": 0.9936584629322059
+          },
+          {
+            "yolo_index": 19,
+            "coco_category_id": 38,
+            "name": "kite",
+            "owner_client": 0,
+            "presence_counts": [
+              2219,
+              37,
+              3,
+              2
+            ],
+            "presence_shares": [
+              0.9814241486068112,
+              0.016364440513047324,
+              0.0013268465280849183,
+              0.0008845643520566122
+            ],
+            "owner_presence_share": 0.9814241486068112,
+            "max_presence_share": 0.9814241486068112,
+            "effective_clients": 1.1059586507195052,
+            "box_counts": [
+              8720,
+              74,
+              5,
+              3
+            ],
+            "box_shares": [
+              0.9906839354692115,
+              0.00840718018632129,
+              0.0005680527152919791,
+              0.00034083162917518747
+            ],
+            "owner_box_share": 0.9906839354692115,
+            "max_box_share": 0.9906839354692115
+          },
+          {
+            "yolo_index": 20,
+            "coco_category_id": 42,
+            "name": "surfboard",
+            "owner_client": 0,
+            "presence_counts": [
+              3411,
+              57,
+              3,
+              15
+            ],
+            "presence_shares": [
+              0.9784853700516352,
+              0.016351118760757316,
+              0.0008605851979345956,
+              0.004302925989672977
+            ],
+            "owner_presence_share": 0.9784853700516352,
+            "max_presence_share": 0.9784853700516352,
+            "effective_clients": 1.1253109653569344,
+            "box_counts": [
+              5979,
+              84,
+              14,
+              18
+            ],
+            "box_shares": [
+              0.9809680065627564,
+              0.013781788351107466,
+              0.0022969647251845776,
+              0.0029532403609515995
+            ],
+            "owner_box_share": 0.9809680065627564,
+            "max_box_share": 0.9809680065627564
+          },
+          {
+            "yolo_index": 21,
+            "coco_category_id": 44,
+            "name": "bottle",
+            "owner_client": 2,
+            "presence_counts": [
+              900,
+              442,
+              5187,
+              1972
+            ],
+            "presence_shares": [
+              0.10586989765909893,
+              0.0519938830725797,
+              0.6101635101752735,
+              0.23197270909304787
+            ],
+            "owner_presence_share": 0.6101635101752735,
+            "max_presence_share": 0.6101635101752735,
+            "effective_clients": 2.8062351990309544,
+            "box_counts": [
+              2102,
+              896,
+              16579,
+              4493
+            ],
+            "box_shares": [
+              0.08732862484420441,
+              0.03722476111341919,
+              0.6887827170751973,
+              0.18666389696717905
+            ],
+            "owner_box_share": 0.6887827170751973,
+            "max_box_share": 0.6887827170751973
+          },
+          {
+            "yolo_index": 22,
+            "coco_category_id": 48,
+            "name": "fork",
+            "owner_client": 2,
+            "presence_counts": [
+              52,
+              6,
+              3320,
+              177
+            ],
+            "presence_shares": [
+              0.014627285513361463,
+              0.0016877637130801688,
+              0.9338959212376934,
+              0.049789029535864976
+            ],
+            "owner_presence_share": 0.9338959212376934,
+            "max_presence_share": 0.9338959212376934,
+            "effective_clients": 1.3308370928186144,
+            "box_counts": [
+              78,
+              8,
+              5142,
+              246
+            ],
+            "box_shares": [
+              0.014249177932042383,
+              0.0014614541468761417,
+              0.9393496529046401,
+              0.04493971501644136
+            ],
+            "owner_box_share": 0.9393496529046401,
+            "max_box_share": 0.9393496529046401
+          },
+          {
+            "yolo_index": 23,
+            "coco_category_id": 50,
+            "name": "spoon",
+            "owner_client": 2,
+            "presence_counts": [
+              83,
+              7,
+              3186,
+              253
+            ],
+            "presence_shares": [
+              0.02351941059790309,
+              0.0019835647492207425,
+              0.9028053272881836,
+              0.07169169736469255
+            ],
+            "owner_presence_share": 0.9028053272881836,
+            "max_presence_share": 0.9028053272881836,
+            "effective_clients": 1.4648968044935602,
+            "box_counts": [
+              126,
+              9,
+              5680,
+              344
+            ],
+            "box_shares": [
+              0.020457866536775452,
+              0.0014612761811982464,
+              0.9222276343562267,
+              0.055853222925799646
+            ],
+            "owner_box_share": 0.9222276343562267,
+            "max_box_share": 0.9222276343562267
+          },
+          {
+            "yolo_index": 24,
+            "coco_category_id": 51,
+            "name": "bowl",
+            "owner_client": 2,
+            "presence_counts": [
+              264,
+              87,
+              5300,
+              1460
+            ],
+            "presence_shares": [
+              0.037125580087188866,
+              0.01223456616509633,
+              0.7453241456897765,
+              0.20531570805793842
+            ],
+            "owner_presence_share": 0.7453241456897765,
+            "max_presence_share": 0.7453241456897765,
+            "effective_clients": 2.0550101607559865,
+            "box_counts": [
+              406,
+              148,
+              11295,
+              2474
+            ],
+            "box_shares": [
+              0.028346016895901698,
+              0.010333030789639042,
+              0.7885917754660337,
+              0.17272917684842562
+            ],
+            "owner_box_share": 0.7885917754660337,
+            "max_box_share": 0.7885917754660337
+          },
+          {
+            "yolo_index": 25,
+            "coco_category_id": 52,
+            "name": "banana",
+            "owner_client": 3,
+            "presence_counts": [
+              15,
+              16,
+              246,
+              1966
+            ],
+            "presence_shares": [
+              0.006687472135532769,
+              0.007133303611234953,
+              0.10967454302273741,
+              0.8765046812304949
+            ],
+            "owner_presence_share": 0.8765046812304949,
+            "max_presence_share": 0.8765046812304949,
+            "effective_clients": 1.5321763686635963,
+            "box_counts": [
+              29,
+              41,
+              428,
+              8697
+            ],
+            "box_shares": [
+              0.0031538879825992387,
+              0.004458945078847199,
+              0.046547036432843934,
+              0.9458401305057096
+            ],
+            "owner_box_share": 0.9458401305057096,
+            "max_box_share": 0.9458401305057096
+          },
+          {
+            "yolo_index": 26,
+            "coco_category_id": 53,
+            "name": "apple",
+            "owner_client": 3,
+            "presence_counts": [
+              9,
+              5,
+              205,
+              1367
+            ],
+            "presence_shares": [
+              0.005674653215636823,
+              0.0031525851197982345,
+              0.12925598991172763,
+              0.8619167717528373
+            ],
+            "owner_presence_share": 0.8619167717528373,
+            "max_presence_share": 0.8619167717528373,
+            "effective_clients": 1.5527627944782276,
+            "box_counts": [
+              14,
+              11,
+              439,
+              5312
+            ],
+            "box_shares": [
+              0.0024238227146814403,
+              0.001904432132963989,
+              0.07600415512465374,
+              0.9196675900277008
+            ],
+            "owner_box_share": 0.9196675900277008,
+            "max_box_share": 0.9196675900277008
+          },
+          {
+            "yolo_index": 27,
+            "coco_category_id": 54,
+            "name": "sandwich",
+            "owner_client": 2,
+            "presence_counts": [
+              29,
+              3,
+              2245,
+              88
+            ],
+            "presence_shares": [
+              0.01226215644820296,
+              0.0012684989429175475,
+              0.9492600422832981,
+              0.037209302325581395
+            ],
+            "owner_presence_share": 0.9492600422832981,
+            "max_presence_share": 0.9492600422832981,
+            "effective_clients": 1.2640526135827903,
+            "box_counts": [
+              52,
+              3,
+              4175,
+              126
+            ],
+            "box_shares": [
+              0.011937557392102846,
+              0.0006887052341597796,
+              0.9584481175390266,
+              0.028925619834710745
+            ],
+            "owner_box_share": 0.9584481175390266,
+            "max_box_share": 0.9584481175390266
+          },
+          {
+            "yolo_index": 28,
+            "coco_category_id": 55,
+            "name": "orange",
+            "owner_client": 3,
+            "presence_counts": [
+              9,
+              4,
+              270,
+              1416
+            ],
+            "presence_shares": [
+              0.00529723366686286,
+              0.002354326074161271,
+              0.15891701000588582,
+              0.8334314302530901
+            ],
+            "owner_presence_share": 0.8334314302530901,
+            "max_presence_share": 0.8334314302530901,
+            "effective_clients": 1.626076127967716,
+            "box_counts": [
+              23,
+              8,
+              539,
+              5732
+            ],
+            "box_shares": [
+              0.0036496350364963502,
+              0.0012694382735639479,
+              0.08552840368137099,
+              0.9095525230085687
+            ],
+            "owner_box_share": 0.9095525230085687,
+            "max_box_share": 0.9095525230085687
+          },
+          {
+            "yolo_index": 29,
+            "coco_category_id": 56,
+            "name": "broccoli",
+            "owner_client": 2,
+            "presence_counts": [
+              0,
+              0,
+              1864,
+              75
+            ],
+            "presence_shares": [
+              0.0,
+              0.0,
+              0.9613202681794739,
+              0.038679731820526045
+            ],
+            "owner_presence_share": 0.9613202681794739,
+            "max_presence_share": 0.9613202681794739,
+            "effective_clients": 1.1778907327203942,
+            "box_counts": [
+              0,
+              0,
+              7101,
+              160
+            ],
+            "box_shares": [
+              0.0,
+              0.0,
+              0.977964467704173,
+              0.022035532295827023
+            ],
+            "owner_box_share": 0.977964467704173,
+            "max_box_share": 0.977964467704173
+          },
+          {
+            "yolo_index": 30,
+            "coco_category_id": 57,
+            "name": "carrot",
+            "owner_client": 2,
+            "presence_counts": [
+              15,
+              3,
+              1576,
+              89
+            ],
+            "presence_shares": [
+              0.008912655971479501,
+              0.0017825311942959,
+              0.936423054070113,
+              0.052881758764111705
+            ],
+            "owner_presence_share": 0.936423054070113,
+            "max_presence_share": 0.936423054070113,
+            "effective_clients": 1.3103852892172922,
+            "box_counts": [
+              28,
+              6,
+              7421,
+              303
+            ],
+            "box_shares": [
+              0.003609177623098737,
+              0.0007733952049497294,
+              0.9565609693219902,
+              0.03905645784996133
+            ],
+            "owner_box_share": 0.9565609693219902,
+            "max_box_share": 0.9565609693219902
+          },
+          {
+            "yolo_index": 31,
+            "coco_category_id": 59,
+            "name": "pizza",
+            "owner_client": 2,
+            "presence_counts": [
+              14,
+              5,
+              3092,
+              55
+            ],
+            "presence_shares": [
+              0.004421983575489577,
+              0.0015792798483891346,
+              0.9766266582438408,
+              0.01737207833228048
+            ],
+            "owner_presence_share": 0.9766266582438408,
+            "max_presence_share": 0.9766266582438408,
+            "effective_clients": 1.1361724127401793,
+            "box_counts": [
+              22,
+              7,
+              5690,
+              88
+            ],
+            "box_shares": [
+              0.0037885310831754777,
+              0.0012054417082831067,
+              0.9798519028758395,
+              0.015154124332701911
+            ],
+            "owner_box_share": 0.9798519028758395,
+            "max_box_share": 0.9798519028758395
+          },
+          {
+            "yolo_index": 32,
+            "coco_category_id": 60,
+            "name": "donut",
+            "owner_client": 0,
+            "presence_counts": [
+              1409,
+              3,
+              80,
+              31
+            ],
+            "presence_shares": [
+              0.9251477347340775,
+              0.001969796454366382,
+              0.05252790544977019,
+              0.020354563361785948
+            ],
+            "owner_presence_share": 0.9251477347340775,
+            "max_presence_share": 0.9251477347340775,
+            "effective_clients": 1.3747725513105682,
+            "box_counts": [
+              6693,
+              3,
+              205,
+              104
+            ],
+            "box_shares": [
+              0.9554603854389722,
+              0.00042826552462526765,
+              0.02926481084939329,
+              0.014846538187009279
+            ],
+            "owner_box_share": 0.9554603854389722,
+            "max_box_share": 0.9554603854389722
+          },
+          {
+            "yolo_index": 33,
+            "coco_category_id": 62,
+            "name": "chair",
+            "owner_client": 3,
+            "presence_counts": [
+              653,
+              1406,
+              3195,
+              7520
+            ],
+            "presence_shares": [
+              0.0511194614059809,
+              0.11006732425238766,
+              0.2501174260216064,
+              0.588695788320025
+            ],
+            "owner_presence_share": 0.588695788320025,
+            "max_presence_share": 0.588695788320025,
+            "effective_clients": 2.867460182402101,
+            "box_counts": [
+              1655,
+              4418,
+              9272,
+              22728
+            ],
+            "box_shares": [
+              0.04346912510177816,
+              0.11604023848921809,
+              0.24353216189950883,
+              0.5969584745094949
+            ],
+            "owner_box_share": 0.5969584745094949,
+            "max_box_share": 0.5969584745094949
+          },
+          {
+            "yolo_index": 34,
+            "coco_category_id": 65,
+            "name": "bed",
+            "owner_client": 3,
+            "presence_counts": [
+              64,
+              127,
+              83,
+              3408
+            ],
+            "presence_shares": [
+              0.017381857686040194,
+              0.034492123845736015,
+              0.022542096686583378,
+              0.9255839217816404
+            ],
+            "owner_presence_share": 0.9255839217816404,
+            "max_presence_share": 0.9255839217816404,
+            "effective_clients": 1.410066185262379,
+            "box_counts": [
+              66,
+              136,
+              91,
+              3899
+            ],
+            "box_shares": [
+              0.015744274809160304,
+              0.03244274809160305,
+              0.021708015267175574,
+              0.930104961832061
+            ],
+            "owner_box_share": 0.930104961832061,
+            "max_box_share": 0.930104961832061
+          },
+          {
+            "yolo_index": 35,
+            "coco_category_id": 70,
+            "name": "toilet",
+            "owner_client": 0,
+            "presence_counts": [
+              3266,
+              7,
+              13,
+              67
+            ],
+            "presence_shares": [
+              0.9740530867879511,
+              0.0020876826722338203,
+              0.0038771249627199524,
+              0.01998210557709514
+            ],
+            "owner_presence_share": 0.9740530867879511,
+            "max_presence_share": 0.9740530867879511,
+            "effective_clients": 1.1482150428019746,
+            "box_counts": [
+              4059,
+              7,
+              13,
+              70
+            ],
+            "box_shares": [
+              0.9783080260303688,
+              0.0016871535309713184,
+              0.0031332851289467343,
+              0.016871535309713182
+            ],
+            "owner_box_share": 0.9783080260303688,
+            "max_box_share": 0.9783080260303688
+          },
+          {
+            "yolo_index": 36,
+            "coco_category_id": 72,
+            "name": "tv",
+            "owner_client": 3,
+            "presence_counts": [
+              60,
+              98,
+              272,
+              4131
+            ],
+            "presence_shares": [
+              0.0131550098662574,
+              0.021486516114887087,
+              0.059636044727033544,
+              0.905722429291822
+            ],
+            "owner_presence_share": 0.905722429291822,
+            "max_presence_share": 0.905722429291822,
+            "effective_clients": 1.4878310165780497,
+            "box_counts": [
+              71,
+              159,
+              306,
+              5267
+            ],
+            "box_shares": [
+              0.0122350508357746,
+              0.02739962088574875,
+              0.052731345855591936,
+              0.9076339824228847
+            ],
+            "owner_box_share": 0.9076339824228847,
+            "max_box_share": 0.9076339824228847
+          },
+          {
+            "yolo_index": 37,
+            "coco_category_id": 73,
+            "name": "laptop",
+            "owner_client": 3,
+            "presence_counts": [
+              30,
+              43,
+              152,
+              3299
+            ],
+            "presence_shares": [
+              0.00851305334846765,
+              0.012202043132803632,
+              0.043132803632236094,
+              0.9361520998864926
+            ],
+            "owner_presence_share": 0.9361520998864926,
+            "max_presence_share": 0.9361520998864926,
+            "effective_clients": 1.338688125823072,
+            "box_counts": [
+              35,
+              54,
+              176,
+              4695
+            ],
+            "box_shares": [
+              0.007056451612903226,
+              0.010887096774193548,
+              0.035483870967741936,
+              0.9465725806451613
+            ],
+            "owner_box_share": 0.9465725806451613,
+            "max_box_share": 0.9465725806451613
+          },
+          {
+            "yolo_index": 38,
+            "coco_category_id": 74,
+            "name": "mouse",
+            "owner_client": 3,
+            "presence_counts": [
+              5,
+              0,
+              11,
+              1860
+            ],
+            "presence_shares": [
+              0.0026652452025586353,
+              0.0,
+              0.005863539445628998,
+              0.9914712153518124
+            ],
+            "owner_presence_share": 0.9914712153518124,
+            "max_presence_share": 0.9914712153518124,
+            "effective_clients": 1.0559313598863072,
+            "box_counts": [
+              5,
+              0,
+              11,
+              2245
+            ],
+            "box_shares": [
+              0.0022114108801415304,
+              0.0,
+              0.004865103936311367,
+              0.9929234851835471
+            ],
+            "owner_box_share": 0.9929234851835471,
+            "max_box_share": 0.9929234851835471
+          },
+          {
+            "yolo_index": 39,
+            "coco_category_id": 75,
+            "name": "remote",
+            "owner_client": 3,
+            "presence_counts": [
+              14,
+              4,
+              92,
+              2966
+            ],
+            "presence_shares": [
+              0.004551365409622887,
+              0.0013003901170351106,
+              0.02990897269180754,
+              0.9642392717815345
+            ],
+            "owner_presence_share": 0.9642392717815345,
+            "max_presence_share": 0.9642392717815345,
+            "effective_clients": 1.1891819709161076,
+            "box_counts": [
+              18,
+              5,
+              137,
+              5540
+            ],
+            "box_shares": [
+              0.003157894736842105,
+              0.0008771929824561404,
+              0.024035087719298246,
+              0.9719298245614035
+            ],
+            "owner_box_share": 0.9719298245614035,
+            "max_box_share": 0.9719298245614035
+          },
+          {
+            "yolo_index": 40,
+            "coco_category_id": 78,
+            "name": "microwave",
+            "owner_client": 2,
+            "presence_counts": [
+              5,
+              0,
+              1506,
+              36
+            ],
+            "presence_shares": [
+              0.003232062055591467,
+              0.0,
+              0.97349709114415,
+              0.023270846800258566
+            ],
+            "owner_presence_share": 0.97349709114415,
+            "max_presence_share": 0.97349709114415,
+            "effective_clients": 1.141330323309461,
+            "box_counts": [
+              5,
+              0,
+              1630,
+              37
+            ],
+            "box_shares": [
+              0.0029904306220095694,
+              0.0,
+              0.9748803827751196,
+              0.022129186602870814
+            ],
+            "owner_box_share": 0.9748803827751196,
+            "max_box_share": 0.9748803827751196
+          },
+          {
+            "yolo_index": 41,
+            "coco_category_id": 79,
+            "name": "oven",
+            "owner_client": 2,
+            "presence_counts": [
+              22,
+              1,
+              2752,
+              102
+            ],
+            "presence_shares": [
+              0.0076468543621828295,
+              0.0003475842891901286,
+              0.956551963851234,
+              0.035453597497393116
+            ],
+            "owner_presence_share": 0.956551963851234,
+            "max_presence_share": 0.956551963851234,
+            "effective_clients": 1.2225313052497646,
+            "box_counts": [
+              22,
+              1,
+              3204,
+              107
+            ],
+            "box_shares": [
+              0.0065986802639472104,
+              0.00029994001199760045,
+              0.9610077984403119,
+              0.032093581283743254
+            ],
+            "owner_box_share": 0.9610077984403119,
+            "max_box_share": 0.9610077984403119
+          },
+          {
+            "yolo_index": 42,
+            "coco_category_id": 80,
+            "name": "toaster",
+            "owner_client": 2,
+            "presence_counts": [
+              0,
+              0,
+              217,
+              0
+            ],
+            "presence_shares": [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            "owner_presence_share": 1.0,
+            "max_presence_share": 1.0,
+            "effective_clients": 1.0,
+            "box_counts": [
+              0,
+              0,
+              225,
+              0
+            ],
+            "box_shares": [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            "owner_box_share": 1.0,
+            "max_box_share": 1.0
+          },
+          {
+            "yolo_index": 43,
+            "coco_category_id": 82,
+            "name": "refrigerator",
+            "owner_client": 2,
+            "presence_counts": [
+              23,
+              2,
+              2199,
+              136
+            ],
+            "presence_shares": [
+              0.009745762711864408,
+              0.000847457627118644,
+              0.9317796610169492,
+              0.0576271186440678
+            ],
+            "owner_presence_share": 0.9317796610169492,
+            "max_presence_share": 0.9317796610169492,
+            "effective_clients": 1.3250083812324618,
+            "box_counts": [
+              23,
+              2,
+              2468,
+              141
+            ],
+            "box_shares": [
+              0.008731966590736523,
+              0.0007593014426727411,
+              0.9369779802581625,
+              0.05353075170842825
+            ],
+            "owner_box_share": 0.9369779802581625,
+            "max_box_share": 0.9369779802581625
+          },
+          {
+            "yolo_index": 44,
+            "coco_category_id": 84,
+            "name": "book",
+            "owner_client": 3,
+            "presence_counts": [
+              173,
+              259,
+              576,
+              4324
+            ],
+            "presence_shares": [
+              0.03244561140285071,
+              0.048574643660915226,
+              0.10802700675168792,
+              0.8109527381845462
+            ],
+            "owner_presence_share": 0.8109527381845462,
+            "max_presence_share": 0.8109527381845462,
+            "effective_clients": 1.9512753580263598,
+            "box_counts": [
+              565,
+              592,
+              1934,
+              20986
+            ],
+            "box_shares": [
+              0.02346637870166549,
+              0.024587780869709683,
+              0.08032562196286913,
+              0.8716202184657557
+            ],
+            "owner_box_share": 0.8716202184657557,
+            "max_box_share": 0.8716202184657557
+          },
+          {
+            "yolo_index": 45,
+            "coco_category_id": 85,
+            "name": "clock",
+            "owner_client": 3,
+            "presence_counts": [
+              82,
+              444,
+              418,
+              3715
+            ],
+            "presence_shares": [
+              0.01760034342133505,
+              0.0952994204764971,
+              0.08971882378192746,
+              0.7973814123202404
+            ],
+            "owner_presence_share": 0.7973814123202404,
+            "max_presence_share": 0.7973814123202404,
+            "effective_clients": 1.9976859232080064,
+            "box_counts": [
+              88,
+              553,
+              442,
+              5237
+            ],
+            "box_shares": [
+              0.013924050632911392,
+              0.0875,
+              0.06993670886075949,
+              0.8286392405063291
+            ],
+            "owner_box_share": 0.8286392405063291,
+            "max_box_share": 0.8286392405063291
+          },
+          {
+            "yolo_index": 46,
+            "coco_category_id": 86,
+            "name": "vase",
+            "owner_client": 3,
+            "presence_counts": [
+              112,
+              16,
+              510,
+              2955
+            ],
+            "presence_shares": [
+              0.031171722794322294,
+              0.004453103256331756,
+              0.14194266629557473,
+              0.8224325076537712
+            ],
+            "owner_presence_share": 0.8224325076537712,
+            "max_presence_share": 0.8224325076537712,
+            "effective_clients": 1.7684731274126595,
+            "box_counts": [
+              136,
+              18,
+              781,
+              5642
+            ],
+            "box_shares": [
+              0.020678120723734227,
+              0.0027368100957883535,
+              0.11874714915615021,
+              0.8578379200243272
+            ],
+            "owner_box_share": 0.8578379200243272,
+            "max_box_share": 0.8578379200243272
+          },
+          {
+            "yolo_index": 47,
+            "coco_category_id": 90,
+            "name": "toothbrush",
+            "owner_client": 0,
+            "presence_counts": [
+              1001,
+              0,
+              4,
+              2
+            ],
+            "presence_shares": [
+              0.9940417080436942,
+              0.0,
+              0.003972194637537239,
+              0.0019860973187686196
+            ],
+            "owner_presence_share": 0.9940417080436942,
+            "max_presence_share": 0.9940417080436942,
+            "effective_clients": 1.041078507909964,
+            "box_counts": [
+              1936,
+              0,
+              7,
+              2
+            ],
+            "box_shares": [
+              0.9953727506426735,
+              0.0,
+              0.0035989717223650387,
+              0.0010282776349614395
+            ],
+            "owner_box_share": 0.9953727506426735,
+            "max_box_share": 0.9953727506426735
+          }
+        ],
+        "candidate_name": "candidate_a_exact_equal_capacity",
+        "capacity_policy": "exact_equal_image_capacity",
+        "capacity_lower": [
+          26941,
+          26940,
+          26940,
+          26940
+        ],
+        "capacity_upper": [
+          26941,
+          26940,
+          26940,
+          26940
+        ],
+        "capacity_solver": {
+          "initial_argmax_counts": [
+            37158,
+            32913,
+            15683,
+            22007
+          ],
+          "post_rebalance_counts": [
+            26941,
+            26940,
+            26940,
+            26940
+          ],
+          "images_moved_for_capacity": 16190,
+          "utility_before_capacity": 43.05576826195446,
+          "utility_after_capacity": 42.35477381345374
+        },
+        "swap_solver": {
+          "pair_swap_sweeps": 8,
+          "accepted_pair_swaps": 2675,
+          "utility_before_swaps": 42.35477381345374,
+          "utility_after_swaps": 42.417335972775305
+        }
+      }
+    },
+    "candidate_b_capacity_plus_or_minus_10_percent": {
+      "policy": "image_capacity_plus_or_minus_10.0_percent",
+      "pass": false,
+      "metrics": {
+        "pass": false,
+        "condition": "noniid_severe",
+        "checks": {
+          "assignment_length_matches_universe": true,
+          "all_client_ids_valid": true,
+          "image_union_count_matches": true,
+          "client_capacity_bounds_hold": true,
+          "presence_totals_preserved": true,
+          "annotation_totals_preserved": true,
+          "all_annotations_preserved": true,
+          "owner_groups_are_12_each": true,
+          "presence_severity_at_least_threshold": true,
+          "presence_severity_improves_reference": true,
+          "box_severity_at_least_threshold": true,
+          "macro_owner_presence_share_at_least_threshold": true,
+          "concentrated_category_count_at_least_threshold": true,
+          "median_effective_clients_at_most_threshold": true,
+          "image_count_cv_at_most_threshold": false,
+          "box_count_cv_at_most_threshold": false,
+          "each_client_has_minimum_fraction": true
+        },
+        "thresholds": {
+          "min_presence_severity": 0.7,
+          "min_reference_improvement": 0.2,
+          "min_box_severity": 0.6,
+          "min_macro_owner_share": 0.875,
+          "concentrated_share_threshold": 0.85,
+          "min_concentrated_categories": 34,
+          "max_median_effective_clients": 1.7,
+          "max_image_count_cv": 0.001,
+          "max_box_count_cv": 0.17,
+          "min_client_image_fraction": 0.2
+        },
+        "reference_presence_severity": 0.408364909661187,
+        "presence_severity_improvement_over_reference": 0.3161482499418834,
+        "presence_severity_normalized_entropy_complement": 0.7245131596030704,
+        "box_severity_normalized_entropy_complement": 0.7721364844779934,
+        "macro_owner_presence_share": 0.8838553319197612,
+        "macro_owner_box_share": 0.9082620160438039,
+        "macro_max_client_presence_share": 0.8838553319197612,
+        "macro_max_client_box_share": 0.9090719384804289,
+        "categories_at_or_above_concentration_threshold": 35,
+        "median_effective_clients": 1.33931004849952,
+        "mean_effective_clients": 1.5526474118955573,
+        "image_counts": [
+          29634,
+          29635,
+          24246,
+          24246
+        ],
+        "image_fractions": [
+          0.2749974480563469,
+          0.27500672785144903,
+          0.22499791204610203,
+          0.22499791204610203
+        ],
+        "image_count_cv": 0.10000835267666595,
+        "box_counts": [
+          161232,
+          223866,
+          119563,
+          151570
+        ],
+        "box_count_cv": 0.23051505479236264,
+        "category_coverage_per_client": [
+          46,
+          43,
+          48,
+          45
+        ],
+        "zero_client_category_pairs": 10,
+        "client_pairwise_presence_jsd_bits": {
+          "client_0_vs_1": 0.43507195070507976,
+          "client_0_vs_2": 0.5059780352636416,
+          "client_0_vs_3": 0.5399858975266045,
+          "client_1_vs_2": 0.5386153764462049,
+          "client_1_vs_3": 0.5171944582624812,
+          "client_2_vs_3": 0.37658096582371303
+        },
+        "client_pairwise_box_jsd_bits": {
+          "client_0_vs_1": 0.3463953403100859,
+          "client_0_vs_2": 0.5056371894593618,
+          "client_0_vs_3": 0.49877012111703733,
+          "client_1_vs_2": 0.5186992912839449,
+          "client_1_vs_3": 0.4825446539493619,
+          "client_2_vs_3": 0.3694905623950897
+        },
+        "per_category": [
+          {
+            "yolo_index": 0,
+            "coco_category_id": 1,
+            "name": "person",
+            "owner_client": 0,
+            "presence_counts": [
+              19419,
+              19037,
+              14231,
+              11428
+            ],
+            "presence_shares": [
+              0.3028776417375029,
+              0.29691959759806597,
+              0.22196053965530688,
+              0.17824222100912424
+            ],
+            "owner_presence_share": 0.3028776417375029,
+            "max_presence_share": 0.3028776417375029,
+            "effective_clients": 3.9111001627170907,
+            "box_counts": [
+              88768,
+              98769,
+              29940,
+              39775
+            ],
+            "box_shares": [
+              0.34506242905788875,
+              0.38393870601589103,
+              0.11638393481877692,
+              0.1546149301074433
+            ],
+            "owner_box_share": 0.34506242905788875,
+            "max_box_share": 0.38393870601589103
+          },
+          {
+            "yolo_index": 1,
+            "coco_category_id": 2,
+            "name": "bicycle",
+            "owner_client": 1,
+            "presence_counts": [
+              121,
+              2921,
+              59,
+              151
+            ],
+            "presence_shares": [
+              0.03720787207872079,
+              0.8982164821648216,
+              0.01814268142681427,
+              0.0464329643296433
+            ],
+            "owner_presence_share": 0.8982164821648216,
+            "max_presence_share": 0.8982164821648216,
+            "effective_clients": 1.5436633692867678,
+            "box_counts": [
+              186,
+              6588,
+              75,
+              207
+            ],
+            "box_shares": [
+              0.026360544217687076,
+              0.9336734693877551,
+              0.010629251700680272,
+              0.029336734693877552
+            ],
+            "owner_box_share": 0.9336734693877551,
+            "max_box_share": 0.9336734693877551
+          },
+          {
+            "yolo_index": 2,
+            "coco_category_id": 3,
+            "name": "car",
+            "owner_client": 1,
+            "presence_counts": [
+              1433,
+              8226,
+              1664,
+              928
+            ],
+            "presence_shares": [
+              0.11697004326177454,
+              0.6714553913966207,
+              0.1358256468859685,
+              0.07574891845563628
+            ],
+            "owner_presence_share": 0.6714553913966207,
+            "max_presence_share": 0.6714553913966207,
+            "effective_clients": 2.6779775916266373,
+            "box_counts": [
+              4029,
+              34221,
+              2800,
+              2483
+            ],
+            "box_shares": [
+              0.09255047894700572,
+              0.7860933085245676,
+              0.06431902235086026,
+              0.05703719017756644
+            ],
+            "owner_box_share": 0.7860933085245676,
+            "max_box_share": 0.7860933085245676
+          },
+          {
+            "yolo_index": 3,
+            "coco_category_id": 4,
+            "name": "motorcycle",
+            "owner_client": 1,
+            "presence_counts": [
+              26,
+              3382,
+              18,
+              76
+            ],
+            "presence_shares": [
+              0.0074243289548829245,
+              0.9657338663620788,
+              0.005139920045688178,
+              0.021701884637350087
+            ],
+            "owner_presence_share": 0.9657338663620788,
+            "max_presence_share": 0.9657338663620788,
+            "effective_clients": 1.1975654148664148,
+            "box_counts": [
+              36,
+              8447,
+              33,
+              138
+            ],
+            "box_shares": [
+              0.004159926045759187,
+              0.9760804252368847,
+              0.003813265541945921,
+              0.015946383175410216
+            ],
+            "owner_box_share": 0.9760804252368847,
+            "max_box_share": 0.9760804252368847
+          },
+          {
+            "yolo_index": 4,
+            "coco_category_id": 7,
+            "name": "train",
+            "owner_client": 1,
+            "presence_counts": [
+              13,
+              3523,
+              4,
+              48
+            ],
+            "presence_shares": [
+              0.0036231884057971015,
+              0.9818840579710145,
+              0.0011148272017837235,
+              0.013377926421404682
+            ],
+            "owner_presence_share": 0.9818840579710145,
+            "max_presence_share": 0.9818840579710145,
+            "effective_clients": 1.1091664228283484,
+            "box_counts": [
+              15,
+              4503,
+              4,
+              48
+            ],
+            "box_shares": [
+              0.0032822757111597373,
+              0.9853391684901531,
+              0.00087527352297593,
+              0.01050328227571116
+            ],
+            "owner_box_share": 0.9853391684901531,
+            "max_box_share": 0.9853391684901531
+          },
+          {
+            "yolo_index": 5,
+            "coco_category_id": 8,
+            "name": "truck",
+            "owner_client": 1,
+            "presence_counts": [
+              384,
+              5462,
+              80,
+              201
+            ],
+            "presence_shares": [
+              0.06267341276317936,
+              0.8914640117512649,
+              0.013056960992329036,
+              0.0328056144932267
+            ],
+            "owner_presence_share": 0.8914640117512649,
+            "max_presence_share": 0.8914640117512649,
+            "effective_clients": 1.5601205341737516,
+            "box_counts": [
+              554,
+              9076,
+              98,
+              242
+            ],
+            "box_shares": [
+              0.0555667001003009,
+              0.9103309929789368,
+              0.00982948846539619,
+              0.024272818455366097
+            ],
+            "owner_box_share": 0.9103309929789368,
+            "max_box_share": 0.9103309929789368
+          },
+          {
+            "yolo_index": 6,
+            "coco_category_id": 9,
+            "name": "boat",
+            "owner_client": 1,
+            "presence_counts": [
+              297,
+              2613,
+              31,
+              84
+            ],
+            "presence_shares": [
+              0.09818181818181818,
+              0.8638016528925619,
+              0.010247933884297521,
+              0.027768595041322314
+            ],
+            "owner_presence_share": 0.8638016528925619,
+            "max_presence_share": 0.8638016528925619,
+            "effective_clients": 1.6500498930722485,
+            "box_counts": [
+              552,
+              9781,
+              65,
+              178
+            ],
+            "box_shares": [
+              0.05219364599092285,
+              0.9248298033282905,
+              0.006145990922844176,
+              0.016830559757942513
+            ],
+            "owner_box_share": 0.9248298033282905,
+            "max_box_share": 0.9248298033282905
+          },
+          {
+            "yolo_index": 7,
+            "coco_category_id": 15,
+            "name": "bench",
+            "owner_client": 1,
+            "presence_counts": [
+              361,
+              4529,
+              245,
+              435
+            ],
+            "presence_shares": [
+              0.06481149012567325,
+              0.8131059245960502,
+              0.04398563734290844,
+              0.07809694793536805
+            ],
+            "owner_presence_share": 0.8131059245960502,
+            "max_presence_share": 0.8131059245960502,
+            "effective_clients": 1.9780407942784604,
+            "box_counts": [
+              597,
+              8221,
+              358,
+              644
+            ],
+            "box_shares": [
+              0.06079429735234216,
+              0.8371690427698575,
+              0.036456211812627294,
+              0.06558044806517312
+            ],
+            "owner_box_share": 0.8371690427698575,
+            "max_box_share": 0.8371690427698575
+          },
+          {
+            "yolo_index": 8,
+            "coco_category_id": 16,
+            "name": "bird",
+            "owner_client": 1,
+            "presence_counts": [
+              349,
+              2625,
+              53,
+              210
+            ],
+            "presence_shares": [
+              0.10781587890021625,
+              0.8109360518999074,
+              0.016373185047883845,
+              0.06487488415199258
+            ],
+            "owner_presence_share": 0.8109360518999074,
+            "max_presence_share": 0.8109360518999074,
+            "effective_clients": 1.924885600730037,
+            "box_counts": [
+              904,
+              9273,
+              76,
+              289
+            ],
+            "box_shares": [
+              0.085752229178524,
+              0.879624359704041,
+              0.007209258205274142,
+              0.02741415291216088
+            ],
+            "owner_box_share": 0.879624359704041,
+            "max_box_share": 0.879624359704041
+          },
+          {
+            "yolo_index": 9,
+            "coco_category_id": 19,
+            "name": "horse",
+            "owner_client": 1,
+            "presence_counts": [
+              88,
+              2805,
+              15,
+              33
+            ],
+            "presence_shares": [
+              0.029921795307718463,
+              0.953757225433526,
+              0.0051003060183611015,
+              0.011220673240394424
+            ],
+            "owner_presence_share": 0.953757225433526,
+            "max_presence_share": 0.953757225433526,
+            "effective_clients": 1.255407025121424,
+            "box_counts": [
+              155,
+              6355,
+              18,
+              39
+            ],
+            "box_shares": [
+              0.0236028627988427,
+              0.9677173747525506,
+              0.002740977615349475,
+              0.005938784833257195
+            ],
+            "owner_box_share": 0.9677173747525506,
+            "max_box_share": 0.9677173747525506
+          },
+          {
+            "yolo_index": 10,
+            "coco_category_id": 20,
+            "name": "sheep",
+            "owner_client": 0,
+            "presence_counts": [
+              1520,
+              5,
+              1,
+              3
+            ],
+            "presence_shares": [
+              0.9941137998691956,
+              0.0032701111837802484,
+              0.0006540222367560497,
+              0.001962066710268149
+            ],
+            "owner_presence_share": 0.9941137998691956,
+            "max_presence_share": 0.9941137998691956,
+            "effective_clients": 1.0424878744781148,
+            "box_counts": [
+              9211,
+              7,
+              1,
+              4
+            ],
+            "box_shares": [
+              0.9986989049116339,
+              0.0007589721348801908,
+              0.00010842459069717012,
+              0.0004336983627886805
+            ],
+            "owner_box_share": 0.9986989049116339,
+            "max_box_share": 0.9986989049116339
+          },
+          {
+            "yolo_index": 11,
+            "coco_category_id": 23,
+            "name": "bear",
+            "owner_client": 0,
+            "presence_counts": [
+              959,
+              0,
+              1,
+              0
+            ],
+            "presence_shares": [
+              0.9989583333333333,
+              0.0,
+              0.0010416666666666667,
+              0.0
+            ],
+            "owner_presence_share": 0.9989583333333333,
+            "max_presence_share": 0.9989583333333333,
+            "effective_clients": 1.0082278436238046,
+            "box_counts": [
+              1293,
+              0,
+              1,
+              0
+            ],
+            "box_shares": [
+              0.999227202472952,
+              0.0,
+              0.0007727975270479134,
+              0.0
+            ],
+            "owner_box_share": 0.999227202472952,
+            "max_box_share": 0.999227202472952
+          },
+          {
+            "yolo_index": 12,
+            "coco_category_id": 24,
+            "name": "zebra",
+            "owner_client": 0,
+            "presence_counts": [
+              1906,
+              9,
+              1,
+              0
+            ],
+            "presence_shares": [
+              0.9947807933194155,
+              0.004697286012526096,
+              0.0005219206680584551,
+              0.0
+            ],
+            "owner_presence_share": 0.9947807933194155,
+            "max_presence_share": 0.9947807933194155,
+            "effective_clients": 1.034927430054736,
+            "box_counts": [
+              5256,
+              12,
+              1,
+              0
+            ],
+            "box_shares": [
+              0.9975327386600873,
+              0.0022774720060732587,
+              0.0001897893338394382,
+              0.0
+            ],
+            "owner_box_share": 0.9975327386600873,
+            "max_box_share": 0.9975327386600873
+          },
+          {
+            "yolo_index": 13,
+            "coco_category_id": 25,
+            "name": "giraffe",
+            "owner_client": 0,
+            "presence_counts": [
+              2521,
+              11,
+              11,
+              3
+            ],
+            "presence_shares": [
+              0.9901806755695208,
+              0.00432050274941084,
+              0.00432050274941084,
+              0.001178318931657502
+            ],
+            "owner_presence_share": 0.9901806755695208,
+            "max_presence_share": 0.9901806755695208,
+            "effective_clients": 1.066905171047345,
+            "box_counts": [
+              5093,
+              16,
+              13,
+              6
+            ],
+            "box_shares": [
+              0.9931747269890796,
+              0.0031201248049922,
+              0.0025351014040561623,
+              0.001170046801872075
+            ],
+            "owner_box_share": 0.9931747269890796,
+            "max_box_share": 0.9931747269890796
+          },
+          {
+            "yolo_index": 14,
+            "coco_category_id": 27,
+            "name": "backpack",
+            "owner_client": 1,
+            "presence_counts": [
+              1034,
+              3721,
+              194,
+              579
+            ],
+            "presence_shares": [
+              0.1870477568740955,
+              0.6731186685962374,
+              0.03509406657018813,
+              0.10473950795947902
+            ],
+            "owner_presence_share": 0.6731186685962374,
+            "max_presence_share": 0.6731186685962374,
+            "effective_clients": 2.544375393099291,
+            "box_counts": [
+              1665,
+              6095,
+              229,
+              725
+            ],
+            "box_shares": [
+              0.19107183842093184,
+              0.6994491622676153,
+              0.02627955014918522,
+              0.08319944916226761
+            ],
+            "owner_box_share": 0.6994491622676153,
+            "max_box_share": 0.6994491622676153
+          },
+          {
+            "yolo_index": 15,
+            "coco_category_id": 31,
+            "name": "handbag",
+            "owner_client": 1,
+            "presence_counts": [
+              519,
+              4800,
+              539,
+              983
+            ],
+            "presence_shares": [
+              0.07586610144715684,
+              0.7016518052916241,
+              0.07878965063587196,
+              0.14369244262534717
+            ],
+            "owner_presence_share": 0.7016518052916241,
+            "max_presence_share": 0.7016518052916241,
+            "effective_clients": 2.517402268033014,
+            "box_counts": [
+              809,
+              9425,
+              704,
+              1404
+            ],
+            "box_shares": [
+              0.06554853346297197,
+              0.7636525684654026,
+              0.0570409982174688,
+              0.11375789985415653
+            ],
+            "owner_box_share": 0.7636525684654026,
+            "max_box_share": 0.7636525684654026
+          },
+          {
+            "yolo_index": 16,
+            "coco_category_id": 33,
+            "name": "suitcase",
+            "owner_client": 1,
+            "presence_counts": [
+              18,
+              2172,
+              35,
+              177
+            ],
+            "presence_shares": [
+              0.00749375520399667,
+              0.9042464612822648,
+              0.014571190674437969,
+              0.07368859283930058
+            ],
+            "owner_presence_share": 0.9042464612822648,
+            "max_presence_share": 0.9042464612822648,
+            "effective_clients": 1.4644471956500043,
+            "box_counts": [
+              22,
+              5825,
+              41,
+              224
+            ],
+            "box_shares": [
+              0.003599476439790576,
+              0.9530431937172775,
+              0.0067081151832460734,
+              0.03664921465968586
+            ],
+            "owner_box_share": 0.9530431937172775,
+            "max_box_share": 0.9530431937172775
+          },
+          {
+            "yolo_index": 17,
+            "coco_category_id": 34,
+            "name": "frisbee",
+            "owner_client": 0,
+            "presence_counts": [
+              2149,
+              25,
+              5,
+              5
+            ],
+            "presence_shares": [
+              0.9839743589743589,
+              0.011446886446886446,
+              0.0022893772893772895,
+              0.0022893772893772895
+            ],
+            "owner_presence_share": 0.9839743589743589,
+            "max_presence_share": 0.9839743589743589,
+            "effective_clients": 1.099549968653081,
+            "box_counts": [
+              2646,
+              25,
+              5,
+              5
+            ],
+            "box_shares": [
+              0.9869451697127938,
+              0.009324878776575904,
+              0.001864975755315181,
+              0.001864975755315181
+            ],
+            "owner_box_share": 0.9869451697127938,
+            "max_box_share": 0.9869451697127938
+          },
+          {
+            "yolo_index": 18,
+            "coco_category_id": 35,
+            "name": "skis",
+            "owner_client": 0,
+            "presence_counts": [
+              3051,
+              25,
+              1,
+              5
+            ],
+            "presence_shares": [
+              0.9899415963659961,
+              0.008111615833874108,
+              0.0003244646333549643,
+              0.0016223231667748216
+            ],
+            "owner_presence_share": 0.9899415963659961,
+            "max_presence_share": 0.9899415963659961,
+            "effective_clients": 1.0640568830136916,
+            "box_counts": [
+              6564,
+              49,
+              1,
+              9
+            ],
+            "box_shares": [
+              0.9910916503095274,
+              0.007398459912426393,
+              0.00015098897780462027,
+              0.0013589008002415823
+            ],
+            "owner_box_share": 0.9910916503095274,
+            "max_box_share": 0.9910916503095274
+          },
+          {
+            "yolo_index": 19,
+            "coco_category_id": 38,
+            "name": "kite",
+            "owner_client": 0,
+            "presence_counts": [
+              2199,
+              57,
+              3,
+              2
+            ],
+            "presence_shares": [
+              0.972578505086245,
+              0.025210084033613446,
+              0.0013268465280849183,
+              0.0008845643520566122
+            ],
+            "owner_presence_share": 0.972578505086245,
+            "max_presence_share": 0.972578505086245,
+            "effective_clients": 1.1443504516688379,
+            "box_counts": [
+              8687,
+              107,
+              5,
+              3
+            ],
+            "box_shares": [
+              0.9869347875482845,
+              0.012156328107248352,
+              0.0005680527152919791,
+              0.00034083162917518747
+            ],
+            "owner_box_share": 0.9869347875482845,
+            "max_box_share": 0.9869347875482845
+          },
+          {
+            "yolo_index": 20,
+            "coco_category_id": 42,
+            "name": "surfboard",
+            "owner_client": 0,
+            "presence_counts": [
+              3391,
+              77,
+              3,
+              15
+            ],
+            "presence_shares": [
+              0.9727481353987378,
+              0.02208835341365462,
+              0.0008605851979345956,
+              0.004302925989672977
+            ],
+            "owner_presence_share": 0.9727481353987378,
+            "max_presence_share": 0.9727481353987378,
+            "effective_clients": 1.1509776671611658,
+            "box_counts": [
+              5950,
+              113,
+              14,
+              18
+            ],
+            "box_shares": [
+              0.9762100082034455,
+              0.018539786710418376,
+              0.0022969647251845776,
+              0.0029532403609515995
+            ],
+            "owner_box_share": 0.9762100082034455,
+            "max_box_share": 0.9762100082034455
+          },
+          {
+            "yolo_index": 21,
+            "coco_category_id": 44,
+            "name": "bottle",
+            "owner_client": 2,
+            "presence_counts": [
+              895,
+              511,
+              5119,
+              1976
+            ],
+            "presence_shares": [
+              0.10528173156099283,
+              0.060110575226443946,
+              0.6021644512410305,
+              0.23244324197153277
+            ],
+            "owner_presence_share": 0.6021644512410305,
+            "max_presence_share": 0.6021644512410305,
+            "effective_clients": 2.8593637574086803,
+            "box_counts": [
+              2095,
+              1072,
+              16404,
+              4499
+            ],
+            "box_shares": [
+              0.08703780639800582,
+              0.04453676776069796,
+              0.6815122559202327,
+              0.18691316992106358
+            ],
+            "owner_box_share": 0.6815122559202327,
+            "max_box_share": 0.6815122559202327
+          },
+          {
+            "yolo_index": 22,
+            "coco_category_id": 48,
+            "name": "fork",
+            "owner_client": 2,
+            "presence_counts": [
+              53,
+              9,
+              3316,
+              177
+            ],
+            "presence_shares": [
+              0.01490857946554149,
+              0.002531645569620253,
+              0.9327707454289733,
+              0.049789029535864976
+            ],
+            "owner_presence_share": 0.9327707454289733,
+            "max_presence_share": 0.9327707454289733,
+            "effective_clients": 1.3392654282780971,
+            "box_counts": [
+              79,
+              12,
+              5137,
+              246
+            ],
+            "box_shares": [
+              0.0144318597004019,
+              0.0021921812203142127,
+              0.9384362440628425,
+              0.04493971501644136
+            ],
+            "owner_box_share": 0.9384362440628425,
+            "max_box_share": 0.9384362440628425
+          },
+          {
+            "yolo_index": 23,
+            "coco_category_id": 50,
+            "name": "spoon",
+            "owner_client": 2,
+            "presence_counts": [
+              84,
+              11,
+              3181,
+              253
+            ],
+            "presence_shares": [
+              0.023802776990648908,
+              0.0031170303202040237,
+              0.9013884953244545,
+              0.07169169736469255
+            ],
+            "owner_presence_share": 0.9013884953244545,
+            "max_presence_share": 0.9013884953244545,
+            "effective_clients": 1.476209617616012,
+            "box_counts": [
+              128,
+              14,
+              5673,
+              344
+            ],
+            "box_shares": [
+              0.02078259457704173,
+              0.002273096281863939,
+              0.9210910862152947,
+              0.055853222925799646
+            ],
+            "owner_box_share": 0.9210910862152947,
+            "max_box_share": 0.9210910862152947
+          },
+          {
+            "yolo_index": 24,
+            "coco_category_id": 51,
+            "name": "bowl",
+            "owner_client": 2,
+            "presence_counts": [
+              264,
+              112,
+              5275,
+              1460
+            ],
+            "presence_shares": [
+              0.037125580087188866,
+              0.015750246097595275,
+              0.7418084657572774,
+              0.20531570805793842
+            ],
+            "owner_presence_share": 0.7418084657572774,
+            "max_presence_share": 0.7418084657572774,
+            "effective_clients": 2.083934466658119,
+            "box_counts": [
+              406,
+              192,
+              11251,
+              2474
+            ],
+            "box_shares": [
+              0.028346016895901698,
+              0.013405012916288487,
+              0.7855197933393842,
+              0.17272917684842562
+            ],
+            "owner_box_share": 0.7855197933393842,
+            "max_box_share": 0.7855197933393842
+          },
+          {
+            "yolo_index": 25,
+            "coco_category_id": 52,
+            "name": "banana",
+            "owner_client": 3,
+            "presence_counts": [
+              15,
+              15,
+              246,
+              1967
+            ],
+            "presence_shares": [
+              0.006687472135532769,
+              0.006687472135532769,
+              0.10967454302273741,
+              0.8769505127061971
+            ],
+            "owner_presence_share": 0.8769505127061971,
+            "max_presence_share": 0.8769505127061971,
+            "effective_clients": 1.5288714863342223,
+            "box_counts": [
+              29,
+              29,
+              428,
+              8709
+            ],
+            "box_shares": [
+              0.0031538879825992387,
+              0.0031538879825992387,
+              0.046547036432843934,
+              0.9471451876019575
+            ],
+            "owner_box_share": 0.9471451876019575,
+            "max_box_share": 0.9471451876019575
+          },
+          {
+            "yolo_index": 26,
+            "coco_category_id": 53,
+            "name": "apple",
+            "owner_client": 3,
+            "presence_counts": [
+              9,
+              5,
+              205,
+              1367
+            ],
+            "presence_shares": [
+              0.005674653215636823,
+              0.0031525851197982345,
+              0.12925598991172763,
+              0.8619167717528373
+            ],
+            "owner_presence_share": 0.8619167717528373,
+            "max_presence_share": 0.8619167717528373,
+            "effective_clients": 1.5527627944782276,
+            "box_counts": [
+              14,
+              11,
+              439,
+              5312
+            ],
+            "box_shares": [
+              0.0024238227146814403,
+              0.001904432132963989,
+              0.07600415512465374,
+              0.9196675900277008
+            ],
+            "owner_box_share": 0.9196675900277008,
+            "max_box_share": 0.9196675900277008
+          },
+          {
+            "yolo_index": 27,
+            "coco_category_id": 54,
+            "name": "sandwich",
+            "owner_client": 2,
+            "presence_counts": [
+              30,
+              5,
+              2242,
+              88
+            ],
+            "presence_shares": [
+              0.012684989429175475,
+              0.0021141649048625794,
+              0.9479915433403806,
+              0.037209302325581395
+            ],
+            "owner_presence_share": 0.9479915433403806,
+            "max_presence_share": 0.9479915433403806,
+            "effective_clients": 1.273177850719204,
+            "box_counts": [
+              53,
+              5,
+              4172,
+              126
+            ],
+            "box_shares": [
+              0.012167125803489439,
+              0.001147842056932966,
+              0.9577594123048668,
+              0.028925619834710745
+            ],
+            "owner_box_share": 0.9577594123048668,
+            "max_box_share": 0.9577594123048668
+          },
+          {
+            "yolo_index": 28,
+            "coco_category_id": 55,
+            "name": "orange",
+            "owner_client": 3,
+            "presence_counts": [
+              9,
+              4,
+              270,
+              1416
+            ],
+            "presence_shares": [
+              0.00529723366686286,
+              0.002354326074161271,
+              0.15891701000588582,
+              0.8334314302530901
+            ],
+            "owner_presence_share": 0.8334314302530901,
+            "max_presence_share": 0.8334314302530901,
+            "effective_clients": 1.626076127967716,
+            "box_counts": [
+              23,
+              8,
+              539,
+              5732
+            ],
+            "box_shares": [
+              0.0036496350364963502,
+              0.0012694382735639479,
+              0.08552840368137099,
+              0.9095525230085687
+            ],
+            "owner_box_share": 0.9095525230085687,
+            "max_box_share": 0.9095525230085687
+          },
+          {
+            "yolo_index": 29,
+            "coco_category_id": 56,
+            "name": "broccoli",
+            "owner_client": 2,
+            "presence_counts": [
+              0,
+              2,
+              1862,
+              75
+            ],
+            "presence_shares": [
+              0.0,
+              0.0010314595152140279,
+              0.9602888086642599,
+              0.038679731820526045
+            ],
+            "owner_presence_share": 0.9602888086642599,
+            "max_presence_share": 0.9602888086642599,
+            "effective_clients": 1.1874506073755893,
+            "box_counts": [
+              0,
+              2,
+              7099,
+              160
+            ],
+            "box_shares": [
+              0.0,
+              0.0002754441536978378,
+              0.9776890235504752,
+              0.022035532295827023
+            ],
+            "owner_box_share": 0.9776890235504752,
+            "max_box_share": 0.9776890235504752
+          },
+          {
+            "yolo_index": 30,
+            "coco_category_id": 57,
+            "name": "carrot",
+            "owner_client": 2,
+            "presence_counts": [
+              15,
+              3,
+              1576,
+              89
+            ],
+            "presence_shares": [
+              0.008912655971479501,
+              0.0017825311942959,
+              0.936423054070113,
+              0.052881758764111705
+            ],
+            "owner_presence_share": 0.936423054070113,
+            "max_presence_share": 0.936423054070113,
+            "effective_clients": 1.3103852892172922,
+            "box_counts": [
+              28,
+              6,
+              7421,
+              303
+            ],
+            "box_shares": [
+              0.003609177623098737,
+              0.0007733952049497294,
+              0.9565609693219902,
+              0.03905645784996133
+            ],
+            "owner_box_share": 0.9565609693219902,
+            "max_box_share": 0.9565609693219902
+          },
+          {
+            "yolo_index": 31,
+            "coco_category_id": 59,
+            "name": "pizza",
+            "owner_client": 2,
+            "presence_counts": [
+              14,
+              7,
+              3090,
+              55
+            ],
+            "presence_shares": [
+              0.004421983575489577,
+              0.0022109917877447885,
+              0.9759949463044851,
+              0.01737207833228048
+            ],
+            "owner_presence_share": 0.9759949463044851,
+            "max_presence_share": 0.9759949463044851,
+            "effective_clients": 1.1406665095133126,
+            "box_counts": [
+              22,
+              10,
+              5687,
+              88
+            ],
+            "box_shares": [
+              0.0037885310831754777,
+              0.001722059583261581,
+              0.979335285000861,
+              0.015154124332701911
+            ],
+            "owner_box_share": 0.979335285000861,
+            "max_box_share": 0.979335285000861
+          },
+          {
+            "yolo_index": 32,
+            "coco_category_id": 60,
+            "name": "donut",
+            "owner_client": 0,
+            "presence_counts": [
+              1411,
+              3,
+              78,
+              31
+            ],
+            "presence_shares": [
+              0.9264609323703218,
+              0.001969796454366382,
+              0.05121470781352593,
+              0.020354563361785948
+            ],
+            "owner_presence_share": 0.9264609323703218,
+            "max_presence_share": 0.9264609323703218,
+            "effective_clients": 1.3695795086646785,
+            "box_counts": [
+              6701,
+              3,
+              197,
+              104
+            ],
+            "box_shares": [
+              0.9566024268379729,
+              0.00042826552462526765,
+              0.028122769450392576,
+              0.014846538187009279
+            ],
+            "owner_box_share": 0.9566024268379729,
+            "max_box_share": 0.9566024268379729
+          },
+          {
+            "yolo_index": 33,
+            "coco_category_id": 62,
+            "name": "chair",
+            "owner_client": 3,
+            "presence_counts": [
+              644,
+              1341,
+              3171,
+              7618
+            ],
+            "presence_shares": [
+              0.05041490527634257,
+              0.10497886331611085,
+              0.2482386096759042,
+              0.5963676217316424
+            ],
+            "owner_presence_share": 0.5963676217316424,
+            "max_presence_share": 0.5963676217316424,
+            "effective_clients": 2.8331327547665994,
+            "box_counts": [
+              1635,
+              4210,
+              9222,
+              23006
+            ],
+            "box_shares": [
+              0.042943818454022537,
+              0.11057704935255956,
+              0.24221889528011978,
+              0.6042602369132981
+            ],
+            "owner_box_share": 0.6042602369132981,
+            "max_box_share": 0.6042602369132981
+          },
+          {
+            "yolo_index": 34,
+            "coco_category_id": 65,
+            "name": "bed",
+            "owner_client": 3,
+            "presence_counts": [
+              64,
+              122,
+              81,
+              3415
+            ],
+            "presence_shares": [
+              0.017381857686040194,
+              0.033134166214014125,
+              0.021998913633894623,
+              0.9274850624660511
+            ],
+            "owner_presence_share": 0.9274850624660511,
+            "max_presence_share": 0.9274850624660511,
+            "effective_clients": 1.4009012695083607,
+            "box_counts": [
+              66,
+              128,
+              89,
+              3909
+            ],
+            "box_shares": [
+              0.015744274809160304,
+              0.030534351145038167,
+              0.021230916030534352,
+              0.9324904580152672
+            ],
+            "owner_box_share": 0.9324904580152672,
+            "max_box_share": 0.9324904580152672
+          },
+          {
+            "yolo_index": 35,
+            "coco_category_id": 70,
+            "name": "toilet",
+            "owner_client": 0,
+            "presence_counts": [
+              3263,
+              10,
+              13,
+              67
+            ],
+            "presence_shares": [
+              0.973158365642708,
+              0.0029824038174768863,
+              0.0038771249627199524,
+              0.01998210557709514
+            ],
+            "owner_presence_share": 0.973158365642708,
+            "max_presence_share": 0.973158365642708,
+            "effective_clients": 1.1543502026254102,
+            "box_counts": [
+              4056,
+              10,
+              13,
+              70
+            ],
+            "box_shares": [
+              0.9775849602313811,
+              0.002410219329959026,
+              0.0031332851289467343,
+              0.016871535309713182
+            ],
+            "owner_box_share": 0.9775849602313811,
+            "max_box_share": 0.9775849602313811
+          },
+          {
+            "yolo_index": 36,
+            "coco_category_id": 72,
+            "name": "tv",
+            "owner_client": 3,
+            "presence_counts": [
+              60,
+              90,
+              272,
+              4139
+            ],
+            "presence_shares": [
+              0.0131550098662574,
+              0.0197325147993861,
+              0.059636044727033544,
+              0.907476430607323
+            ],
+            "owner_presence_share": 0.907476430607323,
+            "max_presence_share": 0.907476430607323,
+            "effective_clients": 1.477988123550482,
+            "box_counts": [
+              71,
+              150,
+              306,
+              5276
+            ],
+            "box_shares": [
+              0.0122350508357746,
+              0.025848698948819575,
+              0.052731345855591936,
+              0.9091849043598139
+            ],
+            "owner_box_share": 0.9091849043598139,
+            "max_box_share": 0.9091849043598139
+          },
+          {
+            "yolo_index": 37,
+            "coco_category_id": 73,
+            "name": "laptop",
+            "owner_client": 3,
+            "presence_counts": [
+              30,
+              40,
+              152,
+              3302
+            ],
+            "presence_shares": [
+              0.00851305334846765,
+              0.011350737797956867,
+              0.043132803632236094,
+              0.9370034052213394
+            ],
+            "owner_presence_share": 0.9370034052213394,
+            "max_presence_share": 0.9370034052213394,
+            "effective_clients": 1.333709970798182,
+            "box_counts": [
+              35,
+              51,
+              176,
+              4698
+            ],
+            "box_shares": [
+              0.007056451612903226,
+              0.01028225806451613,
+              0.035483870967741936,
+              0.9471774193548387
+            ],
+            "owner_box_share": 0.9471774193548387,
+            "max_box_share": 0.9471774193548387
+          },
+          {
+            "yolo_index": 38,
+            "coco_category_id": 74,
+            "name": "mouse",
+            "owner_client": 3,
+            "presence_counts": [
+              5,
+              0,
+              11,
+              1860
+            ],
+            "presence_shares": [
+              0.0026652452025586353,
+              0.0,
+              0.005863539445628998,
+              0.9914712153518124
+            ],
+            "owner_presence_share": 0.9914712153518124,
+            "max_presence_share": 0.9914712153518124,
+            "effective_clients": 1.0559313598863072,
+            "box_counts": [
+              5,
+              0,
+              11,
+              2245
+            ],
+            "box_shares": [
+              0.0022114108801415304,
+              0.0,
+              0.004865103936311367,
+              0.9929234851835471
+            ],
+            "owner_box_share": 0.9929234851835471,
+            "max_box_share": 0.9929234851835471
+          },
+          {
+            "yolo_index": 39,
+            "coco_category_id": 75,
+            "name": "remote",
+            "owner_client": 3,
+            "presence_counts": [
+              14,
+              3,
+              92,
+              2967
+            ],
+            "presence_shares": [
+              0.004551365409622887,
+              0.0009752925877763329,
+              0.02990897269180754,
+              0.9645643693107933
+            ],
+            "owner_presence_share": 0.9645643693107933,
+            "max_presence_share": 0.9645643693107933,
+            "effective_clients": 1.1865769023448123,
+            "box_counts": [
+              18,
+              4,
+              137,
+              5541
+            ],
+            "box_shares": [
+              0.003157894736842105,
+              0.0007017543859649122,
+              0.024035087719298246,
+              0.9721052631578947
+            ],
+            "owner_box_share": 0.9721052631578947,
+            "max_box_share": 0.9721052631578947
+          },
+          {
+            "yolo_index": 40,
+            "coco_category_id": 78,
+            "name": "microwave",
+            "owner_client": 2,
+            "presence_counts": [
+              5,
+              0,
+              1506,
+              36
+            ],
+            "presence_shares": [
+              0.003232062055591467,
+              0.0,
+              0.97349709114415,
+              0.023270846800258566
+            ],
+            "owner_presence_share": 0.97349709114415,
+            "max_presence_share": 0.97349709114415,
+            "effective_clients": 1.141330323309461,
+            "box_counts": [
+              5,
+              0,
+              1630,
+              37
+            ],
+            "box_shares": [
+              0.0029904306220095694,
+              0.0,
+              0.9748803827751196,
+              0.022129186602870814
+            ],
+            "owner_box_share": 0.9748803827751196,
+            "max_box_share": 0.9748803827751196
+          },
+          {
+            "yolo_index": 41,
+            "coco_category_id": 79,
+            "name": "oven",
+            "owner_client": 2,
+            "presence_counts": [
+              23,
+              2,
+              2750,
+              102
+            ],
+            "presence_shares": [
+              0.007994438651372959,
+              0.0006951685783802572,
+              0.9558567952728537,
+              0.035453597497393116
+            ],
+            "owner_presence_share": 0.9558567952728537,
+            "max_presence_share": 0.9558567952728537,
+            "effective_clients": 1.2277861132449615,
+            "box_counts": [
+              23,
+              2,
+              3202,
+              107
+            ],
+            "box_shares": [
+              0.006898620275944811,
+              0.0005998800239952009,
+              0.9604079184163168,
+              0.032093581283743254
+            ],
+            "owner_box_share": 0.9604079184163168,
+            "max_box_share": 0.9604079184163168
+          },
+          {
+            "yolo_index": 42,
+            "coco_category_id": 80,
+            "name": "toaster",
+            "owner_client": 2,
+            "presence_counts": [
+              0,
+              0,
+              217,
+              0
+            ],
+            "presence_shares": [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            "owner_presence_share": 1.0,
+            "max_presence_share": 1.0,
+            "effective_clients": 1.0,
+            "box_counts": [
+              0,
+              0,
+              225,
+              0
+            ],
+            "box_shares": [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            "owner_box_share": 1.0,
+            "max_box_share": 1.0
+          },
+          {
+            "yolo_index": 43,
+            "coco_category_id": 82,
+            "name": "refrigerator",
+            "owner_client": 2,
+            "presence_counts": [
+              23,
+              6,
+              2195,
+              136
+            ],
+            "presence_shares": [
+              0.009745762711864408,
+              0.002542372881355932,
+              0.9300847457627118,
+              0.0576271186440678
+            ],
+            "owner_presence_share": 0.9300847457627118,
+            "max_presence_share": 0.9300847457627118,
+            "effective_clients": 1.3393546687209428,
+            "box_counts": [
+              23,
+              6,
+              2464,
+              141
+            ],
+            "box_shares": [
+              0.008731966590736523,
+              0.002277904328018223,
+              0.935459377372817,
+              0.05353075170842825
+            ],
+            "owner_box_share": 0.935459377372817,
+            "max_box_share": 0.935459377372817
+          },
+          {
+            "yolo_index": 44,
+            "coco_category_id": 84,
+            "name": "book",
+            "owner_client": 3,
+            "presence_counts": [
+              173,
+              244,
+              573,
+              4342
+            ],
+            "presence_shares": [
+              0.03244561140285071,
+              0.04576144036009002,
+              0.10746436609152288,
+              0.8143285821455364
+            ],
+            "owner_presence_share": 0.8143285821455364,
+            "max_presence_share": 0.8143285821455364,
+            "effective_clients": 1.9335118527004203,
+            "box_counts": [
+              565,
+              531,
+              1931,
+              21050
+            ],
+            "box_shares": [
+              0.02346637870166549,
+              0.022054242638202434,
+              0.08020102172197532,
+              0.8742783569381567
+            ],
+            "owner_box_share": 0.8742783569381567,
+            "max_box_share": 0.8742783569381567
+          },
+          {
+            "yolo_index": 45,
+            "coco_category_id": 85,
+            "name": "clock",
+            "owner_client": 3,
+            "presence_counts": [
+              82,
+              389,
+              416,
+              3772
+            ],
+            "presence_shares": [
+              0.01760034342133505,
+              0.08349431208413823,
+              0.0892895471131144,
+              0.8096157973814123
+            ],
+            "owner_presence_share": 0.8096157973814123,
+            "max_presence_share": 0.8096157973814123,
+            "effective_clients": 1.9447163964841765,
+            "box_counts": [
+              88,
+              486,
+              440,
+              5306
+            ],
+            "box_shares": [
+              0.013924050632911392,
+              0.07689873417721518,
+              0.06962025316455696,
+              0.8395569620253165
+            ],
+            "owner_box_share": 0.8395569620253165,
+            "max_box_share": 0.8395569620253165
+          },
+          {
+            "yolo_index": 46,
+            "coco_category_id": 86,
+            "name": "vase",
+            "owner_client": 3,
+            "presence_counts": [
+              112,
+              14,
+              510,
+              2957
+            ],
+            "presence_shares": [
+              0.031171722794322294,
+              0.003896465349290287,
+              0.14194266629557473,
+              0.8229891455608127
+            ],
+            "owner_presence_share": 0.8229891455608127,
+            "max_presence_share": 0.8229891455608127,
+            "effective_clients": 1.7632789257212607,
+            "box_counts": [
+              136,
+              16,
+              781,
+              5644
+            ],
+            "box_shares": [
+              0.020678120723734227,
+              0.002432720085145203,
+              0.11874714915615021,
+              0.8581420100349704
+            ],
+            "owner_box_share": 0.8581420100349704,
+            "max_box_share": 0.8581420100349704
+          },
+          {
+            "yolo_index": 47,
+            "coco_category_id": 90,
+            "name": "toothbrush",
+            "owner_client": 0,
+            "presence_counts": [
+              1001,
+              0,
+              4,
+              2
+            ],
+            "presence_shares": [
+              0.9940417080436942,
+              0.0,
+              0.003972194637537239,
+              0.0019860973187686196
+            ],
+            "owner_presence_share": 0.9940417080436942,
+            "max_presence_share": 0.9940417080436942,
+            "effective_clients": 1.041078507909964,
+            "box_counts": [
+              1936,
+              0,
+              7,
+              2
+            ],
+            "box_shares": [
+              0.9953727506426735,
+              0.0,
+              0.0035989717223650387,
+              0.0010282776349614395
+            ],
+            "owner_box_share": 0.9953727506426735,
+            "max_box_share": 0.9953727506426735
+          }
+        ],
+        "candidate_name": "candidate_b_capacity_plus_or_minus_10_percent",
+        "capacity_policy": "image_capacity_plus_or_minus_10.0_percent",
+        "capacity_lower": [
+          24246,
+          24246,
+          24246,
+          24246
+        ],
+        "capacity_upper": [
+          29635,
+          29635,
+          29635,
+          29635
+        ],
+        "capacity_solver": {
+          "initial_argmax_counts": [
+            37158,
+            32913,
+            15683,
+            22007
+          ],
+          "post_rebalance_counts": [
+            29634,
+            29635,
+            24246,
+            24246
+          ],
+          "images_moved_for_capacity": 14292,
+          "utility_before_capacity": 43.05576826195446,
+          "utility_after_capacity": 42.76950006185279
+        },
+        "swap_solver": {
+          "pair_swap_sweeps": 6,
+          "accepted_pair_swaps": 783,
+          "utility_before_swaps": 42.76950006185279,
+          "utility_after_swaps": 42.77651218353474
+        }
+      }
+    }
+  }
+}

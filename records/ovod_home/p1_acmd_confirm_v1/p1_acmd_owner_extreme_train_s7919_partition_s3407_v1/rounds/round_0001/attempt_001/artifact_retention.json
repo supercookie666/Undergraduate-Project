@@ -1,0 +1,56 @@
+{
+  "bytes_freed": 904626734,
+  "bytes_planned": 904626734,
+  "completed_utc": "2026-08-24T02:29:04.175435+00:00",
+  "created_utc": "2026-08-24T02:29:04.164302+00:00",
+  "files": [
+    {
+      "bytes": 102830749,
+      "path": "${OVOD_FL_RESULTS}/p1_acmd_confirm_v1/p1_acmd_owner_extreme_train_s7919_partition_s3407_v1/rounds/round_0001/attempt_001/clients/client_1/weights/best.pt"
+    },
+    {
+      "bytes": 102830749,
+      "path": "${OVOD_FL_RESULTS}/p1_acmd_confirm_v1/p1_acmd_owner_extreme_train_s7919_partition_s3407_v1/rounds/round_0001/attempt_001/clients/client_1/weights/last.pt"
+    },
+    {
+      "bytes": 102830749,
+      "path": "${OVOD_FL_RESULTS}/p1_acmd_confirm_v1/p1_acmd_owner_extreme_train_s7919_partition_s3407_v1/rounds/round_0001/attempt_001/clients/client_2/weights/best.pt"
+    },
+    {
+      "bytes": 102830749,
+      "path": "${OVOD_FL_RESULTS}/p1_acmd_confirm_v1/p1_acmd_owner_extreme_train_s7919_partition_s3407_v1/rounds/round_0001/attempt_001/clients/client_2/weights/last.pt"
+    },
+    {
+      "bytes": 102830749,
+      "path": "${OVOD_FL_RESULTS}/p1_acmd_confirm_v1/p1_acmd_owner_extreme_train_s7919_partition_s3407_v1/rounds/round_0001/attempt_001/clients/client_3/weights/best.pt"
+    },
+    {
+      "bytes": 102830749,
+      "path": "${OVOD_FL_RESULTS}/p1_acmd_confirm_v1/p1_acmd_owner_extreme_train_s7919_partition_s3407_v1/rounds/round_0001/attempt_001/clients/client_3/weights/last.pt"
+    },
+    {
+      "bytes": 102830749,
+      "path": "${OVOD_FL_RESULTS}/p1_acmd_confirm_v1/p1_acmd_owner_extreme_train_s7919_partition_s3407_v1/rounds/round_0001/attempt_001/clients/client_4/weights/best.pt"
+    },
+    {
+      "bytes": 102830749,
+      "path": "${OVOD_FL_RESULTS}/p1_acmd_confirm_v1/p1_acmd_owner_extreme_train_s7919_partition_s3407_v1/rounds/round_0001/attempt_001/clients/client_4/weights/last.pt"
+    },
+    {
+      "bytes": 81980742,
+      "path": "${OVOD_FL_RESULTS}/p1_acmd_confirm_v1/p1_acmd_owner_extreme_train_s7919_partition_s3407_v1/rounds/round_0001/attempt_001/ovcoco_evaluation/predictions.all65.json"
+    }
+  ],
+  "kept": [
+    "promoted global checkpoint",
+    "aggregation inputs and metrics",
+    "Base/Novel/All evaluation metrics",
+    "promptability evidence",
+    "client and server logs/manifests/curves"
+  ],
+  "mode": "compact",
+  "round": 1,
+  "status": "complete",
+  "temporary_round_dir_removed": "/tmp/RESEARCH_USER_p1_acmd_295317_3/p1_acmd_295317_3/clients/r0001_a001",
+  "version": 1
+}

@@ -1,0 +1,473 @@
+{
+  "schema_version": "ovcoco-owner-shard-partition/v1",
+  "condition": "noniid_severe",
+  "audit_pass": true,
+  "partition": {
+    "method": "base_category_owner_shards_multilabel_whole_image_assignment",
+    "seed": 3407,
+    "num_clients": 4,
+    "atomic_unit": "image",
+    "uses_primary_class": false,
+    "deletes_or_masks_annotations": false,
+    "duplicates_images": false,
+    "selected_candidate": "candidate_a_exact_equal_capacity",
+    "selected_capacity_policy": "exact_equal_image_capacity",
+    "category_group_solver": {
+      "algorithm": "balanced_category_cooccurrence_graph_multistart_swap",
+      "restarts": 48,
+      "max_swaps_per_restart": 64,
+      "selected_restart": 4,
+      "selected_restart_accepted_swaps": 23,
+      "objective": 0.5148939065377297,
+      "within_normalized_cooccurrence_fraction": 0.5645622334457853,
+      "owner_group_presence_load_cv": 0.3147072148232065,
+      "owner_group_box_load_cv": 0.5464448800720856
+    },
+    "owner_groups": {
+      "0": [
+        0,
+        10,
+        11,
+        12,
+        13,
+        17,
+        18,
+        19,
+        20,
+        32,
+        35,
+        47
+      ],
+      "1": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        14,
+        15,
+        16
+      ],
+      "2": [
+        21,
+        22,
+        23,
+        24,
+        27,
+        29,
+        30,
+        31,
+        40,
+        41,
+        42,
+        43
+      ],
+      "3": [
+        25,
+        26,
+        28,
+        33,
+        34,
+        36,
+        37,
+        38,
+        39,
+        44,
+        45,
+        46
+      ]
+    }
+  },
+  "dataset": {
+    "name": "OV-COCO-2017-Base-full-universe",
+    "source_json": "${DATA_ROOT}/ovcoco_yoloe/annotations/ovd_ins_train2017_b.json",
+    "source_json_sha256": "dc1e162ae293877dc7764eb89f39d1405d65d484d1e73f07c56282ca4a876f4c",
+    "images_dir": "${DATA_ROOT}/coco/train2017",
+    "num_images": 107761,
+    "num_annotations": 656231,
+    "num_categories": 48,
+    "filtering": {
+      "source_num_images": 107761,
+      "source_num_annotations": 665387,
+      "eligible_num_images": 107761,
+      "eligible_num_annotations": 656231,
+      "excluded_empty_image_count": 0,
+      "excluded_crowd_annotation_count": 9155,
+      "excluded_invalid_annotation_count": 1,
+      "clipped_for_yolo_bbox_count": 0,
+      "include_crowd": false,
+      "invalid_annotation_policy": "drop",
+      "bbox_outside_policy": "clip",
+      "image_existence_checked": false
+    },
+    "categories": [
+      {
+        "yolo_index": 0,
+        "coco_category_id": 1,
+        "name": "person",
+        "owner_client": 0
+      },
+      {
+        "yolo_index": 1,
+        "coco_category_id": 2,
+        "name": "bicycle",
+        "owner_client": 1
+      },
+      {
+        "yolo_index": 2,
+        "coco_category_id": 3,
+        "name": "car",
+        "owner_client": 1
+      },
+      {
+        "yolo_index": 3,
+        "coco_category_id": 4,
+        "name": "motorcycle",
+        "owner_client": 1
+      },
+      {
+        "yolo_index": 4,
+        "coco_category_id": 7,
+        "name": "train",
+        "owner_client": 1
+      },
+      {
+        "yolo_index": 5,
+        "coco_category_id": 8,
+        "name": "truck",
+        "owner_client": 1
+      },
+      {
+        "yolo_index": 6,
+        "coco_category_id": 9,
+        "name": "boat",
+        "owner_client": 1
+      },
+      {
+        "yolo_index": 7,
+        "coco_category_id": 15,
+        "name": "bench",
+        "owner_client": 1
+      },
+      {
+        "yolo_index": 8,
+        "coco_category_id": 16,
+        "name": "bird",
+        "owner_client": 1
+      },
+      {
+        "yolo_index": 9,
+        "coco_category_id": 19,
+        "name": "horse",
+        "owner_client": 1
+      },
+      {
+        "yolo_index": 10,
+        "coco_category_id": 20,
+        "name": "sheep",
+        "owner_client": 0
+      },
+      {
+        "yolo_index": 11,
+        "coco_category_id": 23,
+        "name": "bear",
+        "owner_client": 0
+      },
+      {
+        "yolo_index": 12,
+        "coco_category_id": 24,
+        "name": "zebra",
+        "owner_client": 0
+      },
+      {
+        "yolo_index": 13,
+        "coco_category_id": 25,
+        "name": "giraffe",
+        "owner_client": 0
+      },
+      {
+        "yolo_index": 14,
+        "coco_category_id": 27,
+        "name": "backpack",
+        "owner_client": 1
+      },
+      {
+        "yolo_index": 15,
+        "coco_category_id": 31,
+        "name": "handbag",
+        "owner_client": 1
+      },
+      {
+        "yolo_index": 16,
+        "coco_category_id": 33,
+        "name": "suitcase",
+        "owner_client": 1
+      },
+      {
+        "yolo_index": 17,
+        "coco_category_id": 34,
+        "name": "frisbee",
+        "owner_client": 0
+      },
+      {
+        "yolo_index": 18,
+        "coco_category_id": 35,
+        "name": "skis",
+        "owner_client": 0
+      },
+      {
+        "yolo_index": 19,
+        "coco_category_id": 38,
+        "name": "kite",
+        "owner_client": 0
+      },
+      {
+        "yolo_index": 20,
+        "coco_category_id": 42,
+        "name": "surfboard",
+        "owner_client": 0
+      },
+      {
+        "yolo_index": 21,
+        "coco_category_id": 44,
+        "name": "bottle",
+        "owner_client": 2
+      },
+      {
+        "yolo_index": 22,
+        "coco_category_id": 48,
+        "name": "fork",
+        "owner_client": 2
+      },
+      {
+        "yolo_index": 23,
+        "coco_category_id": 50,
+        "name": "spoon",
+        "owner_client": 2
+      },
+      {
+        "yolo_index": 24,
+        "coco_category_id": 51,
+        "name": "bowl",
+        "owner_client": 2
+      },
+      {
+        "yolo_index": 25,
+        "coco_category_id": 52,
+        "name": "banana",
+        "owner_client": 3
+      },
+      {
+        "yolo_index": 26,
+        "coco_category_id": 53,
+        "name": "apple",
+        "owner_client": 3
+      },
+      {
+        "yolo_index": 27,
+        "coco_category_id": 54,
+        "name": "sandwich",
+        "owner_client": 2
+      },
+      {
+        "yolo_index": 28,
+        "coco_category_id": 55,
+        "name": "orange",
+        "owner_client": 3
+      },
+      {
+        "yolo_index": 29,
+        "coco_category_id": 56,
+        "name": "broccoli",
+        "owner_client": 2
+      },
+      {
+        "yolo_index": 30,
+        "coco_category_id": 57,
+        "name": "carrot",
+        "owner_client": 2
+      },
+      {
+        "yolo_index": 31,
+        "coco_category_id": 59,
+        "name": "pizza",
+        "owner_client": 2
+      },
+      {
+        "yolo_index": 32,
+        "coco_category_id": 60,
+        "name": "donut",
+        "owner_client": 0
+      },
+      {
+        "yolo_index": 33,
+        "coco_category_id": 62,
+        "name": "chair",
+        "owner_client": 3
+      },
+      {
+        "yolo_index": 34,
+        "coco_category_id": 65,
+        "name": "bed",
+        "owner_client": 3
+      },
+      {
+        "yolo_index": 35,
+        "coco_category_id": 70,
+        "name": "toilet",
+        "owner_client": 0
+      },
+      {
+        "yolo_index": 36,
+        "coco_category_id": 72,
+        "name": "tv",
+        "owner_client": 3
+      },
+      {
+        "yolo_index": 37,
+        "coco_category_id": 73,
+        "name": "laptop",
+        "owner_client": 3
+      },
+      {
+        "yolo_index": 38,
+        "coco_category_id": 74,
+        "name": "mouse",
+        "owner_client": 3
+      },
+      {
+        "yolo_index": 39,
+        "coco_category_id": 75,
+        "name": "remote",
+        "owner_client": 3
+      },
+      {
+        "yolo_index": 40,
+        "coco_category_id": 78,
+        "name": "microwave",
+        "owner_client": 2
+      },
+      {
+        "yolo_index": 41,
+        "coco_category_id": 79,
+        "name": "oven",
+        "owner_client": 2
+      },
+      {
+        "yolo_index": 42,
+        "coco_category_id": 80,
+        "name": "toaster",
+        "owner_client": 2
+      },
+      {
+        "yolo_index": 43,
+        "coco_category_id": 82,
+        "name": "refrigerator",
+        "owner_client": 2
+      },
+      {
+        "yolo_index": 44,
+        "coco_category_id": 84,
+        "name": "book",
+        "owner_client": 3
+      },
+      {
+        "yolo_index": 45,
+        "coco_category_id": 85,
+        "name": "clock",
+        "owner_client": 3
+      },
+      {
+        "yolo_index": 46,
+        "coco_category_id": 86,
+        "name": "vase",
+        "owner_client": 3
+      },
+      {
+        "yolo_index": 47,
+        "coco_category_id": 90,
+        "name": "toothbrush",
+        "owner_client": 0
+      }
+    ]
+  },
+  "clients": {
+    "0": {
+      "client_id": 0,
+      "sample_count": 26941,
+      "annotation_count": 158145,
+      "box_count": 158145,
+      "category_coverage": 46,
+      "yaml": "${YOLOE_FRAMEWORK_ROOT}/OVOD/partitions/ovcoco_owner_shard_extreme_s3407_v2/noniid_severe/client_0.yaml",
+      "image_list": "${YOLOE_FRAMEWORK_ROOT}/OVOD/partitions/ovcoco_owner_shard_extreme_s3407_v2/noniid_severe/client_0.txt",
+      "yolo_root": "${YOLOE_FRAMEWORK_ROOT}/OVOD/partitions/ovcoco_owner_shard_extreme_s3407_v2/noniid_severe/yolo/client_0"
+    },
+    "1": {
+      "client_id": 1,
+      "sample_count": 26940,
+      "annotation_count": 208574,
+      "box_count": 208574,
+      "category_coverage": 42,
+      "yaml": "${YOLOE_FRAMEWORK_ROOT}/OVOD/partitions/ovcoco_owner_shard_extreme_s3407_v2/noniid_severe/client_1.yaml",
+      "image_list": "${YOLOE_FRAMEWORK_ROOT}/OVOD/partitions/ovcoco_owner_shard_extreme_s3407_v2/noniid_severe/client_1.txt",
+      "yolo_root": "${YOLOE_FRAMEWORK_ROOT}/OVOD/partitions/ovcoco_owner_shard_extreme_s3407_v2/noniid_severe/yolo/client_1"
+    },
+    "2": {
+      "client_id": 2,
+      "sample_count": 26940,
+      "annotation_count": 135867,
+      "box_count": 135867,
+      "category_coverage": 48,
+      "yaml": "${YOLOE_FRAMEWORK_ROOT}/OVOD/partitions/ovcoco_owner_shard_extreme_s3407_v2/noniid_severe/client_2.yaml",
+      "image_list": "${YOLOE_FRAMEWORK_ROOT}/OVOD/partitions/ovcoco_owner_shard_extreme_s3407_v2/noniid_severe/client_2.txt",
+      "yolo_root": "${YOLOE_FRAMEWORK_ROOT}/OVOD/partitions/ovcoco_owner_shard_extreme_s3407_v2/noniid_severe/yolo/client_2"
+    },
+    "3": {
+      "client_id": 3,
+      "sample_count": 26940,
+      "annotation_count": 153645,
+      "box_count": 153645,
+      "category_coverage": 45,
+      "yaml": "${YOLOE_FRAMEWORK_ROOT}/OVOD/partitions/ovcoco_owner_shard_extreme_s3407_v2/noniid_severe/client_3.yaml",
+      "image_list": "${YOLOE_FRAMEWORK_ROOT}/OVOD/partitions/ovcoco_owner_shard_extreme_s3407_v2/noniid_severe/client_3.txt",
+      "yolo_root": "${YOLOE_FRAMEWORK_ROOT}/OVOD/partitions/ovcoco_owner_shard_extreme_s3407_v2/noniid_severe/yolo/client_3"
+    }
+  },
+  "assignment_sha256": "f1c907fc0e335caf5f1c7ca624c117c6c2a772f235ecc980c380a2bf0d30e5cb",
+  "shared_yolo_labels": {
+    "root": "${DATA_ROOT}/ovcoco_yoloe/partitions/seed_3407/yolo_shared",
+    "category_map": "${DATA_ROOT}/ovcoco_yoloe/partitions/seed_3407/yolo_shared/category_map.json",
+    "category_map_sha256": "4d59ed9509b2627f52c956214db2dc9e4a8968e42bd20a634ca964b4e4647f18",
+    "labels_meta": "${DATA_ROOT}/ovcoco_yoloe/partitions/seed_3407/yolo_shared/labels_meta.json",
+    "labels_meta_sha256": "69fe005f6c1abd2c2a00ac8a083298943203c9d1258ac3b93a2855bacad6a9b6",
+    "labels_tree_sha256": "08c01a5697b8d03e6cf85e15dea3ceaef2a65088f0257fcc5d4dc6ae9da5bd25",
+    "labels_dir": "${DATA_ROOT}/ovcoco_yoloe/partitions/seed_3407/yolo_shared/labels/train2017"
+  },
+  "reference_partition": {
+    "source": "${DATA_ROOT}/ovcoco_yoloe/partitions/seed_3407/noniid_severe/audit.json",
+    "sha256": "751053c2cf2ef43d6703acc5df99f0d12d953eae9ea33b9fc252769cbebb66de",
+    "value": 0.408364909661187
+  },
+  "novel_leakage_guard": {
+    "partition_inputs": [
+      "48-class Base train COCO JSON"
+    ],
+    "reads_novel_annotations": false,
+    "reads_all_class_annotations": false,
+    "reads_validation_annotations": false,
+    "reads_image_pixels_for_partitioning": false,
+    "uses_novel_AP_for_selection": false
+  },
+  "storage_contract": {
+    "copies_images": false,
+    "copies_yolo_labels": false,
+    "writes_client_coco_json": false,
+    "output_root": "${YOLOE_FRAMEWORK_ROOT}/OVOD/partitions/ovcoco_owner_shard_extreme_s3407_v2",
+    "forbidden_write_prefix": "${WORK_ROOT}",
+    "work_bytes_written_by_program": 0
+  }
+}

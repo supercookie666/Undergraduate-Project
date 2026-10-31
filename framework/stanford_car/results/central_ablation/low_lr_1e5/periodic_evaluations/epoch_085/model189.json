@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "dataset": "model189",
+  "evaluator": "coco",
+  "checkpoint": "${YOLOE_FRAMEWORK_ROOT}/stanford_car/results/central_ablation/low_lr_1e5/train/low_lr_1e5/weights/best.pt",
+  "checkpoint_sha256": "e5760aa5fd4d84c214caeb1a9d7b487a2a5a44081d8902947442c4a6a59c6413",
+  "annotation": "${DATA_ROOT}/stanford_car_model189/annotations/val.json",
+  "annotation_sha256": "95c8f49bfac3f54ab6ef9b1ac68e1eec9f2c6effb7a2a59b6edacbda5dae9cb3",
+  "classes": 189,
+  "class_names_sha256": "f79243904604a89ca52ffeca84a2e08ced87ac91b63d16d31340feed21709295",
+  "images": 1629,
+  "predictions": 4117,
+  "metrics": {
+    "AP": 0.060406727299398534,
+    "AP50": 0.06290382356665322,
+    "AP75": 0.06276985556971179,
+    "AP_small": -1.0,
+    "AP_medium": 0.23388338833883382,
+    "AP_large": 0.060719050245793514,
+    "AR_1": 0.18382078018982784,
+    "AR_10": 0.18382078018982784,
+    "AR_100": 0.18382078018982784,
+    "AR_small": -1.0,
+    "AR_medium": 0.23333333333333334,
+    "AR_large": 0.18398160995383214
+  },
+  "inference": {
+    "device": "0",
+    "batch": 32,
+    "imgsz": 640,
+    "conf": 0.001,
+    "iou": 0.7,
+    "max_det": 300,
+    "fuse": false
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "checkpoints": [
+    {
+      "file": "epoch0.pt",
+      "checkpoint_epoch": 0,
+      "completed_epochs": 1
+    },
+    {
+      "file": "epoch3.pt",
+      "checkpoint_epoch": 3,
+      "completed_epochs": 4
+    },
+    {
+      "file": "epoch6.pt",
+      "checkpoint_epoch": 6,
+      "completed_epochs": 7
+    },
+    {
+      "file": "epoch9.pt",
+      "checkpoint_epoch": 9,
+      "completed_epochs": 10
+    },
+    {
+      "file": "last.pt",
+      "checkpoint_epoch": -1,
+      "completed_epochs": 12,
+      "optimizer_stripped": true
+    }
+  ]
+}

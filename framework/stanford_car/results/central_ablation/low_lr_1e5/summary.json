@@ -1,0 +1,94 @@
+{
+  "experiment": "low_lr_1e5",
+  "description": "Full prompt-preserving fine-tuning with lr0=1e-5",
+  "single_changed_factor": "lr0",
+  "configuration": {
+    "model": "YOLOE-v8l-seg-det",
+    "prompt_mode": "text",
+    "epochs": 90,
+    "batch": 64,
+    "gpus": 1,
+    "optimizer": "AdamW",
+    "lr0": 1e-05,
+    "lrf": 0.01,
+    "weight_decay": 0.0005,
+    "freeze_first_n_layers": 0,
+    "evaluation_period": 5,
+    "postprocess_only": true,
+    "evaluated_epochs": [
+      85,
+      90
+    ],
+    "missing_periodic_epochs": [
+      5,
+      10,
+      15,
+      20,
+      25,
+      30,
+      35,
+      40,
+      45,
+      50,
+      55,
+      60,
+      65,
+      70,
+      75,
+      80
+    ]
+  },
+  "zero_shot_AP50": {
+    "model189": 0.005493405281868127,
+    "coco": 0.5777005702273139,
+    "minilvis": 0.27530320218957377
+  },
+  "best_harmonic": {
+    "epoch": 85,
+    "checkpoint_sha256": "e5760aa5fd4d84c214caeb1a9d7b487a2a5a44081d8902947442c4a6a59c6413",
+    "model189_AP": 0.060406727299398534,
+    "model189_AP50": 0.06290382356665322,
+    "model189_AP75": 0.06276985556971179,
+    "coco_AP": 0.0012885569586876297,
+    "coco_AP50": 0.0017483776091953146,
+    "coco_AP75": 0.001331903719691986,
+    "minilvis_AP": 0.0008159344719120095,
+    "minilvis_AP50": 0.000836224347381433,
+    "minilvis_AP75": 0.000836224347381433,
+    "H_model189_coco_AP50": 0.003402193108864885,
+    "H_model189_minilvis_AP50": 0.0016505073507558264,
+    "H_all_AP50": 0.0016818901642037007,
+    "coco_retention_ratio": 0.0030264425886015,
+    "minilvis_retention_ratio": 0.00303746683921827
+  },
+  "best_model189": {
+    "epoch": 85,
+    "checkpoint_sha256": "e5760aa5fd4d84c214caeb1a9d7b487a2a5a44081d8902947442c4a6a59c6413",
+    "model189_AP": 0.060406727299398534,
+    "model189_AP50": 0.06290382356665322,
+    "model189_AP75": 0.06276985556971179,
+    "coco_AP": 0.0012885569586876297,
+    "coco_AP50": 0.0017483776091953146,
+    "coco_AP75": 0.001331903719691986,
+    "minilvis_AP": 0.0008159344719120095,
+    "minilvis_AP50": 0.000836224347381433,
+    "minilvis_AP75": 0.000836224347381433,
+    "H_model189_coco_AP50": 0.003402193108864885,
+    "H_model189_minilvis_AP50": 0.0016505073507558264,
+    "H_all_AP50": 0.0016818901642037007,
+    "coco_retention_ratio": 0.0030264425886015,
+    "minilvis_retention_ratio": 0.00303746683921827
+  },
+  "selected_checkpoints": {
+    "best_harmonic": "${YOLOE_FRAMEWORK_ROOT}/stanford_car/results/central_ablation/low_lr_1e5/selected_checkpoints/best_harmonic.pt",
+    "best_model189": "${YOLOE_FRAMEWORK_ROOT}/stanford_car/results/central_ablation/low_lr_1e5/selected_checkpoints/best_model189.pt",
+    "final_epoch90": "${YOLOE_FRAMEWORK_ROOT}/stanford_car/results/central_ablation/low_lr_1e5/selected_checkpoints/final_epoch90.pt"
+  },
+  "freeze_audit": {
+    "freeze": 0,
+    "checked_tensors": 0,
+    "changed_tensors": 0,
+    "status": "not_applicable"
+  },
+  "curve_csv": "${YOLOE_FRAMEWORK_ROOT}/stanford_car/results/central_ablation/low_lr_1e5/central_forgetting_curve.csv"
+}

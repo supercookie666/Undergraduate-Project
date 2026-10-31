@@ -1,0 +1,20 @@
+{
+  "endpoints": [
+    {
+      "path": "${YOLOE_REPO}/yoloe-v8l-seg-det.pt",
+      "sha256": "654db9322833dcd3b71893938edb181500fe17abb381d1b37d25c2b823fa6c4a",
+      "unchanged": true
+    },
+    {
+      "path": "${OVOD_CENTRAL_RESULTS}/exp02_central_base_s3407_v2/training/central_base/weights/last.pt",
+      "sha256": "80fe08b377cc965f54f86d15cff3879c8392072376a36e1e77420eb2f53feae2",
+      "unchanged": true
+    },
+    {
+      "path": "${OVOD_FL_RESULTS}/exp04_fl_iid_s3407_v2/global_checkpoints/global_round_0012.pt",
+      "sha256": "d71bf755ef3ed03789d7c50dcd4057587f71896091567e47780d38acd03207be",
+      "unchanged": true
+    }
+  ],
+  "status": "PASS"
+}

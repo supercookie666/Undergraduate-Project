@@ -1,0 +1,136 @@
+{
+  "candidate_manifest_sha256": "50391dbd0ebe15de1268cf6a390b623e14e479957d99f84c565d31011605c6a3",
+  "created_unix": 1787549128.875554,
+  "drift_inventory_sha256": "a91a9c53eac7d5fea0d37da7bc8ceac239d2903d3ce3ac775c59499919736c98",
+  "frozen_payload_sha256": "2bd2a73e10d8ca0840726e7d480b4d919410779dc769fc40cc197eb50f30b317",
+  "kind": "p1_2_drift_only_projection",
+  "rows": [
+    {
+      "base_adaptation": 0.05287601288063648,
+      "base_ap50": 0.6188627176675257,
+      "checkpoint_id": "iid_r01",
+      "checkpoint_sha256": "b9c7ed8e9f2f0a16d14ad0c3e4151fcaf307bebbf9df441b9dd98be9cc367862",
+      "drift_k300_ci_high": 0.07929107009204502,
+      "drift_k300_ci_low": 0.07733549895489751,
+      "drift_k300_point": 0.07830940947325,
+      "round": 1,
+      "trajectory": "iid"
+    },
+    {
+      "base_adaptation": 0.05936950640075189,
+      "base_ap50": 0.6253562111876411,
+      "checkpoint_id": "iid_r02",
+      "checkpoint_sha256": "2f68adc27e2cdf88d2cccd44cc6bfadd14521279f997311429744a132ab58b33",
+      "drift_k300_ci_high": 0.10127168339243,
+      "drift_k300_ci_low": 0.09914285803349127,
+      "drift_k300_point": 0.1002103236802,
+      "round": 2,
+      "trajectory": "iid"
+    },
+    {
+      "base_adaptation": 0.06369338950151526,
+      "base_ap50": 0.6296800942884044,
+      "checkpoint_id": "iid_r03",
+      "checkpoint_sha256": "d4cee94cbc25d930aa0846e9806a2fe7d07e8c2c93e1f6ae328f0d5ffc9851a6",
+      "drift_k300_ci_high": 0.11374823111582874,
+      "drift_k300_ci_low": 0.11154571624735377,
+      "drift_k300_point": 0.1126354442908,
+      "round": 3,
+      "trajectory": "iid"
+    },
+    {
+      "base_adaptation": 0.06532064666487192,
+      "base_ap50": 0.6313073514517611,
+      "checkpoint_id": "iid_r04",
+      "checkpoint_sha256": "aa2861b21a1711017c7e0c86f9c53e839c392e3bb7104d0ac2102035f0736b7f",
+      "drift_k300_ci_high": 0.1278083389273175,
+      "drift_k300_ci_low": 0.12545048971011502,
+      "drift_k300_point": 0.1266290048814,
+      "round": 4,
+      "trajectory": "iid"
+    },
+    {
+      "base_adaptation": 0.06392517089702132,
+      "base_ap50": 0.6299118756839105,
+      "checkpoint_id": "iid_r05",
+      "checkpoint_sha256": "909483fa528e2b54fbd572f9ccdf040657939170fb0f165c0b9f43544b77caf7",
+      "drift_k300_ci_high": 0.141195716457445,
+      "drift_k300_ci_low": 0.13878477064605502,
+      "drift_k300_point": 0.13999258777685,
+      "round": 5,
+      "trajectory": "iid"
+    },
+    {
+      "base_adaptation": 0.061680867254716,
+      "base_ap50": 0.6276675720416052,
+      "checkpoint_id": "iid_r06",
+      "checkpoint_sha256": "6ffb36714bf0e8fbd58df40bbdadaa4f9ac11a4d2cdb8905203316e880ed2ba8",
+      "drift_k300_ci_high": 0.1531513657263675,
+      "drift_k300_ci_low": 0.15060501156419376,
+      "drift_k300_point": 0.15189402752519998,
+      "round": 6,
+      "trajectory": "iid"
+    },
+    {
+      "base_adaptation": 0.05887460722382898,
+      "base_ap50": 0.6248613120107182,
+      "checkpoint_id": "iid_r07",
+      "checkpoint_sha256": "28cf7dd4db279e0946d7084327473d4dad06ccc23029d7b33a098536995ca847",
+      "drift_k300_ci_high": 0.16245611946186247,
+      "drift_k300_ci_low": 0.15982397424151998,
+      "drift_k300_point": 0.16116630657405,
+      "round": 7,
+      "trajectory": "iid"
+    },
+    {
+      "base_adaptation": 0.05865978004444228,
+      "base_ap50": 0.6246464848313314,
+      "checkpoint_id": "iid_r08",
+      "checkpoint_sha256": "0ab5951268cae017bc332b829b46d3202ec2892e7c8981be36052a7bf9ef0855",
+      "drift_k300_ci_high": 0.17427115086081252,
+      "drift_k300_ci_low": 0.1715483345176625,
+      "drift_k300_point": 0.17296096533150002,
+      "round": 8,
+      "trajectory": "iid"
+    },
+    {
+      "base_adaptation": 0.05647586996660381,
+      "base_ap50": 0.622462574753493,
+      "checkpoint_id": "iid_r09",
+      "checkpoint_sha256": "8c9f625d3f248ca96d9c781fa14d001131afa1e48e6ca1901bfbf6a326e42f15",
+      "drift_k300_ci_high": 0.1842632587335625,
+      "drift_k300_ci_low": 0.18153170973685,
+      "drift_k300_point": 0.182899036383,
+      "round": 9,
+      "trajectory": "iid"
+    },
+    {
+      "base_adaptation": 0.05380318040056964,
+      "base_ap50": 0.6197898851874588,
+      "checkpoint_id": "iid_r10",
+      "checkpoint_sha256": "87974b9879dc6353e97571fb680b535afacbc6ef690decf4db761ca31487bcdf",
+      "drift_k300_ci_high": 0.1934558291390125,
+      "drift_k300_ci_low": 0.1906189973163125,
+      "drift_k300_point": 0.192045849138,
+      "round": 10,
+      "trajectory": "iid"
+    }
+  ],
+  "schema_version": 1,
+  "selector_field_whitelist": [
+    "checkpoint_id",
+    "checkpoint_sha256",
+    "trajectory",
+    "round",
+    "base_ap50",
+    "base_adaptation",
+    "drift_k300_point",
+    "drift_k300_ci_low",
+    "drift_k300_ci_high"
+  ],
+  "source_drift_checkpoint_csv_sha256": "d8300ccf5cd12e4251864f6549e0612c2169e85d343287423c447882f9bc9103",
+  "source_drift_report_sha256": "ae69f735bec6dfb6b269093f3db0c6f0f04a02d89438ba26401380e686c3ea7a",
+  "status": "FROZEN_PROJECTION",
+  "training_seed": 7919,
+  "trajectory": "iid"
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "dataset": "coco",
+  "evaluator": "coco",
+  "checkpoint": "${YOLOE_FRAMEWORK_ROOT}/stanford_car/results/central_ablation60/head_only/train/head_only/weights/epoch29.pt",
+  "checkpoint_sha256": "707246815eefe79c7c27726fca2c1bf919ed24d3ab246eeb63d5e0aad2b8e0b2",
+  "annotation": "${DATA_ROOT}/coco/annotations/instances_val2017.json",
+  "annotation_sha256": "e8c7f7908f1d7278341fae127d0da654f102f11bd7b21d8aeefa635b8c810b6f",
+  "classes": 80,
+  "class_names_sha256": "d7654b26101572841ed1cd80aa03aa60e35f1b8acb4aea6906c4066886f16e07",
+  "images": 5000,
+  "predictions": 2723,
+  "metrics": {
+    "AP": 0.005078303109045862,
+    "AP50": 0.006070270775663843,
+    "AP75": 0.005552359500064167,
+    "AP_small": 0.0,
+    "AP_medium": 0.0024961683230825204,
+    "AP_large": 0.010097041505491967,
+    "AR_1": 0.009940403850255875,
+    "AR_10": 0.010931836797448054,
+    "AR_100": 0.010931836797448054,
+    "AR_small": 0.0,
+    "AR_medium": 0.0029546946313747493,
+    "AR_large": 0.021151042692835794
+  },
+  "inference": {
+    "device": "0",
+    "batch": 32,
+    "imgsz": 640,
+    "conf": 0.001,
+    "iou": 0.7,
+    "max_det": 300,
+    "fuse": false
+  }
+}

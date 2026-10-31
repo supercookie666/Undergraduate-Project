@@ -1,0 +1,2 @@
+epoch,time,train/box,train/cls,train/dfl,tp_metrics/precision(B),tp_metrics/recall(B),tp_metrics/mAP50(B),tp_metrics/mAP50-95(B),val/box,val/cls,val/dfl,lr/pg0,lr/pg1,lr/pg2
+1,728.087,1.0078,0.91263,1.12355,0.6089,0.48679,0.56288,0.41806,0.91534,1.13452,1.08256,0.0002,0.0002,0.0002

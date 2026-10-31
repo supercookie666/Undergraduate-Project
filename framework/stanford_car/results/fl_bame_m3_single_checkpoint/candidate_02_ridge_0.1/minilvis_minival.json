@@ -1,0 +1,40 @@
+{
+  "schema_version": 2,
+  "dataset": "minilvis_minival",
+  "evaluator": "lvis",
+  "checkpoint": "/tmp/fl_bame_m3_380732/candidate_ridge_0.1.pt",
+  "checkpoint_sha256": "51c6bbe14383f808e2ada0eef6efd2bb5b12cbdf54c87df821b4af1641a28296",
+  "annotation": "${DATA_ROOT}/minilvis/annotations/lvis_v1_minival_inserted_image_name.json",
+  "annotation_sha256": "02301f6ccd89d1ee3d35112cb57d000c3396f34e4073066c90b2c1fbf47b55ce",
+  "classes": 1203,
+  "class_names_sha256": "ec0290d86a7d76b7f7057c9af07ea20fb7888b3e1a81f5c3200aa07106281b8d",
+  "images": 4809,
+  "predictions": 1439474,
+  "metrics": {
+    "AP": 0.04047828099347266,
+    "AP50": 0.04745907277313652,
+    "AP75": 0.04223789918666695,
+    "APs": 0.008831410849901918,
+    "APm": 0.04703192512775476,
+    "APl": 0.11134532548077225,
+    "APr": 0.003677510608203677,
+    "APc": 0.024614722341799396,
+    "APf": 0.06116975056107191,
+    "AR@300": 0.04176304033047096,
+    "ARs@300": 0.009325751862530578,
+    "ARm@300": 0.04856413898602166,
+    "ARl@300": 0.11629377529773799
+  },
+  "retention": {
+    "method": "ordinary_yoloe"
+  },
+  "inference": {
+    "device": "0",
+    "batch": 4,
+    "imgsz": 640,
+    "conf": 0.001,
+    "iou": 0.7,
+    "max_det": 300,
+    "fuse": false
+  }
+}

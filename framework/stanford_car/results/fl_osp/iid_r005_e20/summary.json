@@ -1,0 +1,11 @@
+{
+  "status": "complete",
+  "method": "Fed-OSP",
+  "protocol": "IID 4 clients, 5 rounds x 20 local epochs, strict sample-weighted FedAvg",
+  "training_data": "Stanford Cars only; COCO/miniLVIS evaluation only",
+  "one_ordinary_YOLOE_checkpoint": true,
+  "inference_router": false,
+  "best_harmonic_checkpoint": "${YOLOE_FRAMEWORK_ROOT}/stanford_car/results/fl_osp/iid_r005_e20/fed_osp_best_harmonic.pt",
+  "final_checkpoint": "${YOLOE_FRAMEWORK_ROOT}/stanford_car/results/fl_osp/iid_r005_e20/fed_osp_final.pt",
+  "history": "${YOLOE_FRAMEWORK_ROOT}/stanford_car/results/fl_osp/iid_r005_e20/fl_metrics.jsonl"
+}

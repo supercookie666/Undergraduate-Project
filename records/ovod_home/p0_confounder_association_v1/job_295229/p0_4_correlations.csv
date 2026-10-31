@@ -1,0 +1,85 @@
+k,scope,analysis,x,y,n,pearson,spearman,partial_spearman,controls,note
+50,central,within_raw,drift,novel_forgetting,5,0.975111831517,1,,,saved rounds are autocorrelated trajectory points
+50,central,within_raw,drift,normalized_progress,5,0.925315087654,1,,,saved rounds are autocorrelated trajectory points
+50,central,within_raw,drift,base_adaptation,5,0.989834083568,1,,,saved rounds are autocorrelated trajectory points
+50,central,within_partial_rank,drift,novel_forgetting,5,0.975111831517,1,,base_adaptation,rank residual association; descriptive only
+50,central,within_partial_rank_progress,drift,novel_forgetting,5,0.975111831517,1,1,base_adaptation+normalized_progress,Central n=5 is too small for inferential interpretation
+50,central,within_first_difference,delta_drift,delta_novel_forgetting,4,0.91309887138,1,,,consecutive saved-state differences reduce but do not remove time confounding
+50,iid,within_raw,drift,novel_forgetting,12,0.966295010099,1,,,saved rounds are autocorrelated trajectory points
+50,iid,within_raw,drift,normalized_progress,12,0.983824609306,1,,,saved rounds are autocorrelated trajectory points
+50,iid,within_raw,drift,base_adaptation,12,-0.401021115522,-0.545454545455,,,saved rounds are autocorrelated trajectory points
+50,iid,within_partial_rank,drift,novel_forgetting,12,0.966295010099,1,1,base_adaptation,rank residual association; descriptive only
+50,iid,within_partial_rank_progress,drift,novel_forgetting,12,0.966295010099,1,1,base_adaptation+normalized_progress,rank residual association; rounds remain correlated
+50,iid,within_first_difference,delta_drift,delta_novel_forgetting,11,-0.481755811541,-0.5,,,consecutive saved-state differences reduce but do not remove time confounding
+50,severe,within_raw,drift,novel_forgetting,12,0.981069932534,1,,,saved rounds are autocorrelated trajectory points
+50,severe,within_raw,drift,normalized_progress,12,0.992667163673,1,,,saved rounds are autocorrelated trajectory points
+50,severe,within_raw,drift,base_adaptation,12,-0.388867623273,-0.503496503497,,,saved rounds are autocorrelated trajectory points
+50,severe,within_partial_rank,drift,novel_forgetting,12,0.981069932534,1,1,base_adaptation,rank residual association; descriptive only
+50,severe,within_partial_rank_progress,drift,novel_forgetting,12,0.981069932534,1,1,base_adaptation+normalized_progress,rank residual association; rounds remain correlated
+50,severe,within_first_difference,delta_drift,delta_novel_forgetting,11,0.253649329981,0.145454545455,,,consecutive saved-state differences reduce but do not remove time confounding
+50,extreme,within_raw,drift,novel_forgetting,12,0.990987221696,1,,,saved rounds are autocorrelated trajectory points
+50,extreme,within_raw,drift,normalized_progress,12,0.991660098192,1,,,saved rounds are autocorrelated trajectory points
+50,extreme,within_raw,drift,base_adaptation,12,0.183972035723,-0.020979020979,,,saved rounds are autocorrelated trajectory points
+50,extreme,within_partial_rank,drift,novel_forgetting,12,0.990987221696,1,1,base_adaptation,rank residual association; descriptive only
+50,extreme,within_partial_rank_progress,drift,novel_forgetting,12,0.990987221696,1,1,base_adaptation+normalized_progress,rank residual association; rounds remain correlated
+50,extreme,within_first_difference,delta_drift,delta_novel_forgetting,11,0.572345705427,0.590909090909,,,consecutive saved-state differences reduce but do not remove time confounding
+50,fl_pooled,pooled_raw_nonindependent,drift,novel_forgetting,36,0.978316739368,0.993822393822,,,36 rows are not 36 independent training replicates
+50,fl_pooled,pooled_partial_rank_progress,drift,novel_forgetting,36,0.978316739368,0.993822393822,0.414958201907,base_adaptation+normalized_progress,"trajectory fixed effects are handled in regression, not this partial rank"
+50,fl_pooled,pooled_within_path_first_difference,delta_drift,delta_novel_forgetting,33,0.0479348034149,-0.033422459893,,,differences formed only within each FL trajectory
+50,fl_same_round,same_round_demeaned,within_round_drift,within_round_novel_forgetting,36,0.307710942832,0.318146718147,,,controls round exactly by subtracting each round's three-condition mean
+100,central,within_raw,drift,novel_forgetting,5,0.975512324414,1,,,saved rounds are autocorrelated trajectory points
+100,central,within_raw,drift,normalized_progress,5,0.926052267595,1,,,saved rounds are autocorrelated trajectory points
+100,central,within_raw,drift,base_adaptation,5,0.989915221916,1,,,saved rounds are autocorrelated trajectory points
+100,central,within_partial_rank,drift,novel_forgetting,5,0.975512324414,1,,base_adaptation,rank residual association; descriptive only
+100,central,within_partial_rank_progress,drift,novel_forgetting,5,0.975512324414,1,1,base_adaptation+normalized_progress,Central n=5 is too small for inferential interpretation
+100,central,within_first_difference,delta_drift,delta_novel_forgetting,4,0.910061286337,1,,,consecutive saved-state differences reduce but do not remove time confounding
+100,iid,within_raw,drift,novel_forgetting,12,0.974882955501,1,,,saved rounds are autocorrelated trajectory points
+100,iid,within_raw,drift,normalized_progress,12,0.989740911028,1,,,saved rounds are autocorrelated trajectory points
+100,iid,within_raw,drift,base_adaptation,12,-0.429692525738,-0.545454545455,,,saved rounds are autocorrelated trajectory points
+100,iid,within_partial_rank,drift,novel_forgetting,12,0.974882955501,1,1,base_adaptation,rank residual association; descriptive only
+100,iid,within_partial_rank_progress,drift,novel_forgetting,12,0.974882955501,1,1,base_adaptation+normalized_progress,rank residual association; rounds remain correlated
+100,iid,within_first_difference,delta_drift,delta_novel_forgetting,11,-0.425743886725,-0.409090909091,,,consecutive saved-state differences reduce but do not remove time confounding
+100,severe,within_raw,drift,novel_forgetting,12,0.983190638461,1,,,saved rounds are autocorrelated trajectory points
+100,severe,within_raw,drift,normalized_progress,12,0.9947030402,1,,,saved rounds are autocorrelated trajectory points
+100,severe,within_raw,drift,base_adaptation,12,-0.391362491293,-0.503496503497,,,saved rounds are autocorrelated trajectory points
+100,severe,within_partial_rank,drift,novel_forgetting,12,0.983190638461,1,1,base_adaptation,rank residual association; descriptive only
+100,severe,within_partial_rank_progress,drift,novel_forgetting,12,0.983190638461,1,1,base_adaptation+normalized_progress,rank residual association; rounds remain correlated
+100,severe,within_first_difference,delta_drift,delta_novel_forgetting,11,0.0436851274326,-0.00909090909091,,,consecutive saved-state differences reduce but do not remove time confounding
+100,extreme,within_raw,drift,novel_forgetting,12,0.99120557965,1,,,saved rounds are autocorrelated trajectory points
+100,extreme,within_raw,drift,normalized_progress,12,0.993591286309,1,,,saved rounds are autocorrelated trajectory points
+100,extreme,within_raw,drift,base_adaptation,12,0.188441535961,-0.020979020979,,,saved rounds are autocorrelated trajectory points
+100,extreme,within_partial_rank,drift,novel_forgetting,12,0.99120557965,1,1,base_adaptation,rank residual association; descriptive only
+100,extreme,within_partial_rank_progress,drift,novel_forgetting,12,0.99120557965,1,1,base_adaptation+normalized_progress,rank residual association; rounds remain correlated
+100,extreme,within_first_difference,delta_drift,delta_novel_forgetting,11,0.464402713736,0.445454545455,,,consecutive saved-state differences reduce but do not remove time confounding
+100,fl_pooled,pooled_raw_nonindependent,drift,novel_forgetting,36,0.982031896567,0.994594594595,,,36 rows are not 36 independent training replicates
+100,fl_pooled,pooled_partial_rank_progress,drift,novel_forgetting,36,0.982031896567,0.994594594595,0.344963029613,base_adaptation+normalized_progress,"trajectory fixed effects are handled in regression, not this partial rank"
+100,fl_pooled,pooled_within_path_first_difference,delta_drift,delta_novel_forgetting,33,-0.0165481235352,-0.0668449197861,,,differences formed only within each FL trajectory
+100,fl_same_round,same_round_demeaned,within_round_drift,within_round_novel_forgetting,36,0.356975195149,0.374002574003,,,controls round exactly by subtracting each round's three-condition mean
+300,central,within_raw,drift,novel_forgetting,5,0.978727764838,1,,,saved rounds are autocorrelated trajectory points
+300,central,within_raw,drift,normalized_progress,5,0.931579961514,1,,,saved rounds are autocorrelated trajectory points
+300,central,within_raw,drift,base_adaptation,5,0.991799116746,1,,,saved rounds are autocorrelated trajectory points
+300,central,within_partial_rank,drift,novel_forgetting,5,0.978727764838,1,,base_adaptation,rank residual association; descriptive only
+300,central,within_partial_rank_progress,drift,novel_forgetting,5,0.978727764838,1,1,base_adaptation+normalized_progress,Central n=5 is too small for inferential interpretation
+300,central,within_first_difference,delta_drift,delta_novel_forgetting,4,0.914065122168,1,,,consecutive saved-state differences reduce but do not remove time confounding
+300,iid,within_raw,drift,novel_forgetting,12,0.980718478916,1,,,saved rounds are autocorrelated trajectory points
+300,iid,within_raw,drift,normalized_progress,12,0.993427397911,1,,,saved rounds are autocorrelated trajectory points
+300,iid,within_raw,drift,base_adaptation,12,-0.453165084146,-0.545454545455,,,saved rounds are autocorrelated trajectory points
+300,iid,within_partial_rank,drift,novel_forgetting,12,0.980718478916,1,1,base_adaptation,rank residual association; descriptive only
+300,iid,within_partial_rank_progress,drift,novel_forgetting,12,0.980718478916,1,1,base_adaptation+normalized_progress,rank residual association; rounds remain correlated
+300,iid,within_first_difference,delta_drift,delta_novel_forgetting,11,-0.341462036468,-0.381818181818,,,consecutive saved-state differences reduce but do not remove time confounding
+300,severe,within_raw,drift,novel_forgetting,12,0.984336711267,1,,,saved rounds are autocorrelated trajectory points
+300,severe,within_raw,drift,normalized_progress,12,0.995685496068,1,,,saved rounds are autocorrelated trajectory points
+300,severe,within_raw,drift,base_adaptation,12,-0.394146450919,-0.503496503497,,,saved rounds are autocorrelated trajectory points
+300,severe,within_partial_rank,drift,novel_forgetting,12,0.984336711267,1,1,base_adaptation,rank residual association; descriptive only
+300,severe,within_partial_rank_progress,drift,novel_forgetting,12,0.984336711267,1,1,base_adaptation+normalized_progress,rank residual association; rounds remain correlated
+300,severe,within_first_difference,delta_drift,delta_novel_forgetting,11,-0.190193081025,-0.190909090909,,,consecutive saved-state differences reduce but do not remove time confounding
+300,extreme,within_raw,drift,novel_forgetting,12,0.990348870533,1,,,saved rounds are autocorrelated trajectory points
+300,extreme,within_raw,drift,normalized_progress,12,0.99402948927,1,,,saved rounds are autocorrelated trajectory points
+300,extreme,within_raw,drift,base_adaptation,12,0.194208679713,-0.020979020979,,,saved rounds are autocorrelated trajectory points
+300,extreme,within_partial_rank,drift,novel_forgetting,12,0.990348870533,1,1,base_adaptation,rank residual association; descriptive only
+300,extreme,within_partial_rank_progress,drift,novel_forgetting,12,0.990348870533,1,1,base_adaptation+normalized_progress,rank residual association; rounds remain correlated
+300,extreme,within_first_difference,delta_drift,delta_novel_forgetting,11,0.317445704563,0.336363636364,,,consecutive saved-state differences reduce but do not remove time confounding
+300,fl_pooled,pooled_raw_nonindependent,drift,novel_forgetting,36,0.983680639403,0.995624195624,,,36 rows are not 36 independent training replicates
+300,fl_pooled,pooled_partial_rank_progress,drift,novel_forgetting,36,0.983680639403,0.995624195624,0.36809857683,base_adaptation+normalized_progress,"trajectory fixed effects are handled in regression, not this partial rank"
+300,fl_pooled,pooled_within_path_first_difference,delta_drift,delta_novel_forgetting,33,-0.0804428953752,-0.091243315508,,,differences formed only within each FL trajectory
+300,fl_same_round,same_round_demeaned,within_round_drift,within_round_novel_forgetting,36,0.30030737461,0.343886743887,,,controls round exactly by subtracting each round's three-condition mean

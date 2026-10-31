@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "dataset": "stanford_model189",
+  "evaluator": "coco",
+  "checkpoint": "${YOLOE_FRAMEWORK_ROOT}/stanford_car/results/central_upper_bound_100ep/train/model189_100ep/weights/epoch15.pt",
+  "checkpoint_sha256": "4342dfada35447ca081680fd08a3cf7019b85115ec3e0332c7c144c9efe83bdc",
+  "annotation": "${DATA_ROOT}/stanford_car_model189/annotations/val.json",
+  "annotation_sha256": "95c8f49bfac3f54ab6ef9b1ac68e1eec9f2c6effb7a2a59b6edacbda5dae9cb3",
+  "classes": 189,
+  "class_names_sha256": "f79243904604a89ca52ffeca84a2e08ced87ac91b63d16d31340feed21709295",
+  "images": 1629,
+  "predictions": 3957,
+  "metrics": {
+    "AP": 0.498645025922403,
+    "AP50": 0.5219393079832149,
+    "AP75": 0.5178252282561376,
+    "AP_small": -1.0,
+    "AP_medium": 0.6194719471947194,
+    "AP_large": 0.49932092006846723,
+    "AR_1": 0.6975920201275255,
+    "AR_10": 0.6982269407624461,
+    "AR_100": 0.6982269407624461,
+    "AR_small": -1.0,
+    "AR_medium": 0.6611111111111111,
+    "AR_large": 0.698919258979827
+  },
+  "inference": {
+    "device": "0",
+    "batch": 16,
+    "imgsz": 640,
+    "conf": 0.001,
+    "iou": 0.7,
+    "max_det": 300,
+    "fuse": false
+  }
+}

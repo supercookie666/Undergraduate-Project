@@ -1,0 +1,56 @@
+{
+  "bytes_freed": 911565041,
+  "bytes_planned": 911565041,
+  "completed_utc": "2026-08-24T04:36:18.558353+00:00",
+  "created_utc": "2026-08-24T04:36:18.548056+00:00",
+  "files": [
+    {
+      "bytes": 102830813,
+      "path": "${OVOD_FL_RESULTS}/p1_acmd_confirm_v1/p1_acmd_iid_train_s1729_partition_s3407_v1/rounds/round_0009/attempt_001/clients/client_1/weights/best.pt"
+    },
+    {
+      "bytes": 102830813,
+      "path": "${OVOD_FL_RESULTS}/p1_acmd_confirm_v1/p1_acmd_iid_train_s1729_partition_s3407_v1/rounds/round_0009/attempt_001/clients/client_1/weights/last.pt"
+    },
+    {
+      "bytes": 102830813,
+      "path": "${OVOD_FL_RESULTS}/p1_acmd_confirm_v1/p1_acmd_iid_train_s1729_partition_s3407_v1/rounds/round_0009/attempt_001/clients/client_2/weights/best.pt"
+    },
+    {
+      "bytes": 102830813,
+      "path": "${OVOD_FL_RESULTS}/p1_acmd_confirm_v1/p1_acmd_iid_train_s1729_partition_s3407_v1/rounds/round_0009/attempt_001/clients/client_2/weights/last.pt"
+    },
+    {
+      "bytes": 102830813,
+      "path": "${OVOD_FL_RESULTS}/p1_acmd_confirm_v1/p1_acmd_iid_train_s1729_partition_s3407_v1/rounds/round_0009/attempt_001/clients/client_3/weights/best.pt"
+    },
+    {
+      "bytes": 102830813,
+      "path": "${OVOD_FL_RESULTS}/p1_acmd_confirm_v1/p1_acmd_iid_train_s1729_partition_s3407_v1/rounds/round_0009/attempt_001/clients/client_3/weights/last.pt"
+    },
+    {
+      "bytes": 102830813,
+      "path": "${OVOD_FL_RESULTS}/p1_acmd_confirm_v1/p1_acmd_iid_train_s1729_partition_s3407_v1/rounds/round_0009/attempt_001/clients/client_4/weights/best.pt"
+    },
+    {
+      "bytes": 102830813,
+      "path": "${OVOD_FL_RESULTS}/p1_acmd_confirm_v1/p1_acmd_iid_train_s1729_partition_s3407_v1/rounds/round_0009/attempt_001/clients/client_4/weights/last.pt"
+    },
+    {
+      "bytes": 88918537,
+      "path": "${OVOD_FL_RESULTS}/p1_acmd_confirm_v1/p1_acmd_iid_train_s1729_partition_s3407_v1/rounds/round_0009/attempt_001/ovcoco_evaluation/predictions.all65.json"
+    }
+  ],
+  "kept": [
+    "promoted global checkpoint",
+    "aggregation inputs and metrics",
+    "Base/Novel/All evaluation metrics",
+    "promptability evidence",
+    "client and server logs/manifests/curves"
+  ],
+  "mode": "compact",
+  "round": 9,
+  "status": "complete",
+  "temporary_round_dir_removed": "/tmp/RESEARCH_USER_p1_acmd_295317_0/p1_acmd_295317_0/clients/r0009_a001",
+  "version": 1
+}

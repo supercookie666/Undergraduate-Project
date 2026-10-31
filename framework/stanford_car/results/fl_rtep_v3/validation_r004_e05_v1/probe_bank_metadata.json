@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "method": "Fed-RTEP random-token probe bank",
+  "text_model": "mobileclip:blt",
+  "seed": 20260915,
+  "candidate_count": 1024,
+  "probe_count": 64,
+  "context_length": 77,
+  "vocabulary_size": 49408,
+  "decoded_or_named_classes_used": false,
+  "embedding_sha256": "255663a34a2d33dba5f7767e48faa876adaf17c95df37ac9ed963657173525c0",
+  "mean_abs_off_diagonal_cosine": 0.2673760652542114,
+  "max_abs_off_diagonal_cosine": 0.4030309319496155
+}

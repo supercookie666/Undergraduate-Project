@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "dataset": "coco",
+  "evaluator": "coco",
+  "checkpoint": "${YOLOE_FRAMEWORK_ROOT}/stanford_car/results/central_ablation/low_lr_1e5/train/low_lr_1e5/weights/last.pt",
+  "checkpoint_sha256": "9ba9ddf8b6cd7a7502bc820c946020c0ee09c04fb400a96785abb906997aed70",
+  "annotation": "${DATA_ROOT}/coco/annotations/instances_val2017.json",
+  "annotation_sha256": "e8c7f7908f1d7278341fae127d0da654f102f11bd7b21d8aeefa635b8c810b6f",
+  "classes": 80,
+  "class_names_sha256": "d7654b26101572841ed1cd80aa03aa60e35f1b8acb4aea6906c4066886f16e07",
+  "images": 5000,
+  "predictions": 13872,
+  "metrics": {
+    "AP": 0.0009871898756650549,
+    "AP50": 0.0014034017728261844,
+    "AP75": 0.001022357641153578,
+    "AP_small": 8.663366336633663e-05,
+    "AP_medium": 0.0023920777702887974,
+    "AP_large": 0.002041855276992888,
+    "AR_1": 0.00784722439017613,
+    "AR_10": 0.00931774265689488,
+    "AR_100": 0.00931774265689488,
+    "AR_small": 3.6753327143299286e-05,
+    "AR_medium": 0.004008597446395221,
+    "AR_large": 0.020146066692190163
+  },
+  "inference": {
+    "device": "0",
+    "batch": 32,
+    "imgsz": 640,
+    "conf": 0.001,
+    "iou": 0.7,
+    "max_det": 300,
+    "fuse": false
+  }
+}

@@ -1,0 +1,252 @@
+{
+  "round": 5,
+  "logged": {
+    "round": 5.0,
+    "global_epoch": 100.0,
+    "schedule/lr0": 2.0799999999999997e-05,
+    "schedule/local_lrf": 0.04807692307692313,
+    "schedule/warmup_epochs": 0.0,
+    "eval/stanford_model189/AP50": 0.7156060500227291,
+    "eval/coco_val/AP50": 0.21981588365937835,
+    "eval/minilvis_minival/AP50": 0.032731289042984474,
+    "adaptation/model189_AP50_gain": 0.710112644740861,
+    "forgetting/coco_val_AP50_drop": 0.3578846865679356,
+    "forgetting/minilvis_minival_AP50_drop": 0.2425719131465893,
+    "retention/coco_AP50_ratio": 0.38050141368717205,
+    "retention/minilvis_AP50_ratio": 0.11889178470378164,
+    "harmonic/all_AP50": 0.08219519266603845,
+    "eval/stanford_model189/AP": 0.6839984739813377,
+    "eval/coco_val/AP": 0.147055338456063,
+    "eval/minilvis_minival/AP": 0.02321938333788052,
+    "client_1/zeroguard_detection_loss": 23.449865920870913,
+    "client_1/zeroguard_feature_loss": 0.17075386994025288,
+    "client_1/zeroguard_response_loss": 0.272158261607675,
+    "client_1/zeroguard_class_response_kd": 0.09379755318457005,
+    "client_1/zeroguard_dfl_response_kd": 0.7134428237583123,
+    "client_1/zeroguard_weighted_retention_loss": 0.44291213300882604,
+    "client_1/zeroguard_combined_loss": 30.52336253371893,
+    "client_2/zeroguard_detection_loss": 24.141750260895375,
+    "client_2/zeroguard_feature_loss": 0.16949281914561404,
+    "client_2/zeroguard_response_loss": 0.2590233213176914,
+    "client_2/zeroguard_class_response_kd": 0.0907043953809668,
+    "client_2/zeroguard_dfl_response_kd": 0.6732757012633717,
+    "client_2/zeroguard_weighted_retention_loss": 0.4285161419242036,
+    "client_2/zeroguard_combined_loss": 30.979189984938678,
+    "client_3/zeroguard_detection_loss": 23.911877052456724,
+    "client_3/zeroguard_feature_loss": 0.17132106262679195,
+    "client_3/zeroguard_response_loss": 0.27074821118046255,
+    "client_3/zeroguard_class_response_kd": 0.09094243113170652,
+    "client_3/zeroguard_dfl_response_kd": 0.7192231241394492,
+    "client_3/zeroguard_weighted_retention_loss": 0.4420692748298832,
+    "client_3/zeroguard_combined_loss": 30.973487293019016,
+    "client_4/zeroguard_detection_loss": 23.839333571639717,
+    "client_4/zeroguard_feature_loss": 0.17212682509539173,
+    "client_4/zeroguard_response_loss": 0.263458693290458,
+    "client_4/zeroguard_class_response_kd": 0.08445828097561996,
+    "client_4/zeroguard_dfl_response_kd": 0.7160016467758253,
+    "client_4/zeroguard_weighted_retention_loss": 0.43558551926238864,
+    "client_4/zeroguard_combined_loss": 30.7896333769256
+  },
+  "reports": {
+    "stanford_model189": {
+      "schema_version": 2,
+      "dataset": "stanford_model189",
+      "evaluator": "coco",
+      "checkpoint": "/tmp/stanford_fzg5x20_380100/fed_zeroguard_rounds/round_005/global_pending.pt",
+      "checkpoint_sha256": "b224951fb51d5a07660641422cebb60ab4c9e64545449cab23d24e2ee860ca64",
+      "annotation": "${DATA_ROOT}/stanford_car_model189/annotations/val.json",
+      "annotation_sha256": "95c8f49bfac3f54ab6ef9b1ac68e1eec9f2c6effb7a2a59b6edacbda5dae9cb3",
+      "classes": 189,
+      "class_names_sha256": "f79243904604a89ca52ffeca84a2e08ced87ac91b63d16d31340feed21709295",
+      "images": 1629,
+      "predictions": 3756,
+      "metrics": {
+        "AP": 0.6839984739813377,
+        "AP50": 0.7156060500227291,
+        "AP75": 0.7098651036680785,
+        "AP_small": -1.0,
+        "AP_medium": 0.813916391639164,
+        "AP_large": 0.6839196487689462,
+        "AR_1": 0.7791691112733302,
+        "AR_10": 0.7799098520140709,
+        "AR_100": 0.7799098520140709,
+        "AR_small": -1.0,
+        "AR_medium": 0.8166666666666667,
+        "AR_large": 0.7793608444141026
+      },
+      "retention": {
+        "method": "ordinary_yoloe"
+      },
+      "inference": {
+        "device": "0",
+        "batch": 16,
+        "imgsz": 640,
+        "conf": 0.001,
+        "iou": 0.7,
+        "max_det": 300,
+        "fuse": false
+      }
+    },
+    "coco_val": {
+      "schema_version": 2,
+      "dataset": "coco_val",
+      "evaluator": "coco",
+      "checkpoint": "/tmp/stanford_fzg5x20_380100/fed_zeroguard_rounds/round_005/global_pending.pt",
+      "checkpoint_sha256": "b224951fb51d5a07660641422cebb60ab4c9e64545449cab23d24e2ee860ca64",
+      "annotation": "${DATA_ROOT}/coco/annotations/instances_val2017.json",
+      "annotation_sha256": "e8c7f7908f1d7278341fae127d0da654f102f11bd7b21d8aeefa635b8c810b6f",
+      "classes": 80,
+      "class_names_sha256": "d7654b26101572841ed1cd80aa03aa60e35f1b8acb4aea6906c4066886f16e07",
+      "images": 5000,
+      "predictions": 369169,
+      "metrics": {
+        "AP": 0.147055338456063,
+        "AP50": 0.21981588365937835,
+        "AP75": 0.16026639384740998,
+        "AP_small": 0.1073414016562756,
+        "AP_medium": 0.20652487620437243,
+        "AP_large": 0.13034118538752584,
+        "AR_1": 0.16100509373404634,
+        "AR_10": 0.2685827144370527,
+        "AR_100": 0.2884409096548702,
+        "AR_small": 0.1952620568949319,
+        "AR_medium": 0.369369692167015,
+        "AR_large": 0.26313732950529994
+      },
+      "retention": {
+        "method": "ordinary_yoloe"
+      },
+      "inference": {
+        "device": "0",
+        "batch": 16,
+        "imgsz": 640,
+        "conf": 0.001,
+        "iou": 0.7,
+        "max_det": 300,
+        "fuse": false
+      }
+    },
+    "minilvis_minival": {
+      "schema_version": 2,
+      "dataset": "minilvis_minival",
+      "evaluator": "lvis",
+      "checkpoint": "/tmp/stanford_fzg5x20_380100/fed_zeroguard_rounds/round_005/global_pending.pt",
+      "checkpoint_sha256": "b224951fb51d5a07660641422cebb60ab4c9e64545449cab23d24e2ee860ca64",
+      "annotation": "${DATA_ROOT}/minilvis/annotations/lvis_v1_minival_inserted_image_name.json",
+      "annotation_sha256": "02301f6ccd89d1ee3d35112cb57d000c3396f34e4073066c90b2c1fbf47b55ce",
+      "classes": 1203,
+      "class_names_sha256": "ec0290d86a7d76b7f7057c9af07ea20fb7888b3e1a81f5c3200aa07106281b8d",
+      "images": 4809,
+      "predictions": 372434,
+      "metrics": {
+        "AP": 0.02321938333788052,
+        "AP50": 0.032731289042984474,
+        "AP75": 0.025267425433443215,
+        "APs": 0.021305780108672547,
+        "APm": 0.03919471386360812,
+        "APl": 0.036995072210936286,
+        "APr": 0.004285714285714286,
+        "APc": 0.006969123824841056,
+        "APf": 0.041038654200734666,
+        "AR@300": 0.03320752775776189,
+        "ARs@300": 0.027336368316407348,
+        "ARm@300": 0.05193228220356242,
+        "ARl@300": 0.05300136296819455
+      },
+      "retention": {
+        "method": "ordinary_yoloe"
+      },
+      "inference": {
+        "device": "0",
+        "batch": 4,
+        "imgsz": 640,
+        "conf": 0.001,
+        "iou": 0.7,
+        "max_det": 300,
+        "fuse": false
+      }
+    }
+  },
+  "fedavg": {
+    "aggregation_seconds": 2.536992199718952,
+    "client_count": 4,
+    "client_weights_sum": 1.0,
+    "clients": [
+      {
+        "active_checkpoint_key": "model",
+        "checkpoint": "/tmp/stanford_fzg5x20_380100/fed_zeroguard_rounds/round_005/client_1/local/weights/last.pt",
+        "checkpoint_sha256": "798b5e77e447e6fa14d8bef6eab6b1e7232ab590ede6c309a344ffb6309b049b",
+        "client_id": 1,
+        "sample_count": 1629,
+        "state_l2_norm": 16175.024873900926,
+        "weight": 0.25003837298541826
+      },
+      {
+        "active_checkpoint_key": "model",
+        "checkpoint": "/tmp/stanford_fzg5x20_380100/fed_zeroguard_rounds/round_005/client_2/local/weights/last.pt",
+        "checkpoint_sha256": "68aa89605d847368b7bd43f31db28571272fc013ed8d862bddf59747f9b73f56",
+        "client_id": 2,
+        "sample_count": 1628,
+        "state_l2_norm": 16174.274859752551,
+        "weight": 0.2498848810437452
+      },
+      {
+        "active_checkpoint_key": "model",
+        "checkpoint": "/tmp/stanford_fzg5x20_380100/fed_zeroguard_rounds/round_005/client_3/local/weights/last.pt",
+        "checkpoint_sha256": "228f5c27e762b53c9a907a2692eff222141aab2eb223d281fb8074ee6a91d7e3",
+        "client_id": 3,
+        "sample_count": 1630,
+        "state_l2_norm": 16173.252099219508,
+        "weight": 0.25019186492709133
+      },
+      {
+        "active_checkpoint_key": "model",
+        "checkpoint": "/tmp/stanford_fzg5x20_380100/fed_zeroguard_rounds/round_005/client_4/local/weights/last.pt",
+        "checkpoint_sha256": "6243d18edfdd84b0bcb7bd238a26c1440073d365abc0d5bda428e2d97e37b57e",
+        "client_id": 4,
+        "sample_count": 1628,
+        "state_l2_norm": 16173.25106927896,
+        "weight": 0.2498848810437452
+      }
+    ],
+    "condition": "iid",
+    "delta_l2_norm": 154.61679387012703,
+    "environment": {
+      "hostname": "COMPUTE_NODE",
+      "python": "3.10.20 (main, Mar 11 2026, 17:46:40) [GCC 14.3.0]",
+      "torch": "2.5.1+cu121"
+    },
+    "global_l2_norm": 16173.914748517247,
+    "head_signature": {
+      "cv3_final_out_channels": [
+        512,
+        512,
+        512
+      ],
+      "embed": 512,
+      "has_cv3": true,
+      "has_cv4": true,
+      "has_lrpc": false,
+      "has_savpe": true,
+      "head_class": "ultralytics.nn.modules.head.YOLOEDetect",
+      "is_fused": false,
+      "reprta_class": "ultralytics.nn.modules.head.Residual"
+    },
+    "local_epochs": 20,
+    "max_abs_delta": 68.375,
+    "output_active_checkpoint_key": "ema",
+    "output_checkpoint": "/tmp/stanford_fzg5x20_380100/fed_zeroguard_rounds/round_005/global_pending.pt",
+    "output_sha256": "b224951fb51d5a07660641422cebb60ab4c9e64545449cab23d24e2ee860ca64",
+    "participation_rate": 1.0,
+    "protocol": "fed_zeroguard_strict_sample_weighted_fedavg",
+    "round": 5,
+    "state_signature_sha256": "579e732eaaf336400de082835a7ca9b608da3d262c850c2a42c92417578c6e66",
+    "teacher_saved_or_aggregated": false,
+    "template_active_checkpoint_key": "ema",
+    "template_checkpoint": "${YOLOE_FRAMEWORK_ROOT}/stanford_car/results/fl_zeroguard/iid_r005_e20/global.pt",
+    "template_sha256": "eb000c3f07a689a91329ecc849beae62de53d62109e2ded1be4945bfd3f31108",
+    "total_samples": 6515,
+    "training_only_subclass_removed": true,
+    "unfused_promptable_architecture_preserved": true
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "dataset": "coco_val",
+  "evaluator": "coco",
+  "checkpoint": "${YOLOE_FRAMEWORK_ROOT}/stanford_car/results/central_upper_bound_100ep/model189_central_100ep_best_custom.pt",
+  "checkpoint_sha256": "4c8bccf85baa86154ff8284438a63ff90dd8fd794828d9561aa9c0e9390214ff",
+  "annotation": "${DATA_ROOT}/coco/annotations/instances_val2017.json",
+  "annotation_sha256": "e8c7f7908f1d7278341fae127d0da654f102f11bd7b21d8aeefa635b8c810b6f",
+  "classes": 80,
+  "class_names_sha256": "d7654b26101572841ed1cd80aa03aa60e35f1b8acb4aea6906c4066886f16e07",
+  "images": 5000,
+  "predictions": 183,
+  "metrics": {
+    "AP": 0.0009079957662496286,
+    "AP50": 0.0010792232378277955,
+    "AP75": 0.0010544707625802707,
+    "AP_small": 0.0,
+    "AP_medium": 0.0,
+    "AP_large": 0.0015820213433249102,
+    "AR_1": 0.0011921541364105731,
+    "AR_10": 0.0011973679007484248,
+    "AR_100": 0.0011973679007484248,
+    "AR_small": 0.0,
+    "AR_medium": 0.0,
+    "AR_large": 0.002467844790730657
+  },
+  "inference": {
+    "device": "0",
+    "batch": 16,
+    "imgsz": 640,
+    "conf": 0.001,
+    "iou": 0.7,
+    "max_det": 300,
+    "fuse": false
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "kind": "p1_acmd_seed_confirmation_trajectory",
+  "label": "owner_extreme",
+  "novel_label_free_selection_not_yet_run": false,
+  "partition_seed": 3407,
+  "protocol_fingerprint": "356d7e3fa924aacdac47ff23698a60793cbd230bbd5c6c981af3de99f0387a83",
+  "rounds": [
+    {
+      "checkpoint_sha256": "95d45e5d6bec136123257572eb25e57d065e54d0e3efe43ccb850b86f7756947",
+      "report_sha256": "cccbf62d231c35c7795ac5f602cce8d771f5db647e9224fa5eff0f298528b63f",
+      "round": 1
+    },
+    {
+      "checkpoint_sha256": "f965109b4cf846656aefc103065ae579ce309e806ef1e2d14bf82a772bf9a332",
+      "report_sha256": "622d2b34f37b55a3ea42d94b91f536d3d0ff881f8a491721ac83092f8d5b23c1",
+      "round": 2
+    },
+    {
+      "checkpoint_sha256": "cbe1b7860b1aa2d1806c5acf44c042f53c3bc9b15260f95a6c747b943cd93190",
+      "report_sha256": "e8e6bf53ca049723a83e130df46d843baf4430e1716911ad0a35e162950632aa",
+      "round": 3
+    },
+    {
+      "checkpoint_sha256": "df14d725fd480777ec77ead6cff811dca19b2074a5f54ab137c3c7eaec84b48e",
+      "report_sha256": "9a54e3bacdc8a421ea079614cc90c0d8a99f1247f74812c429004e09b9b67d60",
+      "round": 4
+    },
+    {
+      "checkpoint_sha256": "3879745ee8870b9dbc588bc2e34eff137646ffcebd158a4f854607e740bfc41c",
+      "report_sha256": "d895be4aaf291faecf57f3ee1c15ca80a2ebc75629c5448bb3545bae1cdb5731",
+      "round": 5
+    },
+    {
+      "checkpoint_sha256": "970c34b59ebc97391a317f3804f62340d81725e7f859b188a807615d96ae80eb",
+      "report_sha256": "3223da8084a3c3a6ac1c90d74161d66cb3120c7aa44b41b75596efff7b5d3aae",
+      "round": 6
+    },
+    {
+      "checkpoint_sha256": "1f359098ae9d6939d67a552271370decf70b0a36914f9a0b64d490d6b19df651",
+      "report_sha256": "88f30a530730c720ab74601ffd7f675a4c9e0b35b01e0a6565ed14ea86efcea5",
+      "round": 7
+    },
+    {
+      "checkpoint_sha256": "232878fdd1c133232223c1b2d4fbbfa44c33085f76c7dddc327425e7210fd938",
+      "report_sha256": "224a264227925b87ed69e8e2f52b5a499a0124b96b17ad0648074ecb17aa2740",
+      "round": 8
+    },
+    {
+      "checkpoint_sha256": "649b027b6b85f1c2326721736603a3458b9c41d1a7e754aa4b6fe9f85660bbcf",
+      "report_sha256": "a4b883bf863d96ae0beb91e1ffda3715f0b654474431e4ca2a6b3f5620c9f34b",
+      "round": 9
+    },
+    {
+      "checkpoint_sha256": "fd5a537a39e887d561ec332041658d1612316ef41479d1f4184218487b33ae47",
+      "report_sha256": "0fd0b90bbc5fea4af4bc4947b3bf7ba393a2a50f60c7c9ca9049a23a026268c0",
+      "round": 10
+    },
+    {
+      "checkpoint_sha256": "89e51fb7bfc76494afea2e20de138031319ede6359fda671d9d344e45af2acab",
+      "report_sha256": "09d99d52913e011d9859901007f775e8d6eb89452fa1f8af0d8d08a62d6c6cf1",
+      "round": 11
+    },
+    {
+      "checkpoint_sha256": "6e539ce9d9f5c609f1b296910328da21e0729e1cf4f233a09941319f34665b1c",
+      "report_sha256": "f9d4d7e88b95d616bbaa81c76bee3609cc5f37154720060538d16a3c5eb9e160",
+      "round": 12
+    }
+  ],
+  "run_manifest_sha256": "40cf60d780c2f02ec6479d79173a3e12cc76928025f55fb601794cd16b8ea394",
+  "schema_version": 1,
+  "selection_completed_utc": "2026-08-24T05:23:58.331192+00:00",
+  "selection_result": "${OVOD_FL_RESULTS}/p1_acmd_confirm_v1/p1_acmd_owner_extreme_train_s7919_partition_s3407_v1/p1_acmd_selection/prepare/p1_acmd_result.json",
+  "selection_result_sha256": "b6de3043e6043c82c276ed5a839b31bee2db82c7fa53e1ff6dc6d01364682ad5",
+  "selection_status": "PASS",
+  "status": "PASS",
+  "training_seed": 7919,
+  "wandb_layout": "one global run; client curves embedded; no client runs"
+}

@@ -1,0 +1,3334 @@
+{
+  "checkpoints": [
+    {
+      "adapted_checkpoint_sha256": "80fe08b377cc965f54f86d15cff3879c8392072376a36e1e77420eb2f53feae2",
+      "alpha": 0.25,
+      "checkpoint_id": "central_a025",
+      "exact_serialized_state_match": true,
+      "formula": "theta_alpha=(1-alpha)*theta_pretrained+alpha*theta_adapted",
+      "h0_structural_guard": {
+        "class": "ultralytics.nn.modules.head.YOLOEDetect",
+        "cv3_out_channels": [
+          512,
+          512,
+          512
+        ],
+        "embed": 512,
+        "has_lrpc": false,
+        "is_fused": false,
+        "nc": 48,
+        "parameter_shapes": {
+          "cv2.0.0.bn.bias": [
+            64
+          ],
+          "cv2.0.0.bn.weight": [
+            64
+          ],
+          "cv2.0.0.conv.weight": [
+            64,
+            256,
+            3,
+            3
+          ],
+          "cv2.0.1.bn.bias": [
+            64
+          ],
+          "cv2.0.1.bn.weight": [
+            64
+          ],
+          "cv2.0.1.conv.weight": [
+            64,
+            64,
+            3,
+            3
+          ],
+          "cv2.0.2.bias": [
+            64
+          ],
+          "cv2.0.2.weight": [
+            64,
+            64,
+            1,
+            1
+          ],
+          "cv2.1.0.bn.bias": [
+            64
+          ],
+          "cv2.1.0.bn.weight": [
+            64
+          ],
+          "cv2.1.0.conv.weight": [
+            64,
+            512,
+            3,
+            3
+          ],
+          "cv2.1.1.bn.bias": [
+            64
+          ],
+          "cv2.1.1.bn.weight": [
+            64
+          ],
+          "cv2.1.1.conv.weight": [
+            64,
+            64,
+            3,
+            3
+          ],
+          "cv2.1.2.bias": [
+            64
+          ],
+          "cv2.1.2.weight": [
+            64,
+            64,
+            1,
+            1
+          ],
+          "cv2.2.0.bn.bias": [
+            64
+          ],
+          "cv2.2.0.bn.weight": [
+            64
+          ],
+          "cv2.2.0.conv.weight": [
+            64,
+            512,
+            3,
+            3
+          ],
+          "cv2.2.1.bn.bias": [
+            64
+          ],
+          "cv2.2.1.bn.weight": [
+            64
+          ],
+          "cv2.2.1.conv.weight": [
+            64,
+            64,
+            3,
+            3
+          ],
+          "cv2.2.2.bias": [
+            64
+          ],
+          "cv2.2.2.weight": [
+            64,
+            64,
+            1,
+            1
+          ],
+          "cv3.0.0.bn.bias": [
+            256
+          ],
+          "cv3.0.0.bn.weight": [
+            256
+          ],
+          "cv3.0.0.conv.weight": [
+            256,
+            256,
+            3,
+            3
+          ],
+          "cv3.0.1.bn.bias": [
+            256
+          ],
+          "cv3.0.1.bn.weight": [
+            256
+          ],
+          "cv3.0.1.conv.weight": [
+            256,
+            256,
+            3,
+            3
+          ],
+          "cv3.0.2.bias": [
+            512
+          ],
+          "cv3.0.2.weight": [
+            512,
+            256,
+            1,
+            1
+          ],
+          "cv3.1.0.bn.bias": [
+            256
+          ],
+          "cv3.1.0.bn.weight": [
+            256
+          ],
+          "cv3.1.0.conv.weight": [
+            256,
+            512,
+            3,
+            3
+          ],
+          "cv3.1.1.bn.bias": [
+            256
+          ],
+          "cv3.1.1.bn.weight": [
+            256
+          ],
+          "cv3.1.1.conv.weight": [
+            256,
+            256,
+            3,
+            3
+          ],
+          "cv3.1.2.bias": [
+            512
+          ],
+          "cv3.1.2.weight": [
+            512,
+            256,
+            1,
+            1
+          ],
+          "cv3.2.0.bn.bias": [
+            256
+          ],
+          "cv3.2.0.bn.weight": [
+            256
+          ],
+          "cv3.2.0.conv.weight": [
+            256,
+            512,
+            3,
+            3
+          ],
+          "cv3.2.1.bn.bias": [
+            256
+          ],
+          "cv3.2.1.bn.weight": [
+            256
+          ],
+          "cv3.2.1.conv.weight": [
+            256,
+            256,
+            3,
+            3
+          ],
+          "cv3.2.2.bias": [
+            512
+          ],
+          "cv3.2.2.weight": [
+            512,
+            256,
+            1,
+            1
+          ],
+          "cv4.0.bias": [
+            1
+          ],
+          "cv4.0.logit_scale": [],
+          "cv4.0.norm.bias": [
+            512
+          ],
+          "cv4.0.norm.weight": [
+            512
+          ],
+          "cv4.1.bias": [
+            1
+          ],
+          "cv4.1.logit_scale": [],
+          "cv4.1.norm.bias": [
+            512
+          ],
+          "cv4.1.norm.weight": [
+            512
+          ],
+          "cv4.2.bias": [
+            1
+          ],
+          "cv4.2.logit_scale": [],
+          "cv4.2.norm.bias": [
+            512
+          ],
+          "cv4.2.norm.weight": [
+            512
+          ],
+          "dfl.conv.weight": [
+            1,
+            16,
+            1,
+            1
+          ],
+          "reprta.m.w12.bias": [
+            2048
+          ],
+          "reprta.m.w12.weight": [
+            2048,
+            512
+          ],
+          "reprta.m.w3.bias": [
+            512
+          ],
+          "reprta.m.w3.weight": [
+            512,
+            1024
+          ],
+          "savpe.cv1.0.0.bn.bias": [
+            256
+          ],
+          "savpe.cv1.0.0.bn.weight": [
+            256
+          ],
+          "savpe.cv1.0.0.conv.weight": [
+            256,
+            256,
+            3,
+            3
+          ],
+          "savpe.cv1.0.1.bn.bias": [
+            256
+          ],
+          "savpe.cv1.0.1.bn.weight": [
+            256
+          ],
+          "savpe.cv1.0.1.conv.weight": [
+            256,
+            256,
+            3,
+            3
+          ],
+          "savpe.cv1.1.0.bn.bias": [
+            256
+          ],
+          "savpe.cv1.1.0.bn.weight": [
+            256
+          ],
+          "savpe.cv1.1.0.conv.weight": [
+            256,
+            512,
+            3,
+            3
+          ],
+          "savpe.cv1.1.1.bn.bias": [
+            256
+          ],
+          "savpe.cv1.1.1.bn.weight": [
+            256
+          ],
+          "savpe.cv1.1.1.conv.weight": [
+            256,
+            256,
+            3,
+            3
+          ],
+          "savpe.cv1.2.0.bn.bias": [
+            256
+          ],
+          "savpe.cv1.2.0.bn.weight": [
+            256
+          ],
+          "savpe.cv1.2.0.conv.weight": [
+            256,
+            512,
+            3,
+            3
+          ],
+          "savpe.cv1.2.1.bn.bias": [
+            256
+          ],
+          "savpe.cv1.2.1.bn.weight": [
+            256
+          ],
+          "savpe.cv1.2.1.conv.weight": [
+            256,
+            256,
+            3,
+            3
+          ],
+          "savpe.cv2.0.0.bn.bias": [
+            256
+          ],
+          "savpe.cv2.0.0.bn.weight": [
+            256
+          ],
+          "savpe.cv2.0.0.conv.weight": [
+            256,
+            256,
+            1,
+            1
+          ],
+          "savpe.cv2.1.0.bn.bias": [
+            256
+          ],
+          "savpe.cv2.1.0.bn.weight": [
+            256
+          ],
+          "savpe.cv2.1.0.conv.weight": [
+            256,
+            512,
+            1,
+            1
+          ],
+          "savpe.cv2.2.0.bn.bias": [
+            256
+          ],
+          "savpe.cv2.2.0.bn.weight": [
+            256
+          ],
+          "savpe.cv2.2.0.conv.weight": [
+            256,
+            512,
+            1,
+            1
+          ],
+          "savpe.cv3.bias": [
+            512
+          ],
+          "savpe.cv3.weight": [
+            512,
+            768,
+            1,
+            1
+          ],
+          "savpe.cv4.bias": [
+            16
+          ],
+          "savpe.cv4.weight": [
+            16,
+            768,
+            3,
+            3
+          ],
+          "savpe.cv5.bias": [
+            16
+          ],
+          "savpe.cv5.weight": [
+            16,
+            1,
+            3,
+            3
+          ],
+          "savpe.cv6.0.bn.bias": [
+            16
+          ],
+          "savpe.cv6.0.bn.weight": [
+            16
+          ],
+          "savpe.cv6.0.conv.weight": [
+            16,
+            32,
+            3,
+            3
+          ],
+          "savpe.cv6.1.bias": [
+            16
+          ],
+          "savpe.cv6.1.weight": [
+            16,
+            16,
+            3,
+            3
+          ]
+        },
+        "python_object_id": 23188771558288,
+        "reprta_class": "Residual"
+      },
+      "head_signature": {
+        "cv3_final_out_channels": [
+          512,
+          512,
+          512
+        ],
+        "embed": 512,
+        "has_cv3": true,
+        "has_cv4": true,
+        "has_lrpc": false,
+        "has_savpe": true,
+        "head_class": "ultralytics.nn.modules.head.YOLOEDetect",
+        "is_fused": false,
+        "model_class": "ultralytics.nn.tasks.YOLOEModel",
+        "reprta_class": "ultralytics.nn.modules.head.Residual"
+      },
+      "numerical_qc": {
+        "adapted_distance_fraction_abs_error": 6.680742540787765e-05,
+        "cast_back_to_source_dtype": true,
+        "distance_fraction_qc_pass": true,
+        "distance_fraction_tolerance": 0.0005,
+        "expected_adapted_distance_fraction": 0.75,
+        "expected_pretrained_distance_fraction": 0.25,
+        "floating_tensor_count": 578,
+        "fp32_or_fp64_accumulation": true,
+        "max_abs_cast_quantization_error": 0.0625,
+        "nonfloating_differences": [],
+        "nonfloating_policy": "require-equal-except-adapted-bn-num_batches_tracked",
+        "nonfloating_tensor_count": 110,
+        "observed_adapted_distance_fraction": 0.7500668074254079,
+        "observed_pretrained_distance_fraction": 0.24993686487378852,
+        "output_to_adapted_l2": 253.32138834354146,
+        "pretrained_distance_fraction_abs_error": 6.313512621147765e-05,
+        "pretrained_to_adapted_l2": 337.73176713826734,
+        "pretrained_to_output_l2": 84.41161904682293
+      },
+      "output_active_key": "ema",
+      "output_checkpoint": "/tmp/RESEARCH_USER_ovod_p0_5_295272/p0_wise_ft_295272/interpolated_checkpoints/wise_central_a025.pt",
+      "output_sha256": "47deb87a612e862d6b7eca21deec0af66d84cbcaa3b8eeabb314b75c34a8281e",
+      "output_size_bytes": 102888103,
+      "pretrained_checkpoint_sha256": "654db9322833dcd3b71893938edb181500fe17abb381d1b37d25c2b823fa6c4a",
+      "state_signature_sha256": "579e732eaaf336400de082835a7ca9b608da3d262c850c2a42c92417578c6e66",
+      "target_id": "central"
+    },
+    {
+      "adapted_checkpoint_sha256": "80fe08b377cc965f54f86d15cff3879c8392072376a36e1e77420eb2f53feae2",
+      "alpha": 0.5,
+      "checkpoint_id": "central_a050",
+      "exact_serialized_state_match": true,
+      "formula": "theta_alpha=(1-alpha)*theta_pretrained+alpha*theta_adapted",
+      "h0_structural_guard": {
+        "class": "ultralytics.nn.modules.head.YOLOEDetect",
+        "cv3_out_channels": [
+          512,
+          512,
+          512
+        ],
+        "embed": 512,
+        "has_lrpc": false,
+        "is_fused": false,
+        "nc": 48,
+        "parameter_shapes": {
+          "cv2.0.0.bn.bias": [
+            64
+          ],
+          "cv2.0.0.bn.weight": [
+            64
+          ],
+          "cv2.0.0.conv.weight": [
+            64,
+            256,
+            3,
+            3
+          ],
+          "cv2.0.1.bn.bias": [
+            64
+          ],
+          "cv2.0.1.bn.weight": [
+            64
+          ],
+          "cv2.0.1.conv.weight": [
+            64,
+            64,
+            3,
+            3
+          ],
+          "cv2.0.2.bias": [
+            64
+          ],
+          "cv2.0.2.weight": [
+            64,
+            64,
+            1,
+            1
+          ],
+          "cv2.1.0.bn.bias": [
+            64
+          ],
+          "cv2.1.0.bn.weight": [
+            64
+          ],
+          "cv2.1.0.conv.weight": [
+            64,
+            512,
+            3,
+            3
+          ],
+          "cv2.1.1.bn.bias": [
+            64
+          ],
+          "cv2.1.1.bn.weight": [
+            64
+          ],
+          "cv2.1.1.conv.weight": [
+            64,
+            64,
+            3,
+            3
+          ],
+          "cv2.1.2.bias": [
+            64
+          ],
+          "cv2.1.2.weight": [
+            64,
+            64,
+            1,
+            1
+          ],
+          "cv2.2.0.bn.bias": [
+            64
+          ],
+          "cv2.2.0.bn.weight": [
+            64
+          ],
+          "cv2.2.0.conv.weight": [
+            64,
+            512,
+            3,
+            3
+          ],
+          "cv2.2.1.bn.bias": [
+            64
+          ],
+          "cv2.2.1.bn.weight": [
+            64
+          ],
+          "cv2.2.1.conv.weight": [
+            64,
+            64,
+            3,
+            3
+          ],
+          "cv2.2.2.bias": [
+            64
+          ],
+          "cv2.2.2.weight": [
+            64,
+            64,
+            1,
+            1
+          ],
+          "cv3.0.0.bn.bias": [
+            256
+          ],
+          "cv3.0.0.bn.weight": [
+            256
+          ],
+          "cv3.0.0.conv.weight": [
+            256,
+            256,
+            3,
+            3
+          ],
+          "cv3.0.1.bn.bias": [
+            256
+          ],
+          "cv3.0.1.bn.weight": [
+            256
+          ],
+          "cv3.0.1.conv.weight": [
+            256,
+            256,
+            3,
+            3
+          ],
+          "cv3.0.2.bias": [
+            512
+          ],
+          "cv3.0.2.weight": [
+            512,
+            256,
+            1,
+            1
+          ],
+          "cv3.1.0.bn.bias": [
+            256
+          ],
+          "cv3.1.0.bn.weight": [
+            256
+          ],
+          "cv3.1.0.conv.weight": [
+            256,
+            512,
+            3,
+            3
+          ],
+          "cv3.1.1.bn.bias": [
+            256
+          ],
+          "cv3.1.1.bn.weight": [
+            256
+          ],
+          "cv3.1.1.conv.weight": [
+            256,
+            256,
+            3,
+            3
+          ],
+          "cv3.1.2.bias": [
+            512
+          ],
+          "cv3.1.2.weight": [
+            512,
+            256,
+            1,
+            1
+          ],
+          "cv3.2.0.bn.bias": [
+            256
+          ],
+          "cv3.2.0.bn.weight": [
+            256
+          ],
+          "cv3.2.0.conv.weight": [
+            256,
+            512,
+            3,
+            3
+          ],
+          "cv3.2.1.bn.bias": [
+            256
+          ],
+          "cv3.2.1.bn.weight": [
+            256
+          ],
+          "cv3.2.1.conv.weight": [
+            256,
+            256,
+            3,
+            3
+          ],
+          "cv3.2.2.bias": [
+            512
+          ],
+          "cv3.2.2.weight": [
+            512,
+            256,
+            1,
+            1
+          ],
+          "cv4.0.bias": [
+            1
+          ],
+          "cv4.0.logit_scale": [],
+          "cv4.0.norm.bias": [
+            512
+          ],
+          "cv4.0.norm.weight": [
+            512
+          ],
+          "cv4.1.bias": [
+            1
+          ],
+          "cv4.1.logit_scale": [],
+          "cv4.1.norm.bias": [
+            512
+          ],
+          "cv4.1.norm.weight": [
+            512
+          ],
+          "cv4.2.bias": [
+            1
+          ],
+          "cv4.2.logit_scale": [],
+          "cv4.2.norm.bias": [
+            512
+          ],
+          "cv4.2.norm.weight": [
+            512
+          ],
+          "dfl.conv.weight": [
+            1,
+            16,
+            1,
+            1
+          ],
+          "reprta.m.w12.bias": [
+            2048
+          ],
+          "reprta.m.w12.weight": [
+            2048,
+            512
+          ],
+          "reprta.m.w3.bias": [
+            512
+          ],
+          "reprta.m.w3.weight": [
+            512,
+            1024
+          ],
+          "savpe.cv1.0.0.bn.bias": [
+            256
+          ],
+          "savpe.cv1.0.0.bn.weight": [
+            256
+          ],
+          "savpe.cv1.0.0.conv.weight": [
+            256,
+            256,
+            3,
+            3
+          ],
+          "savpe.cv1.0.1.bn.bias": [
+            256
+          ],
+          "savpe.cv1.0.1.bn.weight": [
+            256
+          ],
+          "savpe.cv1.0.1.conv.weight": [
+            256,
+            256,
+            3,
+            3
+          ],
+          "savpe.cv1.1.0.bn.bias": [
+            256
+          ],
+          "savpe.cv1.1.0.bn.weight": [
+            256
+          ],
+          "savpe.cv1.1.0.conv.weight": [
+            256,
+            512,
+            3,
+            3
+          ],
+          "savpe.cv1.1.1.bn.bias": [
+            256
+          ],
+          "savpe.cv1.1.1.bn.weight": [
+            256
+          ],
+          "savpe.cv1.1.1.conv.weight": [
+            256,
+            256,
+            3,
+            3
+          ],
+          "savpe.cv1.2.0.bn.bias": [
+            256
+          ],
+          "savpe.cv1.2.0.bn.weight": [
+            256
+          ],
+          "savpe.cv1.2.0.conv.weight": [
+            256,
+            512,
+            3,
+            3
+          ],
+          "savpe.cv1.2.1.bn.bias": [
+            256
+          ],
+          "savpe.cv1.2.1.bn.weight": [
+            256
+          ],
+          "savpe.cv1.2.1.conv.weight": [
+            256,
+            256,
+            3,
+            3
+          ],
+          "savpe.cv2.0.0.bn.bias": [
+            256
+          ],
+          "savpe.cv2.0.0.bn.weight": [
+            256
+          ],
+          "savpe.cv2.0.0.conv.weight": [
+            256,
+            256,
+            1,
+            1
+          ],
+          "savpe.cv2.1.0.bn.bias": [
+            256
+          ],
+          "savpe.cv2.1.0.bn.weight": [
+            256
+          ],
+          "savpe.cv2.1.0.conv.weight": [
+            256,
+            512,
+            1,
+            1
+          ],
+          "savpe.cv2.2.0.bn.bias": [
+            256
+          ],
+          "savpe.cv2.2.0.bn.weight": [
+            256
+          ],
+          "savpe.cv2.2.0.conv.weight": [
+            256,
+            512,
+            1,
+            1
+          ],
+          "savpe.cv3.bias": [
+            512
+          ],
+          "savpe.cv3.weight": [
+            512,
+            768,
+            1,
+            1
+          ],
+          "savpe.cv4.bias": [
+            16
+          ],
+          "savpe.cv4.weight": [
+            16,
+            768,
+            3,
+            3
+          ],
+          "savpe.cv5.bias": [
+            16
+          ],
+          "savpe.cv5.weight": [
+            16,
+            1,
+            3,
+            3
+          ],
+          "savpe.cv6.0.bn.bias": [
+            16
+          ],
+          "savpe.cv6.0.bn.weight": [
+            16
+          ],
+          "savpe.cv6.0.conv.weight": [
+            16,
+            32,
+            3,
+            3
+          ],
+          "savpe.cv6.1.bias": [
+            16
+          ],
+          "savpe.cv6.1.weight": [
+            16,
+            16,
+            3,
+            3
+          ]
+        },
+        "python_object_id": 23188788003408,
+        "reprta_class": "Residual"
+      },
+      "head_signature": {
+        "cv3_final_out_channels": [
+          512,
+          512,
+          512
+        ],
+        "embed": 512,
+        "has_cv3": true,
+        "has_cv4": true,
+        "has_lrpc": false,
+        "has_savpe": true,
+        "head_class": "ultralytics.nn.modules.head.YOLOEDetect",
+        "is_fused": false,
+        "model_class": "ultralytics.nn.tasks.YOLOEModel",
+        "reprta_class": "ultralytics.nn.modules.head.Residual"
+      },
+      "numerical_qc": {
+        "adapted_distance_fraction_abs_error": 2.73981348388741e-05,
+        "cast_back_to_source_dtype": true,
+        "distance_fraction_qc_pass": true,
+        "distance_fraction_tolerance": 0.0005,
+        "expected_adapted_distance_fraction": 0.5,
+        "expected_pretrained_distance_fraction": 0.5,
+        "floating_tensor_count": 578,
+        "fp32_or_fp64_accumulation": true,
+        "max_abs_cast_quantization_error": 0.03125,
+        "nonfloating_differences": [],
+        "nonfloating_policy": "require-equal-except-adapted-bn-num_batches_tracked",
+        "nonfloating_tensor_count": 110,
+        "observed_adapted_distance_fraction": 0.5000273981348389,
+        "observed_pretrained_distance_fraction": 0.4999760259747766,
+        "output_to_adapted_l2": 168.8751367896291,
+        "pretrained_distance_fraction_abs_error": 2.397402522341663e-05,
+        "pretrained_to_adapted_l2": 337.73176713826734,
+        "pretrained_to_output_l2": 168.85778677922954
+      },
+      "output_active_key": "ema",
+      "output_checkpoint": "/tmp/RESEARCH_USER_ovod_p0_5_295272/p0_wise_ft_295272/interpolated_checkpoints/wise_central_a050.pt",
+      "output_sha256": "08495f290e2b54a81b27f2a5d88dd172e8a7afd1ba98e05d57c830a497a21f80",
+      "output_size_bytes": 102888103,
+      "pretrained_checkpoint_sha256": "654db9322833dcd3b71893938edb181500fe17abb381d1b37d25c2b823fa6c4a",
+      "state_signature_sha256": "579e732eaaf336400de082835a7ca9b608da3d262c850c2a42c92417578c6e66",
+      "target_id": "central"
+    },
+    {
+      "adapted_checkpoint_sha256": "80fe08b377cc965f54f86d15cff3879c8392072376a36e1e77420eb2f53feae2",
+      "alpha": 0.75,
+      "checkpoint_id": "central_a075",
+      "exact_serialized_state_match": true,
+      "formula": "theta_alpha=(1-alpha)*theta_pretrained+alpha*theta_adapted",
+      "h0_structural_guard": {
+        "class": "ultralytics.nn.modules.head.YOLOEDetect",
+        "cv3_out_channels": [
+          512,
+          512,
+          512
+        ],
+        "embed": 512,
+        "has_lrpc": false,
+        "is_fused": false,
+        "nc": 48,
+        "parameter_shapes": {
+          "cv2.0.0.bn.bias": [
+            64
+          ],
+          "cv2.0.0.bn.weight": [
+            64
+          ],
+          "cv2.0.0.conv.weight": [
+            64,
+            256,
+            3,
+            3
+          ],
+          "cv2.0.1.bn.bias": [
+            64
+          ],
+          "cv2.0.1.bn.weight": [
+            64
+          ],
+          "cv2.0.1.conv.weight": [
+            64,
+            64,
+            3,
+            3
+          ],
+          "cv2.0.2.bias": [
+            64
+          ],
+          "cv2.0.2.weight": [
+            64,
+            64,
+            1,
+            1
+          ],
+          "cv2.1.0.bn.bias": [
+            64
+          ],
+          "cv2.1.0.bn.weight": [
+            64
+          ],
+          "cv2.1.0.conv.weight": [
+            64,
+            512,
+            3,
+            3
+          ],
+          "cv2.1.1.bn.bias": [
+            64
+          ],
+          "cv2.1.1.bn.weight": [
+            64
+          ],
+          "cv2.1.1.conv.weight": [
+            64,
+            64,
+            3,
+            3
+          ],
+          "cv2.1.2.bias": [
+            64
+          ],
+          "cv2.1.2.weight": [
+            64,
+            64,
+            1,
+            1
+          ],
+          "cv2.2.0.bn.bias": [
+            64
+          ],
+          "cv2.2.0.bn.weight": [
+            64
+          ],
+          "cv2.2.0.conv.weight": [
+            64,
+            512,
+            3,
+            3
+          ],
+          "cv2.2.1.bn.bias": [
+            64
+          ],
+          "cv2.2.1.bn.weight": [
+            64
+          ],
+          "cv2.2.1.conv.weight": [
+            64,
+            64,
+            3,
+            3
+          ],
+          "cv2.2.2.bias": [
+            64
+          ],
+          "cv2.2.2.weight": [
+            64,
+            64,
+            1,
+            1
+          ],
+          "cv3.0.0.bn.bias": [
+            256
+          ],
+          "cv3.0.0.bn.weight": [
+            256
+          ],
+          "cv3.0.0.conv.weight": [
+            256,
+            256,
+            3,
+            3
+          ],
+          "cv3.0.1.bn.bias": [
+            256
+          ],
+          "cv3.0.1.bn.weight": [
+            256
+          ],
+          "cv3.0.1.conv.weight": [
+            256,
+            256,
+            3,
+            3
+          ],
+          "cv3.0.2.bias": [
+            512
+          ],
+          "cv3.0.2.weight": [
+            512,
+            256,
+            1,
+            1
+          ],
+          "cv3.1.0.bn.bias": [
+            256
+          ],
+          "cv3.1.0.bn.weight": [
+            256
+          ],
+          "cv3.1.0.conv.weight": [
+            256,
+            512,
+            3,
+            3
+          ],
+          "cv3.1.1.bn.bias": [
+            256
+          ],
+          "cv3.1.1.bn.weight": [
+            256
+          ],
+          "cv3.1.1.conv.weight": [
+            256,
+            256,
+            3,
+            3
+          ],
+          "cv3.1.2.bias": [
+            512
+          ],
+          "cv3.1.2.weight": [
+            512,
+            256,
+            1,
+            1
+          ],
+          "cv3.2.0.bn.bias": [
+            256
+          ],
+          "cv3.2.0.bn.weight": [
+            256
+          ],
+          "cv3.2.0.conv.weight": [
+            256,
+            512,
+            3,
+            3
+          ],
+          "cv3.2.1.bn.bias": [
+            256
+          ],
+          "cv3.2.1.bn.weight": [
+            256
+          ],
+          "cv3.2.1.conv.weight": [
+            256,
+            256,
+            3,
+            3
+          ],
+          "cv3.2.2.bias": [
+            512
+          ],
+          "cv3.2.2.weight": [
+            512,
+            256,
+            1,
+            1
+          ],
+          "cv4.0.bias": [
+            1
+          ],
+          "cv4.0.logit_scale": [],
+          "cv4.0.norm.bias": [
+            512
+          ],
+          "cv4.0.norm.weight": [
+            512
+          ],
+          "cv4.1.bias": [
+            1
+          ],
+          "cv4.1.logit_scale": [],
+          "cv4.1.norm.bias": [
+            512
+          ],
+          "cv4.1.norm.weight": [
+            512
+          ],
+          "cv4.2.bias": [
+            1
+          ],
+          "cv4.2.logit_scale": [],
+          "cv4.2.norm.bias": [
+            512
+          ],
+          "cv4.2.norm.weight": [
+            512
+          ],
+          "dfl.conv.weight": [
+            1,
+            16,
+            1,
+            1
+          ],
+          "reprta.m.w12.bias": [
+            2048
+          ],
+          "reprta.m.w12.weight": [
+            2048,
+            512
+          ],
+          "reprta.m.w3.bias": [
+            512
+          ],
+          "reprta.m.w3.weight": [
+            512,
+            1024
+          ],
+          "savpe.cv1.0.0.bn.bias": [
+            256
+          ],
+          "savpe.cv1.0.0.bn.weight": [
+            256
+          ],
+          "savpe.cv1.0.0.conv.weight": [
+            256,
+            256,
+            3,
+            3
+          ],
+          "savpe.cv1.0.1.bn.bias": [
+            256
+          ],
+          "savpe.cv1.0.1.bn.weight": [
+            256
+          ],
+          "savpe.cv1.0.1.conv.weight": [
+            256,
+            256,
+            3,
+            3
+          ],
+          "savpe.cv1.1.0.bn.bias": [
+            256
+          ],
+          "savpe.cv1.1.0.bn.weight": [
+            256
+          ],
+          "savpe.cv1.1.0.conv.weight": [
+            256,
+            512,
+            3,
+            3
+          ],
+          "savpe.cv1.1.1.bn.bias": [
+            256
+          ],
+          "savpe.cv1.1.1.bn.weight": [
+            256
+          ],
+          "savpe.cv1.1.1.conv.weight": [
+            256,
+            256,
+            3,
+            3
+          ],
+          "savpe.cv1.2.0.bn.bias": [
+            256
+          ],
+          "savpe.cv1.2.0.bn.weight": [
+            256
+          ],
+          "savpe.cv1.2.0.conv.weight": [
+            256,
+            512,
+            3,
+            3
+          ],
+          "savpe.cv1.2.1.bn.bias": [
+            256
+          ],
+          "savpe.cv1.2.1.bn.weight": [
+            256
+          ],
+          "savpe.cv1.2.1.conv.weight": [
+            256,
+            256,
+            3,
+            3
+          ],
+          "savpe.cv2.0.0.bn.bias": [
+            256
+          ],
+          "savpe.cv2.0.0.bn.weight": [
+            256
+          ],
+          "savpe.cv2.0.0.conv.weight": [
+            256,
+            256,
+            1,
+            1
+          ],
+          "savpe.cv2.1.0.bn.bias": [
+            256
+          ],
+          "savpe.cv2.1.0.bn.weight": [
+            256
+          ],
+          "savpe.cv2.1.0.conv.weight": [
+            256,
+            512,
+            1,
+            1
+          ],
+          "savpe.cv2.2.0.bn.bias": [
+            256
+          ],
+          "savpe.cv2.2.0.bn.weight": [
+            256
+          ],
+          "savpe.cv2.2.0.conv.weight": [
+            256,
+            512,
+            1,
+            1
+          ],
+          "savpe.cv3.bias": [
+            512
+          ],
+          "savpe.cv3.weight": [
+            512,
+            768,
+            1,
+            1
+          ],
+          "savpe.cv4.bias": [
+            16
+          ],
+          "savpe.cv4.weight": [
+            16,
+            768,
+            3,
+            3
+          ],
+          "savpe.cv5.bias": [
+            16
+          ],
+          "savpe.cv5.weight": [
+            16,
+            1,
+            3,
+            3
+          ],
+          "savpe.cv6.0.bn.bias": [
+            16
+          ],
+          "savpe.cv6.0.bn.weight": [
+            16
+          ],
+          "savpe.cv6.0.conv.weight": [
+            16,
+            32,
+            3,
+            3
+          ],
+          "savpe.cv6.1.bias": [
+            16
+          ],
+          "savpe.cv6.1.weight": [
+            16,
+            16,
+            3,
+            3
+          ]
+        },
+        "python_object_id": 23188790669232,
+        "reprta_class": "Residual"
+      },
+      "head_signature": {
+        "cv3_final_out_channels": [
+          512,
+          512,
+          512
+        ],
+        "embed": 512,
+        "has_cv3": true,
+        "has_cv4": true,
+        "has_lrpc": false,
+        "has_savpe": true,
+        "head_class": "ultralytics.nn.modules.head.YOLOEDetect",
+        "is_fused": false,
+        "model_class": "ultralytics.nn.tasks.YOLOEModel",
+        "reprta_class": "ultralytics.nn.modules.head.Residual"
+      },
+      "numerical_qc": {
+        "adapted_distance_fraction_abs_error": 1.4721472153311765e-05,
+        "cast_back_to_source_dtype": true,
+        "distance_fraction_qc_pass": true,
+        "distance_fraction_tolerance": 0.0005,
+        "expected_adapted_distance_fraction": 0.25,
+        "expected_pretrained_distance_fraction": 0.75,
+        "floating_tensor_count": 578,
+        "fp32_or_fp64_accumulation": true,
+        "max_abs_cast_quantization_error": 0.03125,
+        "nonfloating_differences": [],
+        "nonfloating_policy": "require-equal-except-adapted-bn-num_batches_tracked",
+        "nonfloating_tensor_count": 110,
+        "observed_adapted_distance_fraction": 0.2499852785278467,
+        "observed_pretrained_distance_fraction": 0.75001845268062,
+        "output_to_adapted_l2": 84.42796987576162,
+        "pretrained_distance_fraction_abs_error": 1.8452680619951423e-05,
+        "pretrained_to_adapted_l2": 337.73176713826734,
+        "pretrained_to_output_l2": 253.30505741013474
+      },
+      "output_active_key": "ema",
+      "output_checkpoint": "/tmp/RESEARCH_USER_ovod_p0_5_295272/p0_wise_ft_295272/interpolated_checkpoints/wise_central_a075.pt",
+      "output_sha256": "60e4886e751c8de65366cb233a9aa130c4ab8418230d61a4dcea4890b79155b2",
+      "output_size_bytes": 102888103,
+      "pretrained_checkpoint_sha256": "654db9322833dcd3b71893938edb181500fe17abb381d1b37d25c2b823fa6c4a",
+      "state_signature_sha256": "579e732eaaf336400de082835a7ca9b608da3d262c850c2a42c92417578c6e66",
+      "target_id": "central"
+    },
+    {
+      "adapted_checkpoint_sha256": "d71bf755ef3ed03789d7c50dcd4057587f71896091567e47780d38acd03207be",
+      "alpha": 0.25,
+      "checkpoint_id": "iid_a025",
+      "exact_serialized_state_match": true,
+      "formula": "theta_alpha=(1-alpha)*theta_pretrained+alpha*theta_adapted",
+      "h0_structural_guard": {
+        "class": "ultralytics.nn.modules.head.YOLOEDetect",
+        "cv3_out_channels": [
+          512,
+          512,
+          512
+        ],
+        "embed": 512,
+        "has_lrpc": false,
+        "is_fused": false,
+        "nc": 48,
+        "parameter_shapes": {
+          "cv2.0.0.bn.bias": [
+            64
+          ],
+          "cv2.0.0.bn.weight": [
+            64
+          ],
+          "cv2.0.0.conv.weight": [
+            64,
+            256,
+            3,
+            3
+          ],
+          "cv2.0.1.bn.bias": [
+            64
+          ],
+          "cv2.0.1.bn.weight": [
+            64
+          ],
+          "cv2.0.1.conv.weight": [
+            64,
+            64,
+            3,
+            3
+          ],
+          "cv2.0.2.bias": [
+            64
+          ],
+          "cv2.0.2.weight": [
+            64,
+            64,
+            1,
+            1
+          ],
+          "cv2.1.0.bn.bias": [
+            64
+          ],
+          "cv2.1.0.bn.weight": [
+            64
+          ],
+          "cv2.1.0.conv.weight": [
+            64,
+            512,
+            3,
+            3
+          ],
+          "cv2.1.1.bn.bias": [
+            64
+          ],
+          "cv2.1.1.bn.weight": [
+            64
+          ],
+          "cv2.1.1.conv.weight": [
+            64,
+            64,
+            3,
+            3
+          ],
+          "cv2.1.2.bias": [
+            64
+          ],
+          "cv2.1.2.weight": [
+            64,
+            64,
+            1,
+            1
+          ],
+          "cv2.2.0.bn.bias": [
+            64
+          ],
+          "cv2.2.0.bn.weight": [
+            64
+          ],
+          "cv2.2.0.conv.weight": [
+            64,
+            512,
+            3,
+            3
+          ],
+          "cv2.2.1.bn.bias": [
+            64
+          ],
+          "cv2.2.1.bn.weight": [
+            64
+          ],
+          "cv2.2.1.conv.weight": [
+            64,
+            64,
+            3,
+            3
+          ],
+          "cv2.2.2.bias": [
+            64
+          ],
+          "cv2.2.2.weight": [
+            64,
+            64,
+            1,
+            1
+          ],
+          "cv3.0.0.bn.bias": [
+            256
+          ],
+          "cv3.0.0.bn.weight": [
+            256
+          ],
+          "cv3.0.0.conv.weight": [
+            256,
+            256,
+            3,
+            3
+          ],
+          "cv3.0.1.bn.bias": [
+            256
+          ],
+          "cv3.0.1.bn.weight": [
+            256
+          ],
+          "cv3.0.1.conv.weight": [
+            256,
+            256,
+            3,
+            3
+          ],
+          "cv3.0.2.bias": [
+            512
+          ],
+          "cv3.0.2.weight": [
+            512,
+            256,
+            1,
+            1
+          ],
+          "cv3.1.0.bn.bias": [
+            256
+          ],
+          "cv3.1.0.bn.weight": [
+            256
+          ],
+          "cv3.1.0.conv.weight": [
+            256,
+            512,
+            3,
+            3
+          ],
+          "cv3.1.1.bn.bias": [
+            256
+          ],
+          "cv3.1.1.bn.weight": [
+            256
+          ],
+          "cv3.1.1.conv.weight": [
+            256,
+            256,
+            3,
+            3
+          ],
+          "cv3.1.2.bias": [
+            512
+          ],
+          "cv3.1.2.weight": [
+            512,
+            256,
+            1,
+            1
+          ],
+          "cv3.2.0.bn.bias": [
+            256
+          ],
+          "cv3.2.0.bn.weight": [
+            256
+          ],
+          "cv3.2.0.conv.weight": [
+            256,
+            512,
+            3,
+            3
+          ],
+          "cv3.2.1.bn.bias": [
+            256
+          ],
+          "cv3.2.1.bn.weight": [
+            256
+          ],
+          "cv3.2.1.conv.weight": [
+            256,
+            256,
+            3,
+            3
+          ],
+          "cv3.2.2.bias": [
+            512
+          ],
+          "cv3.2.2.weight": [
+            512,
+            256,
+            1,
+            1
+          ],
+          "cv4.0.bias": [
+            1
+          ],
+          "cv4.0.logit_scale": [],
+          "cv4.0.norm.bias": [
+            512
+          ],
+          "cv4.0.norm.weight": [
+            512
+          ],
+          "cv4.1.bias": [
+            1
+          ],
+          "cv4.1.logit_scale": [],
+          "cv4.1.norm.bias": [
+            512
+          ],
+          "cv4.1.norm.weight": [
+            512
+          ],
+          "cv4.2.bias": [
+            1
+          ],
+          "cv4.2.logit_scale": [],
+          "cv4.2.norm.bias": [
+            512
+          ],
+          "cv4.2.norm.weight": [
+            512
+          ],
+          "dfl.conv.weight": [
+            1,
+            16,
+            1,
+            1
+          ],
+          "reprta.m.w12.bias": [
+            2048
+          ],
+          "reprta.m.w12.weight": [
+            2048,
+            512
+          ],
+          "reprta.m.w3.bias": [
+            512
+          ],
+          "reprta.m.w3.weight": [
+            512,
+            1024
+          ],
+          "savpe.cv1.0.0.bn.bias": [
+            256
+          ],
+          "savpe.cv1.0.0.bn.weight": [
+            256
+          ],
+          "savpe.cv1.0.0.conv.weight": [
+            256,
+            256,
+            3,
+            3
+          ],
+          "savpe.cv1.0.1.bn.bias": [
+            256
+          ],
+          "savpe.cv1.0.1.bn.weight": [
+            256
+          ],
+          "savpe.cv1.0.1.conv.weight": [
+            256,
+            256,
+            3,
+            3
+          ],
+          "savpe.cv1.1.0.bn.bias": [
+            256
+          ],
+          "savpe.cv1.1.0.bn.weight": [
+            256
+          ],
+          "savpe.cv1.1.0.conv.weight": [
+            256,
+            512,
+            3,
+            3
+          ],
+          "savpe.cv1.1.1.bn.bias": [
+            256
+          ],
+          "savpe.cv1.1.1.bn.weight": [
+            256
+          ],
+          "savpe.cv1.1.1.conv.weight": [
+            256,
+            256,
+            3,
+            3
+          ],
+          "savpe.cv1.2.0.bn.bias": [
+            256
+          ],
+          "savpe.cv1.2.0.bn.weight": [
+            256
+          ],
+          "savpe.cv1.2.0.conv.weight": [
+            256,
+            512,
+            3,
+            3
+          ],
+          "savpe.cv1.2.1.bn.bias": [
+            256
+          ],
+          "savpe.cv1.2.1.bn.weight": [
+            256
+          ],
+          "savpe.cv1.2.1.conv.weight": [
+            256,
+            256,
+            3,
+            3
+          ],
+          "savpe.cv2.0.0.bn.bias": [
+            256
+          ],
+          "savpe.cv2.0.0.bn.weight": [
+            256
+          ],
+          "savpe.cv2.0.0.conv.weight": [
+            256,
+            256,
+            1,
+            1
+          ],
+          "savpe.cv2.1.0.bn.bias": [
+            256
+          ],
+          "savpe.cv2.1.0.bn.weight": [
+            256
+          ],
+          "savpe.cv2.1.0.conv.weight": [
+            256,
+            512,
+            1,
+            1
+          ],
+          "savpe.cv2.2.0.bn.bias": [
+            256
+          ],
+          "savpe.cv2.2.0.bn.weight": [
+            256
+          ],
+          "savpe.cv2.2.0.conv.weight": [
+            256,
+            512,
+            1,
+            1
+          ],
+          "savpe.cv3.bias": [
+            512
+          ],
+          "savpe.cv3.weight": [
+            512,
+            768,
+            1,
+            1
+          ],
+          "savpe.cv4.bias": [
+            16
+          ],
+          "savpe.cv4.weight": [
+            16,
+            768,
+            3,
+            3
+          ],
+          "savpe.cv5.bias": [
+            16
+          ],
+          "savpe.cv5.weight": [
+            16,
+            1,
+            3,
+            3
+          ],
+          "savpe.cv6.0.bn.bias": [
+            16
+          ],
+          "savpe.cv6.0.bn.weight": [
+            16
+          ],
+          "savpe.cv6.0.conv.weight": [
+            16,
+            32,
+            3,
+            3
+          ],
+          "savpe.cv6.1.bias": [
+            16
+          ],
+          "savpe.cv6.1.weight": [
+            16,
+            16,
+            3,
+            3
+          ]
+        },
+        "python_object_id": 23188779743408,
+        "reprta_class": "Residual"
+      },
+      "head_signature": {
+        "cv3_final_out_channels": [
+          512,
+          512,
+          512
+        ],
+        "embed": 512,
+        "has_cv3": true,
+        "has_cv4": true,
+        "has_lrpc": false,
+        "has_savpe": true,
+        "head_class": "ultralytics.nn.modules.head.YOLOEDetect",
+        "is_fused": false,
+        "model_class": "ultralytics.nn.tasks.YOLOEModel",
+        "reprta_class": "ultralytics.nn.modules.head.Residual"
+      },
+      "numerical_qc": {
+        "adapted_distance_fraction_abs_error": 2.339576659549092e-05,
+        "cast_back_to_source_dtype": true,
+        "distance_fraction_qc_pass": true,
+        "distance_fraction_tolerance": 0.0005,
+        "expected_adapted_distance_fraction": 0.75,
+        "expected_pretrained_distance_fraction": 0.25,
+        "floating_tensor_count": 578,
+        "fp32_or_fp64_accumulation": true,
+        "max_abs_cast_quantization_error": 0.0625,
+        "nonfloating_differences": [],
+        "nonfloating_policy": "require-equal-except-adapted-bn-num_batches_tracked",
+        "nonfloating_tensor_count": 110,
+        "observed_adapted_distance_fraction": 0.7499766042334045,
+        "observed_pretrained_distance_fraction": 0.25002618226388335,
+        "output_to_adapted_l2": 275.19000616155927,
+        "pretrained_distance_fraction_abs_error": 2.6182263883345325e-05,
+        "pretrained_to_adapted_l2": 366.9314544056308,
+        "pretrained_to_output_l2": 91.74247069757405
+      },
+      "output_active_key": "ema",
+      "output_checkpoint": "/tmp/RESEARCH_USER_ovod_p0_5_295272/p0_wise_ft_295272/interpolated_checkpoints/wise_iid_a025.pt",
+      "output_sha256": "f9f61c94805fc3c8ef000133907237fdbb88502093d810cbe326ad3293a5c02b",
+      "output_size_bytes": 102885443,
+      "pretrained_checkpoint_sha256": "654db9322833dcd3b71893938edb181500fe17abb381d1b37d25c2b823fa6c4a",
+      "state_signature_sha256": "579e732eaaf336400de082835a7ca9b608da3d262c850c2a42c92417578c6e66",
+      "target_id": "iid"
+    },
+    {
+      "adapted_checkpoint_sha256": "d71bf755ef3ed03789d7c50dcd4057587f71896091567e47780d38acd03207be",
+      "alpha": 0.5,
+      "checkpoint_id": "iid_a050",
+      "exact_serialized_state_match": true,
+      "formula": "theta_alpha=(1-alpha)*theta_pretrained+alpha*theta_adapted",
+      "h0_structural_guard": {
+        "class": "ultralytics.nn.modules.head.YOLOEDetect",
+        "cv3_out_channels": [
+          512,
+          512,
+          512
+        ],
+        "embed": 512,
+        "has_lrpc": false,
+        "is_fused": false,
+        "nc": 48,
+        "parameter_shapes": {
+          "cv2.0.0.bn.bias": [
+            64
+          ],
+          "cv2.0.0.bn.weight": [
+            64
+          ],
+          "cv2.0.0.conv.weight": [
+            64,
+            256,
+            3,
+            3
+          ],
+          "cv2.0.1.bn.bias": [
+            64
+          ],
+          "cv2.0.1.bn.weight": [
+            64
+          ],
+          "cv2.0.1.conv.weight": [
+            64,
+            64,
+            3,
+            3
+          ],
+          "cv2.0.2.bias": [
+            64
+          ],
+          "cv2.0.2.weight": [
+            64,
+            64,
+            1,
+            1
+          ],
+          "cv2.1.0.bn.bias": [
+            64
+          ],
+          "cv2.1.0.bn.weight": [
+            64
+          ],
+          "cv2.1.0.conv.weight": [
+            64,
+            512,
+            3,
+            3
+          ],
+          "cv2.1.1.bn.bias": [
+            64
+          ],
+          "cv2.1.1.bn.weight": [
+            64
+          ],
+          "cv2.1.1.conv.weight": [
+            64,
+            64,
+            3,
+            3
+          ],
+          "cv2.1.2.bias": [
+            64
+          ],
+          "cv2.1.2.weight": [
+            64,
+            64,
+            1,
+            1
+          ],
+          "cv2.2.0.bn.bias": [
+            64
+          ],
+          "cv2.2.0.bn.weight": [
+            64
+          ],
+          "cv2.2.0.conv.weight": [
+            64,
+            512,
+            3,
+            3
+          ],
+          "cv2.2.1.bn.bias": [
+            64
+          ],
+          "cv2.2.1.bn.weight": [
+            64
+          ],
+          "cv2.2.1.conv.weight": [
+            64,
+            64,
+            3,
+            3
+          ],
+          "cv2.2.2.bias": [
+            64
+          ],
+          "cv2.2.2.weight": [
+            64,
+            64,
+            1,
+            1
+          ],
+          "cv3.0.0.bn.bias": [
+            256
+          ],
+          "cv3.0.0.bn.weight": [
+            256
+          ],
+          "cv3.0.0.conv.weight": [
+            256,
+            256,
+            3,
+            3
+          ],
+          "cv3.0.1.bn.bias": [
+            256
+          ],
+          "cv3.0.1.bn.weight": [
+            256
+          ],
+          "cv3.0.1.conv.weight": [
+            256,
+            256,
+            3,
+            3
+          ],
+          "cv3.0.2.bias": [
+            512
+          ],
+          "cv3.0.2.weight": [
+            512,
+            256,
+            1,
+            1
+          ],
+          "cv3.1.0.bn.bias": [
+            256
+          ],
+          "cv3.1.0.bn.weight": [
+            256
+          ],
+          "cv3.1.0.conv.weight": [
+            256,
+            512,
+            3,
+            3
+          ],
+          "cv3.1.1.bn.bias": [
+            256
+          ],
+          "cv3.1.1.bn.weight": [
+            256
+          ],
+          "cv3.1.1.conv.weight": [
+            256,
+            256,
+            3,
+            3
+          ],
+          "cv3.1.2.bias": [
+            512
+          ],
+          "cv3.1.2.weight": [
+            512,
+            256,
+            1,
+            1
+          ],
+          "cv3.2.0.bn.bias": [
+            256
+          ],
+          "cv3.2.0.bn.weight": [
+            256
+          ],
+          "cv3.2.0.conv.weight": [
+            256,
+            512,
+            3,
+            3
+          ],
+          "cv3.2.1.bn.bias": [
+            256
+          ],
+          "cv3.2.1.bn.weight": [
+            256
+          ],
+          "cv3.2.1.conv.weight": [
+            256,
+            256,
+            3,
+            3
+          ],
+          "cv3.2.2.bias": [
+            512
+          ],
+          "cv3.2.2.weight": [
+            512,
+            256,
+            1,
+            1
+          ],
+          "cv4.0.bias": [
+            1
+          ],
+          "cv4.0.logit_scale": [],
+          "cv4.0.norm.bias": [
+            512
+          ],
+          "cv4.0.norm.weight": [
+            512
+          ],
+          "cv4.1.bias": [
+            1
+          ],
+          "cv4.1.logit_scale": [],
+          "cv4.1.norm.bias": [
+            512
+          ],
+          "cv4.1.norm.weight": [
+            512
+          ],
+          "cv4.2.bias": [
+            1
+          ],
+          "cv4.2.logit_scale": [],
+          "cv4.2.norm.bias": [
+            512
+          ],
+          "cv4.2.norm.weight": [
+            512
+          ],
+          "dfl.conv.weight": [
+            1,
+            16,
+            1,
+            1
+          ],
+          "reprta.m.w12.bias": [
+            2048
+          ],
+          "reprta.m.w12.weight": [
+            2048,
+            512
+          ],
+          "reprta.m.w3.bias": [
+            512
+          ],
+          "reprta.m.w3.weight": [
+            512,
+            1024
+          ],
+          "savpe.cv1.0.0.bn.bias": [
+            256
+          ],
+          "savpe.cv1.0.0.bn.weight": [
+            256
+          ],
+          "savpe.cv1.0.0.conv.weight": [
+            256,
+            256,
+            3,
+            3
+          ],
+          "savpe.cv1.0.1.bn.bias": [
+            256
+          ],
+          "savpe.cv1.0.1.bn.weight": [
+            256
+          ],
+          "savpe.cv1.0.1.conv.weight": [
+            256,
+            256,
+            3,
+            3
+          ],
+          "savpe.cv1.1.0.bn.bias": [
+            256
+          ],
+          "savpe.cv1.1.0.bn.weight": [
+            256
+          ],
+          "savpe.cv1.1.0.conv.weight": [
+            256,
+            512,
+            3,
+            3
+          ],
+          "savpe.cv1.1.1.bn.bias": [
+            256
+          ],
+          "savpe.cv1.1.1.bn.weight": [
+            256
+          ],
+          "savpe.cv1.1.1.conv.weight": [
+            256,
+            256,
+            3,
+            3
+          ],
+          "savpe.cv1.2.0.bn.bias": [
+            256
+          ],
+          "savpe.cv1.2.0.bn.weight": [
+            256
+          ],
+          "savpe.cv1.2.0.conv.weight": [
+            256,
+            512,
+            3,
+            3
+          ],
+          "savpe.cv1.2.1.bn.bias": [
+            256
+          ],
+          "savpe.cv1.2.1.bn.weight": [
+            256
+          ],
+          "savpe.cv1.2.1.conv.weight": [
+            256,
+            256,
+            3,
+            3
+          ],
+          "savpe.cv2.0.0.bn.bias": [
+            256
+          ],
+          "savpe.cv2.0.0.bn.weight": [
+            256
+          ],
+          "savpe.cv2.0.0.conv.weight": [
+            256,
+            256,
+            1,
+            1
+          ],
+          "savpe.cv2.1.0.bn.bias": [
+            256
+          ],
+          "savpe.cv2.1.0.bn.weight": [
+            256
+          ],
+          "savpe.cv2.1.0.conv.weight": [
+            256,
+            512,
+            1,
+            1
+          ],
+          "savpe.cv2.2.0.bn.bias": [
+            256
+          ],
+          "savpe.cv2.2.0.bn.weight": [
+            256
+          ],
+          "savpe.cv2.2.0.conv.weight": [
+            256,
+            512,
+            1,
+            1
+          ],
+          "savpe.cv3.bias": [
+            512
+          ],
+          "savpe.cv3.weight": [
+            512,
+            768,
+            1,
+            1
+          ],
+          "savpe.cv4.bias": [
+            16
+          ],
+          "savpe.cv4.weight": [
+            16,
+            768,
+            3,
+            3
+          ],
+          "savpe.cv5.bias": [
+            16
+          ],
+          "savpe.cv5.weight": [
+            16,
+            1,
+            3,
+            3
+          ],
+          "savpe.cv6.0.bn.bias": [
+            16
+          ],
+          "savpe.cv6.0.bn.weight": [
+            16
+          ],
+          "savpe.cv6.0.conv.weight": [
+            16,
+            32,
+            3,
+            3
+          ],
+          "savpe.cv6.1.bias": [
+            16
+          ],
+          "savpe.cv6.1.weight": [
+            16,
+            16,
+            3,
+            3
+          ]
+        },
+        "python_object_id": 23188772907680,
+        "reprta_class": "Residual"
+      },
+      "head_signature": {
+        "cv3_final_out_channels": [
+          512,
+          512,
+          512
+        ],
+        "embed": 512,
+        "has_cv3": true,
+        "has_cv4": true,
+        "has_lrpc": false,
+        "has_savpe": true,
+        "head_class": "ultralytics.nn.modules.head.YOLOEDetect",
+        "is_fused": false,
+        "model_class": "ultralytics.nn.tasks.YOLOEModel",
+        "reprta_class": "ultralytics.nn.modules.head.Residual"
+      },
+      "numerical_qc": {
+        "adapted_distance_fraction_abs_error": 1.4286292097320796e-05,
+        "cast_back_to_source_dtype": true,
+        "distance_fraction_qc_pass": true,
+        "distance_fraction_tolerance": 0.0005,
+        "expected_adapted_distance_fraction": 0.5,
+        "expected_pretrained_distance_fraction": 0.5,
+        "floating_tensor_count": 578,
+        "fp32_or_fp64_accumulation": true,
+        "max_abs_cast_quantization_error": 0.03125,
+        "nonfloating_differences": [],
+        "nonfloating_policy": "require-equal-except-adapted-bn-num_batches_tracked",
+        "nonfloating_tensor_count": 110,
+        "observed_adapted_distance_fraction": 0.4999857137079027,
+        "observed_pretrained_distance_fraction": 0.5000166482992525,
+        "output_to_adapted_l2": 183.46048511287808,
+        "pretrained_distance_fraction_abs_error": 1.664829925251965e-05,
+        "pretrained_to_adapted_l2": 366.9314544056308,
+        "pretrained_to_output_l2": 183.47183598747353
+      },
+      "output_active_key": "ema",
+      "output_checkpoint": "/tmp/RESEARCH_USER_ovod_p0_5_295272/p0_wise_ft_295272/interpolated_checkpoints/wise_iid_a050.pt",
+      "output_sha256": "679d71ff85b493c3c73b6f5abae51b1660c5ef60edeffedc3cb17a4067655c6b",
+      "output_size_bytes": 102885443,
+      "pretrained_checkpoint_sha256": "654db9322833dcd3b71893938edb181500fe17abb381d1b37d25c2b823fa6c4a",
+      "state_signature_sha256": "579e732eaaf336400de082835a7ca9b608da3d262c850c2a42c92417578c6e66",
+      "target_id": "iid"
+    },
+    {
+      "adapted_checkpoint_sha256": "d71bf755ef3ed03789d7c50dcd4057587f71896091567e47780d38acd03207be",
+      "alpha": 0.75,
+      "checkpoint_id": "iid_a075",
+      "exact_serialized_state_match": true,
+      "formula": "theta_alpha=(1-alpha)*theta_pretrained+alpha*theta_adapted",
+      "h0_structural_guard": {
+        "class": "ultralytics.nn.modules.head.YOLOEDetect",
+        "cv3_out_channels": [
+          512,
+          512,
+          512
+        ],
+        "embed": 512,
+        "has_lrpc": false,
+        "is_fused": false,
+        "nc": 48,
+        "parameter_shapes": {
+          "cv2.0.0.bn.bias": [
+            64
+          ],
+          "cv2.0.0.bn.weight": [
+            64
+          ],
+          "cv2.0.0.conv.weight": [
+            64,
+            256,
+            3,
+            3
+          ],
+          "cv2.0.1.bn.bias": [
+            64
+          ],
+          "cv2.0.1.bn.weight": [
+            64
+          ],
+          "cv2.0.1.conv.weight": [
+            64,
+            64,
+            3,
+            3
+          ],
+          "cv2.0.2.bias": [
+            64
+          ],
+          "cv2.0.2.weight": [
+            64,
+            64,
+            1,
+            1
+          ],
+          "cv2.1.0.bn.bias": [
+            64
+          ],
+          "cv2.1.0.bn.weight": [
+            64
+          ],
+          "cv2.1.0.conv.weight": [
+            64,
+            512,
+            3,
+            3
+          ],
+          "cv2.1.1.bn.bias": [
+            64
+          ],
+          "cv2.1.1.bn.weight": [
+            64
+          ],
+          "cv2.1.1.conv.weight": [
+            64,
+            64,
+            3,
+            3
+          ],
+          "cv2.1.2.bias": [
+            64
+          ],
+          "cv2.1.2.weight": [
+            64,
+            64,
+            1,
+            1
+          ],
+          "cv2.2.0.bn.bias": [
+            64
+          ],
+          "cv2.2.0.bn.weight": [
+            64
+          ],
+          "cv2.2.0.conv.weight": [
+            64,
+            512,
+            3,
+            3
+          ],
+          "cv2.2.1.bn.bias": [
+            64
+          ],
+          "cv2.2.1.bn.weight": [
+            64
+          ],
+          "cv2.2.1.conv.weight": [
+            64,
+            64,
+            3,
+            3
+          ],
+          "cv2.2.2.bias": [
+            64
+          ],
+          "cv2.2.2.weight": [
+            64,
+            64,
+            1,
+            1
+          ],
+          "cv3.0.0.bn.bias": [
+            256
+          ],
+          "cv3.0.0.bn.weight": [
+            256
+          ],
+          "cv3.0.0.conv.weight": [
+            256,
+            256,
+            3,
+            3
+          ],
+          "cv3.0.1.bn.bias": [
+            256
+          ],
+          "cv3.0.1.bn.weight": [
+            256
+          ],
+          "cv3.0.1.conv.weight": [
+            256,
+            256,
+            3,
+            3
+          ],
+          "cv3.0.2.bias": [
+            512
+          ],
+          "cv3.0.2.weight": [
+            512,
+            256,
+            1,
+            1
+          ],
+          "cv3.1.0.bn.bias": [
+            256
+          ],
+          "cv3.1.0.bn.weight": [
+            256
+          ],
+          "cv3.1.0.conv.weight": [
+            256,
+            512,
+            3,
+            3
+          ],
+          "cv3.1.1.bn.bias": [
+            256
+          ],
+          "cv3.1.1.bn.weight": [
+            256
+          ],
+          "cv3.1.1.conv.weight": [
+            256,
+            256,
+            3,
+            3
+          ],
+          "cv3.1.2.bias": [
+            512
+          ],
+          "cv3.1.2.weight": [
+            512,
+            256,
+            1,
+            1
+          ],
+          "cv3.2.0.bn.bias": [
+            256
+          ],
+          "cv3.2.0.bn.weight": [
+            256
+          ],
+          "cv3.2.0.conv.weight": [
+            256,
+            512,
+            3,
+            3
+          ],
+          "cv3.2.1.bn.bias": [
+            256
+          ],
+          "cv3.2.1.bn.weight": [
+            256
+          ],
+          "cv3.2.1.conv.weight": [
+            256,
+            256,
+            3,
+            3
+          ],
+          "cv3.2.2.bias": [
+            512
+          ],
+          "cv3.2.2.weight": [
+            512,
+            256,
+            1,
+            1
+          ],
+          "cv4.0.bias": [
+            1
+          ],
+          "cv4.0.logit_scale": [],
+          "cv4.0.norm.bias": [
+            512
+          ],
+          "cv4.0.norm.weight": [
+            512
+          ],
+          "cv4.1.bias": [
+            1
+          ],
+          "cv4.1.logit_scale": [],
+          "cv4.1.norm.bias": [
+            512
+          ],
+          "cv4.1.norm.weight": [
+            512
+          ],
+          "cv4.2.bias": [
+            1
+          ],
+          "cv4.2.logit_scale": [],
+          "cv4.2.norm.bias": [
+            512
+          ],
+          "cv4.2.norm.weight": [
+            512
+          ],
+          "dfl.conv.weight": [
+            1,
+            16,
+            1,
+            1
+          ],
+          "reprta.m.w12.bias": [
+            2048
+          ],
+          "reprta.m.w12.weight": [
+            2048,
+            512
+          ],
+          "reprta.m.w3.bias": [
+            512
+          ],
+          "reprta.m.w3.weight": [
+            512,
+            1024
+          ],
+          "savpe.cv1.0.0.bn.bias": [
+            256
+          ],
+          "savpe.cv1.0.0.bn.weight": [
+            256
+          ],
+          "savpe.cv1.0.0.conv.weight": [
+            256,
+            256,
+            3,
+            3
+          ],
+          "savpe.cv1.0.1.bn.bias": [
+            256
+          ],
+          "savpe.cv1.0.1.bn.weight": [
+            256
+          ],
+          "savpe.cv1.0.1.conv.weight": [
+            256,
+            256,
+            3,
+            3
+          ],
+          "savpe.cv1.1.0.bn.bias": [
+            256
+          ],
+          "savpe.cv1.1.0.bn.weight": [
+            256
+          ],
+          "savpe.cv1.1.0.conv.weight": [
+            256,
+            512,
+            3,
+            3
+          ],
+          "savpe.cv1.1.1.bn.bias": [
+            256
+          ],
+          "savpe.cv1.1.1.bn.weight": [
+            256
+          ],
+          "savpe.cv1.1.1.conv.weight": [
+            256,
+            256,
+            3,
+            3
+          ],
+          "savpe.cv1.2.0.bn.bias": [
+            256
+          ],
+          "savpe.cv1.2.0.bn.weight": [
+            256
+          ],
+          "savpe.cv1.2.0.conv.weight": [
+            256,
+            512,
+            3,
+            3
+          ],
+          "savpe.cv1.2.1.bn.bias": [
+            256
+          ],
+          "savpe.cv1.2.1.bn.weight": [
+            256
+          ],
+          "savpe.cv1.2.1.conv.weight": [
+            256,
+            256,
+            3,
+            3
+          ],
+          "savpe.cv2.0.0.bn.bias": [
+            256
+          ],
+          "savpe.cv2.0.0.bn.weight": [
+            256
+          ],
+          "savpe.cv2.0.0.conv.weight": [
+            256,
+            256,
+            1,
+            1
+          ],
+          "savpe.cv2.1.0.bn.bias": [
+            256
+          ],
+          "savpe.cv2.1.0.bn.weight": [
+            256
+          ],
+          "savpe.cv2.1.0.conv.weight": [
+            256,
+            512,
+            1,
+            1
+          ],
+          "savpe.cv2.2.0.bn.bias": [
+            256
+          ],
+          "savpe.cv2.2.0.bn.weight": [
+            256
+          ],
+          "savpe.cv2.2.0.conv.weight": [
+            256,
+            512,
+            1,
+            1
+          ],
+          "savpe.cv3.bias": [
+            512
+          ],
+          "savpe.cv3.weight": [
+            512,
+            768,
+            1,
+            1
+          ],
+          "savpe.cv4.bias": [
+            16
+          ],
+          "savpe.cv4.weight": [
+            16,
+            768,
+            3,
+            3
+          ],
+          "savpe.cv5.bias": [
+            16
+          ],
+          "savpe.cv5.weight": [
+            16,
+            1,
+            3,
+            3
+          ],
+          "savpe.cv6.0.bn.bias": [
+            16
+          ],
+          "savpe.cv6.0.bn.weight": [
+            16
+          ],
+          "savpe.cv6.0.conv.weight": [
+            16,
+            32,
+            3,
+            3
+          ],
+          "savpe.cv6.1.bias": [
+            16
+          ],
+          "savpe.cv6.1.weight": [
+            16,
+            16,
+            3,
+            3
+          ]
+        },
+        "python_object_id": 23188768359088,
+        "reprta_class": "Residual"
+      },
+      "head_signature": {
+        "cv3_final_out_channels": [
+          512,
+          512,
+          512
+        ],
+        "embed": 512,
+        "has_cv3": true,
+        "has_cv4": true,
+        "has_lrpc": false,
+        "has_savpe": true,
+        "head_class": "ultralytics.nn.modules.head.YOLOEDetect",
+        "is_fused": false,
+        "model_class": "ultralytics.nn.tasks.YOLOEModel",
+        "reprta_class": "ultralytics.nn.modules.head.Residual"
+      },
+      "numerical_qc": {
+        "adapted_distance_fraction_abs_error": 1.1307704157026421e-05,
+        "cast_back_to_source_dtype": true,
+        "distance_fraction_qc_pass": true,
+        "distance_fraction_tolerance": 0.0005,
+        "expected_adapted_distance_fraction": 0.25,
+        "expected_pretrained_distance_fraction": 0.75,
+        "floating_tensor_count": 578,
+        "fp32_or_fp64_accumulation": true,
+        "max_abs_cast_quantization_error": 0.03125,
+        "nonfloating_differences": [],
+        "nonfloating_policy": "require-equal-except-adapted-bn-num_batches_tracked",
+        "nonfloating_tensor_count": 110,
+        "observed_adapted_distance_fraction": 0.250011307704157,
+        "observed_pretrained_distance_fraction": 0.7499909895880752,
+        "output_to_adapted_l2": 91.73701275374003,
+        "pretrained_distance_fraction_abs_error": 9.010411924803563e-06,
+        "pretrained_to_adapted_l2": 366.9314544056308,
+        "pretrained_to_output_l2": 275.19528460067073
+      },
+      "output_active_key": "ema",
+      "output_checkpoint": "/tmp/RESEARCH_USER_ovod_p0_5_295272/p0_wise_ft_295272/interpolated_checkpoints/wise_iid_a075.pt",
+      "output_sha256": "f2b0c034091102ec9eb37682c1ab74d0819be9b3f04499f37ca9cec0478848dc",
+      "output_size_bytes": 102885443,
+      "pretrained_checkpoint_sha256": "654db9322833dcd3b71893938edb181500fe17abb381d1b37d25c2b823fa6c4a",
+      "state_signature_sha256": "579e732eaaf336400de082835a7ca9b608da3d262c850c2a42c92417578c6e66",
+      "target_id": "iid"
+    }
+  ],
+  "created_utc": "2026-08-24T00:43:22.273290+00:00",
+  "elapsed_seconds": 11.30854872148484,
+  "formal_alphas": [
+    0.25,
+    0.5,
+    0.75
+  ],
+  "formal_targets": [
+    "central",
+    "iid"
+  ],
+  "formula": "theta_alpha=(1-alpha)*theta_pretrained+alpha*theta_adapted",
+  "h0_structural_guard": {
+    "class": "ultralytics.nn.modules.head.YOLOEDetect",
+    "cv3_out_channels": [
+      512,
+      512,
+      512
+    ],
+    "embed": 512,
+    "has_lrpc": false,
+    "is_fused": false,
+    "nc": 80,
+    "parameter_shapes": {
+      "cv2.0.0.bn.bias": [
+        64
+      ],
+      "cv2.0.0.bn.weight": [
+        64
+      ],
+      "cv2.0.0.conv.weight": [
+        64,
+        256,
+        3,
+        3
+      ],
+      "cv2.0.1.bn.bias": [
+        64
+      ],
+      "cv2.0.1.bn.weight": [
+        64
+      ],
+      "cv2.0.1.conv.weight": [
+        64,
+        64,
+        3,
+        3
+      ],
+      "cv2.0.2.bias": [
+        64
+      ],
+      "cv2.0.2.weight": [
+        64,
+        64,
+        1,
+        1
+      ],
+      "cv2.1.0.bn.bias": [
+        64
+      ],
+      "cv2.1.0.bn.weight": [
+        64
+      ],
+      "cv2.1.0.conv.weight": [
+        64,
+        512,
+        3,
+        3
+      ],
+      "cv2.1.1.bn.bias": [
+        64
+      ],
+      "cv2.1.1.bn.weight": [
+        64
+      ],
+      "cv2.1.1.conv.weight": [
+        64,
+        64,
+        3,
+        3
+      ],
+      "cv2.1.2.bias": [
+        64
+      ],
+      "cv2.1.2.weight": [
+        64,
+        64,
+        1,
+        1
+      ],
+      "cv2.2.0.bn.bias": [
+        64
+      ],
+      "cv2.2.0.bn.weight": [
+        64
+      ],
+      "cv2.2.0.conv.weight": [
+        64,
+        512,
+        3,
+        3
+      ],
+      "cv2.2.1.bn.bias": [
+        64
+      ],
+      "cv2.2.1.bn.weight": [
+        64
+      ],
+      "cv2.2.1.conv.weight": [
+        64,
+        64,
+        3,
+        3
+      ],
+      "cv2.2.2.bias": [
+        64
+      ],
+      "cv2.2.2.weight": [
+        64,
+        64,
+        1,
+        1
+      ],
+      "cv3.0.0.bn.bias": [
+        256
+      ],
+      "cv3.0.0.bn.weight": [
+        256
+      ],
+      "cv3.0.0.conv.weight": [
+        256,
+        256,
+        3,
+        3
+      ],
+      "cv3.0.1.bn.bias": [
+        256
+      ],
+      "cv3.0.1.bn.weight": [
+        256
+      ],
+      "cv3.0.1.conv.weight": [
+        256,
+        256,
+        3,
+        3
+      ],
+      "cv3.0.2.bias": [
+        512
+      ],
+      "cv3.0.2.weight": [
+        512,
+        256,
+        1,
+        1
+      ],
+      "cv3.1.0.bn.bias": [
+        256
+      ],
+      "cv3.1.0.bn.weight": [
+        256
+      ],
+      "cv3.1.0.conv.weight": [
+        256,
+        512,
+        3,
+        3
+      ],
+      "cv3.1.1.bn.bias": [
+        256
+      ],
+      "cv3.1.1.bn.weight": [
+        256
+      ],
+      "cv3.1.1.conv.weight": [
+        256,
+        256,
+        3,
+        3
+      ],
+      "cv3.1.2.bias": [
+        512
+      ],
+      "cv3.1.2.weight": [
+        512,
+        256,
+        1,
+        1
+      ],
+      "cv3.2.0.bn.bias": [
+        256
+      ],
+      "cv3.2.0.bn.weight": [
+        256
+      ],
+      "cv3.2.0.conv.weight": [
+        256,
+        512,
+        3,
+        3
+      ],
+      "cv3.2.1.bn.bias": [
+        256
+      ],
+      "cv3.2.1.bn.weight": [
+        256
+      ],
+      "cv3.2.1.conv.weight": [
+        256,
+        256,
+        3,
+        3
+      ],
+      "cv3.2.2.bias": [
+        512
+      ],
+      "cv3.2.2.weight": [
+        512,
+        256,
+        1,
+        1
+      ],
+      "cv4.0.bias": [
+        1
+      ],
+      "cv4.0.logit_scale": [],
+      "cv4.0.norm.bias": [
+        512
+      ],
+      "cv4.0.norm.weight": [
+        512
+      ],
+      "cv4.1.bias": [
+        1
+      ],
+      "cv4.1.logit_scale": [],
+      "cv4.1.norm.bias": [
+        512
+      ],
+      "cv4.1.norm.weight": [
+        512
+      ],
+      "cv4.2.bias": [
+        1
+      ],
+      "cv4.2.logit_scale": [],
+      "cv4.2.norm.bias": [
+        512
+      ],
+      "cv4.2.norm.weight": [
+        512
+      ],
+      "dfl.conv.weight": [
+        1,
+        16,
+        1,
+        1
+      ],
+      "reprta.m.w12.bias": [
+        2048
+      ],
+      "reprta.m.w12.weight": [
+        2048,
+        512
+      ],
+      "reprta.m.w3.bias": [
+        512
+      ],
+      "reprta.m.w3.weight": [
+        512,
+        1024
+      ],
+      "savpe.cv1.0.0.bn.bias": [
+        256
+      ],
+      "savpe.cv1.0.0.bn.weight": [
+        256
+      ],
+      "savpe.cv1.0.0.conv.weight": [
+        256,
+        256,
+        3,
+        3
+      ],
+      "savpe.cv1.0.1.bn.bias": [
+        256
+      ],
+      "savpe.cv1.0.1.bn.weight": [
+        256
+      ],
+      "savpe.cv1.0.1.conv.weight": [
+        256,
+        256,
+        3,
+        3
+      ],
+      "savpe.cv1.1.0.bn.bias": [
+        256
+      ],
+      "savpe.cv1.1.0.bn.weight": [
+        256
+      ],
+      "savpe.cv1.1.0.conv.weight": [
+        256,
+        512,
+        3,
+        3
+      ],
+      "savpe.cv1.1.1.bn.bias": [
+        256
+      ],
+      "savpe.cv1.1.1.bn.weight": [
+        256
+      ],
+      "savpe.cv1.1.1.conv.weight": [
+        256,
+        256,
+        3,
+        3
+      ],
+      "savpe.cv1.2.0.bn.bias": [
+        256
+      ],
+      "savpe.cv1.2.0.bn.weight": [
+        256
+      ],
+      "savpe.cv1.2.0.conv.weight": [
+        256,
+        512,
+        3,
+        3
+      ],
+      "savpe.cv1.2.1.bn.bias": [
+        256
+      ],
+      "savpe.cv1.2.1.bn.weight": [
+        256
+      ],
+      "savpe.cv1.2.1.conv.weight": [
+        256,
+        256,
+        3,
+        3
+      ],
+      "savpe.cv2.0.0.bn.bias": [
+        256
+      ],
+      "savpe.cv2.0.0.bn.weight": [
+        256
+      ],
+      "savpe.cv2.0.0.conv.weight": [
+        256,
+        256,
+        1,
+        1
+      ],
+      "savpe.cv2.1.0.bn.bias": [
+        256
+      ],
+      "savpe.cv2.1.0.bn.weight": [
+        256
+      ],
+      "savpe.cv2.1.0.conv.weight": [
+        256,
+        512,
+        1,
+        1
+      ],
+      "savpe.cv2.2.0.bn.bias": [
+        256
+      ],
+      "savpe.cv2.2.0.bn.weight": [
+        256
+      ],
+      "savpe.cv2.2.0.conv.weight": [
+        256,
+        512,
+        1,
+        1
+      ],
+      "savpe.cv3.bias": [
+        512
+      ],
+      "savpe.cv3.weight": [
+        512,
+        768,
+        1,
+        1
+      ],
+      "savpe.cv4.bias": [
+        16
+      ],
+      "savpe.cv4.weight": [
+        16,
+        768,
+        3,
+        3
+      ],
+      "savpe.cv5.bias": [
+        16
+      ],
+      "savpe.cv5.weight": [
+        16,
+        1,
+        3,
+        3
+      ],
+      "savpe.cv6.0.bn.bias": [
+        16
+      ],
+      "savpe.cv6.0.bn.weight": [
+        16
+      ],
+      "savpe.cv6.0.conv.weight": [
+        16,
+        32,
+        3,
+        3
+      ],
+      "savpe.cv6.1.bias": [
+        16
+      ],
+      "savpe.cv6.1.weight": [
+        16,
+        16,
+        3,
+        3
+      ]
+    },
+    "python_object_id": 23188764824704,
+    "reprta_class": "Residual"
+  },
+  "head_signature": {
+    "cv3_final_out_channels": [
+      512,
+      512,
+      512
+    ],
+    "embed": 512,
+    "has_cv3": true,
+    "has_cv4": true,
+    "has_lrpc": false,
+    "has_savpe": true,
+    "head_class": "ultralytics.nn.modules.head.YOLOEDetect",
+    "is_fused": false,
+    "model_class": "ultralytics.nn.tasks.YOLOEModel",
+    "reprta_class": "ultralytics.nn.modules.head.Residual"
+  },
+  "kind": "p0_5_wise_ft_build_manifest",
+  "parent_p0_3_inventory": {
+    "path": "${OVOD_FL_RESULTS}/p0_prompt_feature_drift_v1/job_295210/inventory.json",
+    "sha256": "f20489576fd2d5f642078e215408d32cb80a51e423c45d587a87994b59c55cbf",
+    "size_bytes": 140845
+  },
+  "pretrained_active_key": "model",
+  "pretrained_checkpoint": "${YOLOE_REPO}/yoloe-v8l-seg-det.pt",
+  "pretrained_checkpoint_sha256": "654db9322833dcd3b71893938edb181500fe17abb381d1b37d25c2b823fa6c4a",
+  "prompt_guard_source": {
+    "path": "${YOLOE_FRAMEWORK_ROOT}/OVOD/scripts/prompt_guard.py",
+    "sha256": "e2a9b2ef60bc90b643ebcd526dd4a8966226e618e0bca5fdbc26fce631ea6405",
+    "size_bytes": 11533
+  },
+  "repo_git_commit": "40cd606cabdbe2b566d6f14a6b162c89206e9a1b",
+  "repo_python_source_tree": {
+    "file_count": 151,
+    "root": "${YOLOE_REPO}/ultralytics",
+    "scope": "relative path plus SHA256 of every *.py file, including dirty/untracked files",
+    "sha256": "e255d3010bbcf488c0558a882a2576c311191bd75d69e711b49ef1d667fbe925",
+    "total_bytes": 1995486
+  },
+  "repo_root": "${YOLOE_REPO}",
+  "schema_version": 1,
+  "scientific_scope": {
+    "alpha_selection": "pre-registered grid; report all points",
+    "bn_recalibration_performed": false,
+    "causal_claim_permitted": false,
+    "intervention": "parameter-space interpolation only",
+    "single_training_seed": true
+  },
+  "source": {
+    "path": "${YOLOE_FRAMEWORK_ROOT}/OVOD/scripts/p0_wise_ft_interpolation.py",
+    "sha256": "b0f21623a037239e5f8e73616f8acd1b2a59441f29d4c2c4aa14f8d2b40e7478",
+    "size_bytes": 29612
+  },
+  "source_sha256_after": {
+    "central": "80fe08b377cc965f54f86d15cff3879c8392072376a36e1e77420eb2f53feae2",
+    "iid": "d71bf755ef3ed03789d7c50dcd4057587f71896091567e47780d38acd03207be",
+    "pretrained": "654db9322833dcd3b71893938edb181500fe17abb381d1b37d25c2b823fa6c4a"
+  },
+  "source_sha256_before": {
+    "central": "80fe08b377cc965f54f86d15cff3879c8392072376a36e1e77420eb2f53feae2",
+    "iid": "d71bf755ef3ed03789d7c50dcd4057587f71896091567e47780d38acd03207be",
+    "pretrained": "654db9322833dcd3b71893938edb181500fe17abb381d1b37d25c2b823fa6c4a"
+  },
+  "state_signature_sha256": "579e732eaaf336400de082835a7ca9b608da3d262c850c2a42c92417578c6e66",
+  "status": "PASS",
+  "targets": [
+    {
+      "checkpoint": "${OVOD_CENTRAL_RESULTS}/exp02_central_base_s3407_v2/training/central_base/weights/last.pt",
+      "checkpoint_sha256": "80fe08b377cc965f54f86d15cff3879c8392072376a36e1e77420eb2f53feae2",
+      "p0_3_checkpoint_id": "central_final",
+      "target_id": "central"
+    },
+    {
+      "checkpoint": "${OVOD_FL_RESULTS}/exp04_fl_iid_s3407_v2/global_checkpoints/global_round_0012.pt",
+      "checkpoint_sha256": "d71bf755ef3ed03789d7c50dcd4057587f71896091567e47780d38acd03207be",
+      "p0_3_checkpoint_id": "iid_r12",
+      "target_id": "iid"
+    }
+  ]
+}

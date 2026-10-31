@@ -1,0 +1,56 @@
+{
+  "bytes_freed": 907831370,
+  "bytes_planned": 907831370,
+  "completed_utc": "2026-08-12T04:20:45.425904+00:00",
+  "created_utc": "2026-08-12T04:20:45.212940+00:00",
+  "files": [
+    {
+      "bytes": 102830685,
+      "path": "${OVOD_FL_RESULTS}/exp07_fl_severe_s3407_v2/rounds/round_0006/attempt_001/clients/client_1/weights/best.pt"
+    },
+    {
+      "bytes": 102830685,
+      "path": "${OVOD_FL_RESULTS}/exp07_fl_severe_s3407_v2/rounds/round_0006/attempt_001/clients/client_1/weights/last.pt"
+    },
+    {
+      "bytes": 102830685,
+      "path": "${OVOD_FL_RESULTS}/exp07_fl_severe_s3407_v2/rounds/round_0006/attempt_001/clients/client_2/weights/best.pt"
+    },
+    {
+      "bytes": 102830685,
+      "path": "${OVOD_FL_RESULTS}/exp07_fl_severe_s3407_v2/rounds/round_0006/attempt_001/clients/client_2/weights/last.pt"
+    },
+    {
+      "bytes": 102830685,
+      "path": "${OVOD_FL_RESULTS}/exp07_fl_severe_s3407_v2/rounds/round_0006/attempt_001/clients/client_3/weights/best.pt"
+    },
+    {
+      "bytes": 102830685,
+      "path": "${OVOD_FL_RESULTS}/exp07_fl_severe_s3407_v2/rounds/round_0006/attempt_001/clients/client_3/weights/last.pt"
+    },
+    {
+      "bytes": 102830685,
+      "path": "${OVOD_FL_RESULTS}/exp07_fl_severe_s3407_v2/rounds/round_0006/attempt_001/clients/client_4/weights/best.pt"
+    },
+    {
+      "bytes": 102830685,
+      "path": "${OVOD_FL_RESULTS}/exp07_fl_severe_s3407_v2/rounds/round_0006/attempt_001/clients/client_4/weights/last.pt"
+    },
+    {
+      "bytes": 85185890,
+      "path": "${OVOD_FL_RESULTS}/exp07_fl_severe_s3407_v2/rounds/round_0006/attempt_001/ovcoco_evaluation/predictions.all65.json"
+    }
+  ],
+  "kept": [
+    "promoted global checkpoint",
+    "aggregation inputs and metrics",
+    "Base/Novel/All evaluation metrics",
+    "promptability evidence",
+    "client and server logs/manifests/curves"
+  ],
+  "mode": "compact",
+  "round": 6,
+  "status": "complete",
+  "temporary_round_dir_removed": "${WORK_ROOT}/tmp/exp07_fl_severe_s3407_v2_252925/r0006_a001",
+  "version": 1
+}

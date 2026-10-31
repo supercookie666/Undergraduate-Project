@@ -1,0 +1,39 @@
+{
+  "schema_version": 2,
+  "dataset": "stanford_model189",
+  "evaluator": "coco",
+  "checkpoint": "/tmp/fl_bame_m3_380732/candidate_ridge_0.1.pt",
+  "checkpoint_sha256": "51c6bbe14383f808e2ada0eef6efd2bb5b12cbdf54c87df821b4af1641a28296",
+  "annotation": "${DATA_ROOT}/stanford_car_model189/annotations/val.json",
+  "annotation_sha256": "95c8f49bfac3f54ab6ef9b1ac68e1eec9f2c6effb7a2a59b6edacbda5dae9cb3",
+  "classes": 189,
+  "class_names_sha256": "f79243904604a89ca52ffeca84a2e08ced87ac91b63d16d31340feed21709295",
+  "images": 1629,
+  "predictions": 10670,
+  "metrics": {
+    "AP": 0.004193844117440613,
+    "AP50": 0.004598433727881083,
+    "AP75": 0.004381867499119902,
+    "AP_small": -1.0,
+    "AP_medium": 0.15101184537058351,
+    "AP_large": 0.004131796570197728,
+    "AR_1": 0.02894786870977347,
+    "AR_10": 0.02894786870977347,
+    "AR_100": 0.02894786870977347,
+    "AR_small": -1.0,
+    "AR_medium": 0.17222222222222222,
+    "AR_large": 0.029409361949044487
+  },
+  "retention": {
+    "method": "ordinary_yoloe"
+  },
+  "inference": {
+    "device": "0",
+    "batch": 16,
+    "imgsz": 640,
+    "conf": 0.001,
+    "iou": 0.7,
+    "max_det": 300,
+    "fuse": false
+  }
+}

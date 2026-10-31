@@ -1,0 +1,47 @@
+{
+  "schema_version": 2,
+  "dataset": "minilvis",
+  "evaluator": "lvis",
+  "checkpoint": "/tmp/stanford_c60_gate_377252/training/gated/weights/epoch19.pt",
+  "checkpoint_sha256": "0cd5ef83a04e3380befcadde9aaaa778a0f01bf897de819d63b8011cc24a5f32",
+  "annotation": "${DATA_ROOT}/minilvis/annotations/lvis_v1_minival_inserted_image_name.json",
+  "annotation_sha256": "02301f6ccd89d1ee3d35112cb57d000c3396f34e4073066c90b2c1fbf47b55ce",
+  "classes": 1203,
+  "class_names_sha256": "ec0290d86a7d76b7f7057c9af07ea20fb7888b3e1a81f5c3200aa07106281b8d",
+  "images": 4809,
+  "predictions": 1245736,
+  "metrics": {
+    "AP": 0.19736078192125767,
+    "AP50": 0.27530320218957377,
+    "AP75": 0.20902833425148945,
+    "APs": 0.14465736137177146,
+    "APm": 0.2684381984159642,
+    "APl": 0.3129944990694258,
+    "APr": 0.08363551559237556,
+    "APc": 0.1553775597030463,
+    "APf": 0.25505996009170656,
+    "AR@300": 0.25020285175155893,
+    "ARs@300": 0.17953505372669218,
+    "ARm@300": 0.3260842559764487,
+    "ARl@300": 0.3676461370542052
+  },
+  "retention": {
+    "method": "gated",
+    "router": "learned_text_embedding_gate",
+    "threshold": 0.5,
+    "adapted_classes": 0,
+    "frozen_base_classes": 1203,
+    "gate_probability_min": 1.2103691382492343e-08,
+    "gate_probability_mean": 0.0001818844029912725,
+    "gate_probability_max": 0.05088592320680618
+  },
+  "inference": {
+    "device": "0",
+    "batch": 4,
+    "imgsz": 640,
+    "conf": 0.001,
+    "iou": 0.7,
+    "max_det": 300,
+    "fuse": false
+  }
+}

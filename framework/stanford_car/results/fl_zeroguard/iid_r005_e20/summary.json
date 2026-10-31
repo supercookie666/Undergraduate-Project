@@ -1,0 +1,9 @@
+{
+  "status": "complete",
+  "method": "Fed-ZeroGuard",
+  "protocol": "IID 4 clients, 5 rounds x 20 local epochs, strict sample-weighted FedAvg",
+  "best_harmonic_checkpoint": "${YOLOE_FRAMEWORK_ROOT}/stanford_car/results/fl_zeroguard/iid_r005_e20/fed_zeroguard_best_harmonic.pt",
+  "best_cars_checkpoint": "${YOLOE_FRAMEWORK_ROOT}/stanford_car/results/fl_zeroguard/iid_r005_e20/fed_zeroguard_best_cars.pt",
+  "final_checkpoint": "${YOLOE_FRAMEWORK_ROOT}/stanford_car/results/fl_zeroguard/iid_r005_e20/fed_zeroguard_final.pt",
+  "history": "${YOLOE_FRAMEWORK_ROOT}/stanford_car/results/fl_zeroguard/iid_r005_e20/fl_metrics.jsonl"
+}

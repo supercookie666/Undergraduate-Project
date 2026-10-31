@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "dataset": "coco",
+  "evaluator": "coco",
+  "checkpoint": "${YOLOE_FRAMEWORK_ROOT}/stanford_car/results/central_ablation60/freeze_backbone/train/freeze_backbone/weights/epoch49.pt",
+  "checkpoint_sha256": "3d4e401cb53b58083333cd8e6896ecc34c9b8bab768937baf48342c97e1ba892",
+  "annotation": "${DATA_ROOT}/coco/annotations/instances_val2017.json",
+  "annotation_sha256": "e8c7f7908f1d7278341fae127d0da654f102f11bd7b21d8aeefa635b8c810b6f",
+  "classes": 80,
+  "class_names_sha256": "d7654b26101572841ed1cd80aa03aa60e35f1b8acb4aea6906c4066886f16e07",
+  "images": 5000,
+  "predictions": 6787,
+  "metrics": {
+    "AP": 0.002772422951225761,
+    "AP50": 0.003843126868421473,
+    "AP75": 0.00291003119643873,
+    "AP_small": 0.00011138613861386139,
+    "AP_medium": 0.0036275572000742658,
+    "AP_large": 0.004740132648486412,
+    "AR_1": 0.010593964845577062,
+    "AR_10": 0.011405411700865722,
+    "AR_100": 0.011405411700865722,
+    "AR_small": 0.00010227272727272727,
+    "AR_medium": 0.004782087406446066,
+    "AR_large": 0.025112818742200584
+  },
+  "inference": {
+    "device": "0",
+    "batch": 32,
+    "imgsz": 640,
+    "conf": 0.001,
+    "iou": 0.7,
+    "max_det": 300,
+    "fuse": false
+  }
+}

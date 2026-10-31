@@ -1,0 +1,94 @@
+#!/bin/bash
+#SBATCH --job-name=yoloe_predict_test
+#SBATCH --partition=gtest
+#SBATCH --nodes=1
+#SBATCH --ntasks-per-node=1
+#SBATCH --gpus-per-node=1
+#SBATCH --cpus-per-task=4
+#SBATCH --time=00:20:00
+#SBATCH --output=logs/%x_%j.out
+#SBATCH --error=logs/%x_%j.err
+
+# Usage on TWCC:
+#   cd /path/to/yoloe
+#   mkdir -p slurm_logs
+#   sbatch twcc_yoloe_predict_text_prompt_test.sb
+#
+# Optional overrides:
+#   sbatch --export=ALL,SIF_PATH=${YOLOE_REPO}_custom.sif,YOLOE_DIR=${WORK_ROOT}/yoloe,SOURCE=test.jpg,CHECKPOINT=pretrain/yoloe-v8l-seg.pt,NAMES=zebra twcc_yoloe_predict_text_prompt_test.sb
+
+set -euo pipefail
+
+echo "============================================================"
+echo "YOLOE Text Prompt Predict Test"
+echo "Job ID:      ${SLURM_JOB_ID:-N/A}"
+echo "Node:        $(hostname)"
+echo "Submit dir:  ${SLURM_SUBMIT_DIR:-$(pwd)}"
+echo "Started at:  $(date)"
+echo "============================================================"
+
+SIF_PATH="${SIF_PATH:-${YOLOE_REPO}_custom.sif}"
+YOLOE_DIR="${YOLOE_DIR:-${SLURM_SUBMIT_DIR:-$PWD}}"
+SOURCE="${SOURCE:-test.jpg}"
+CHECKPOINT="${CHECKPOINT:-pretrain/yoloe-v8l-seg.pt}"
+NAMES="${NAMES:-zebra}"
+DEVICE="${DEVICE:-cuda:0}"
+
+echo "[INFO] SIF_PATH=${SIF_PATH}"
+echo "[INFO] YOLOE_DIR=${YOLOE_DIR}"
+echo "[INFO] SOURCE=${SOURCE}"
+echo "[INFO] CHECKPOINT=${CHECKPOINT}"
+echo "[INFO] NAMES=${NAMES}"
+echo "[INFO] DEVICE=${DEVICE}"
+
+if [ ! -f "${SIF_PATH}" ]; then
+    echo "[ERROR] SIF file not found: ${SIF_PATH}"
+    exit 1
+fi
+
+if [ ! -d "${YOLOE_DIR}" ]; then
+    echo "[ERROR] YOLOE_DIR not found: ${YOLOE_DIR}"
+    exit 1
+fi
+
+if [ ! -f "${YOLOE_DIR}/predict_text_prompt.py" ]; then
+    echo "[ERROR] predict_text_prompt.py not found in YOLOE_DIR: ${YOLOE_DIR}"
+    exit 1
+fi
+
+if [ ! -f "${YOLOE_DIR}/${SOURCE}" ]; then
+    echo "[ERROR] source image not found: ${YOLOE_DIR}/${SOURCE}"
+    exit 1
+fi
+
+if [ ! -f "${YOLOE_DIR}/${CHECKPOINT}" ]; then
+    echo "[ERROR] checkpoint not found: ${YOLOE_DIR}/${CHECKPOINT}"
+    exit 1
+fi
+
+echo "============================================================"
+echo "[HOST] GPU check"
+echo "============================================================"
+nvidia-smi
+
+echo "============================================================"
+echo "[CONTAINER] Run YOLOE text-prompt prediction"
+echo "============================================================"
+singularity exec --nv \
+    --bind "${YOLOE_DIR}:${YOLOE_DIR}" \
+    --pwd "${YOLOE_DIR}" \
+    "${SIF_PATH}" \
+    /opt/conda/bin/python predict_text_prompt.py \
+        --source "${SOURCE}" \
+        --checkpoint "${CHECKPOINT}" \
+        --names "${NAMES}" \
+        --device "${DEVICE}"
+
+echo "============================================================"
+echo "[RESULT] Files changed recently under YOLOE_DIR"
+echo "============================================================"
+find "${YOLOE_DIR}" -maxdepth 3 -type f -mmin -30 | sort || true
+
+echo "============================================================"
+echo "YOLOE prediction test completed successfully at $(date)"
+echo "============================================================"

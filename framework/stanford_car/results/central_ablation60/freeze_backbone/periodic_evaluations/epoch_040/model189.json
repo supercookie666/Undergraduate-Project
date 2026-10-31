@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "dataset": "model189",
+  "evaluator": "coco",
+  "checkpoint": "${YOLOE_FRAMEWORK_ROOT}/stanford_car/results/central_ablation60/freeze_backbone/train/freeze_backbone/weights/epoch39.pt",
+  "checkpoint_sha256": "89eabad669f89cf0de71e51731a15dc6a60321651cbcb8b30f52ea71ffe4e1dd",
+  "annotation": "${DATA_ROOT}/stanford_car_model189/annotations/val.json",
+  "annotation_sha256": "95c8f49bfac3f54ab6ef9b1ac68e1eec9f2c6effb7a2a59b6edacbda5dae9cb3",
+  "classes": 189,
+  "class_names_sha256": "f79243904604a89ca52ffeca84a2e08ced87ac91b63d16d31340feed21709295",
+  "images": 1629,
+  "predictions": 3784,
+  "metrics": {
+    "AP": 0.56503581023772,
+    "AP50": 0.5930327696432902,
+    "AP75": 0.5881160147183119,
+    "AP_small": -1.0,
+    "AP_medium": 0.7139163916391639,
+    "AP_large": 0.5640655508893996,
+    "AR_1": 0.7442430628562626,
+    "AR_10": 0.7449044385176383,
+    "AR_100": 0.7449044385176383,
+    "AR_small": -1.0,
+    "AR_medium": 0.7166666666666667,
+    "AR_large": 0.7450500004342945
+  },
+  "inference": {
+    "device": "0",
+    "batch": 32,
+    "imgsz": 640,
+    "conf": 0.001,
+    "iou": 0.7,
+    "max_det": 300,
+    "fuse": false
+  }
+}

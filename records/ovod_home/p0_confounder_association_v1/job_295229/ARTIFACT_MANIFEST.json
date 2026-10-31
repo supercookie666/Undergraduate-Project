@@ -1,0 +1,138 @@
+{
+  "file_count": 26,
+  "files": [
+    {
+      "bytes": 3781,
+      "path": "P0_4_CONFOUNDER_ASSOCIATION_REPORT.md",
+      "sha256": "e959aacdd2828c0650839aae3ef5d1ac2a1c6966adbd551f66d357875ab92136"
+    },
+    {
+      "bytes": 848,
+      "path": "central_checkpoint_sha256_after.txt",
+      "sha256": "70cbf891167f4a61c966d82fb1309fd7806e1047c9975319fd2532d8d81b2881"
+    },
+    {
+      "bytes": 93213,
+      "path": "central_formal_evaluations/central_epoch0/metrics.base_novel_all.json",
+      "sha256": "3eb96b4187870da8c106a88c43d4efc30e09b97c450b73d507f9ce2eefae4517"
+    },
+    {
+      "bytes": 73945,
+      "path": "central_formal_evaluations/central_epoch0/predictions.all65.manifest.json",
+      "sha256": "30cdd4ddfe7fc4e144224d89373b170cfc7e6017f5e9aa726069c285b6ed0176"
+    },
+    {
+      "bytes": 93209,
+      "path": "central_formal_evaluations/central_epoch3/metrics.base_novel_all.json",
+      "sha256": "9e0ac49f6cfa31db294816879028af16ef15f9dd75d5fc01368a877c101efcac"
+    },
+    {
+      "bytes": 73945,
+      "path": "central_formal_evaluations/central_epoch3/predictions.all65.manifest.json",
+      "sha256": "b02d5daa9c8bc8e7e370365a4795c8cd489f8c2bcd8350cfdd45a946e1a5ab8e"
+    },
+    {
+      "bytes": 93207,
+      "path": "central_formal_evaluations/central_epoch6/metrics.base_novel_all.json",
+      "sha256": "8d777d22fd63683b865229193ddb9113c6d9b5b91b02448ef0e7f15b5811c8ef"
+    },
+    {
+      "bytes": 73945,
+      "path": "central_formal_evaluations/central_epoch6/predictions.all65.manifest.json",
+      "sha256": "d7a446458dd49ba3320e3e5bdc26327defcd4c28aa60fce7880fe58f8921e4af"
+    },
+    {
+      "bytes": 93211,
+      "path": "central_formal_evaluations/central_epoch9/metrics.base_novel_all.json",
+      "sha256": "9079a4ba93f3bd4725c79808b4869c85a53514e8d9580aabbf6cfc58110c9eb4"
+    },
+    {
+      "bytes": 73945,
+      "path": "central_formal_evaluations/central_epoch9/predictions.all65.manifest.json",
+      "sha256": "8779cebe58cfc4beaf4962eaff3312631df21f30a469209ed5e979093fc0edf8"
+    },
+    {
+      "bytes": 268,
+      "path": "disk_after.txt",
+      "sha256": "65f71cd122070d7bd5132f889e1aa5abcf9dd9aa077e268951672e8e88171034"
+    },
+    {
+      "bytes": 566,
+      "path": "logs/central_checkpoint_metadata.json",
+      "sha256": "eea35a296a1c687b16a220e91afcfcebf3ef1dfa3d22451d805984f448e27956"
+    },
+    {
+      "bytes": 97378,
+      "path": "logs/central_epoch0.log",
+      "sha256": "833cabebec795cae2ecb6eda5d84aa93d0b9b5ea0049d9c4d8fc675a7b422ce5"
+    },
+    {
+      "bytes": 97374,
+      "path": "logs/central_epoch3.log",
+      "sha256": "408c688b2fac1b54fc154cebcda2e4bda743ba942255290ee555abed7479b121"
+    },
+    {
+      "bytes": 97812,
+      "path": "logs/central_epoch6.log",
+      "sha256": "16780e748f7ed3cdb6a25d678ba379187a6357a6f574a11c13358d74cc17883d"
+    },
+    {
+      "bytes": 97376,
+      "path": "logs/central_epoch9.log",
+      "sha256": "e231ed27a68c6553736b95b6bf76b8dd7c6dbd563d1f9c77cc41c5850002598d"
+    },
+    {
+      "bytes": 268,
+      "path": "logs/disk_before.txt",
+      "sha256": "49d6e9946acdf8df61d576a6ea367d997fa315d447de367682e08c68a5763136"
+    },
+    {
+      "bytes": 108,
+      "path": "logs/gpus.txt",
+      "sha256": "debb0eab890786f9a30ceb256f988772d2fa1fcb1a060d2af7f0f2a2db10e1eb"
+    },
+    {
+      "bytes": 1242,
+      "path": "logs/input_sha256.txt",
+      "sha256": "8c93fcb5b92c28df0892e5bcbcb61d007867d3e4c08131ca0864732716112a04"
+    },
+    {
+      "bytes": 3386,
+      "path": "logs/report.log",
+      "sha256": "23ce9b2fc6951f7dd409ce711d3585812bb87e1441130853a63a4be7063d5d86"
+    },
+    {
+      "bytes": 310303,
+      "path": "p0_4_adjusted_association.png",
+      "sha256": "20af29ab67b35e0c267e15a1984a7a7aad683615a851422e85935d2bff61cdbc"
+    },
+    {
+      "bytes": 18719,
+      "path": "p0_4_checkpoint_table.csv",
+      "sha256": "317db1ea31b715c0daa6cb5c63b4b4e458174e497f9a0b064931cf25cd6e73f1"
+    },
+    {
+      "bytes": 12552,
+      "path": "p0_4_correlations.csv",
+      "sha256": "7d94553a616a2739a03e79ed27df24337151122827f710e6c70dfae27f2a2513"
+    },
+    {
+      "bytes": 35284,
+      "path": "p0_4_matched_pairs.csv",
+      "sha256": "ec1749ca2f8d492e149c7021793d7c0697c975ba9910cb0572ac2f2b2caef7ef"
+    },
+    {
+      "bytes": 27184,
+      "path": "p0_4_regressions.csv",
+      "sha256": "cc3ef005f572fac3f55f7effbc25ce2015417cbfab57a828cb254eb4b4c38060"
+    },
+    {
+      "bytes": 100113,
+      "path": "p0_4_summary.json",
+      "sha256": "35befe6db48702028c1f8ba3f1617ea015576ae8e2e583f353d4eaf6f0e20794"
+    }
+  ],
+  "root": "${OVOD_FL_RESULTS}/p0_confounder_association_v1/job_295229",
+  "status": "PASS",
+  "total_bytes": 1573182
+}

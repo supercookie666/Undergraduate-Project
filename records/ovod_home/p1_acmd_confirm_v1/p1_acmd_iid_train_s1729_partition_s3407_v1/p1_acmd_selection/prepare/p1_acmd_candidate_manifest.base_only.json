@@ -1,0 +1,166 @@
+{
+  "adaptation_threshold": 0.05182861930904208,
+  "base80_earliest_checkpoint_id": "iid_r01",
+  "candidates": [
+    {
+      "base_adaptation": 0.053855577046300396,
+      "base_ap50": 0.6198422818331896,
+      "checkpoint_id": "iid_r01",
+      "checkpoint_sha256": "d33266732a5675e004aa7af9b658690bd8a9081c1b97a0cff750521f6fd58c33",
+      "eligible_acmd80": true,
+      "formal_report_sha256": "bc0204fd76be25db8d2edf2fdec328743482307e2999c153bfcd2445676e1de3",
+      "round": 1,
+      "trajectory": "iid"
+    },
+    {
+      "base_adaptation": 0.059902477019405764,
+      "base_ap50": 0.6258891818062949,
+      "checkpoint_id": "iid_r02",
+      "checkpoint_sha256": "22b475c2a9d61dc36be0688517c3f9ebb26c879709dc286922b7ac81e978ab77",
+      "eligible_acmd80": true,
+      "formal_report_sha256": "39f9f03442cab72d739228859b66e7f9ee408c04a29e2168c7cf85ae62fe1477",
+      "round": 2,
+      "trajectory": "iid"
+    },
+    {
+      "base_adaptation": 0.0647857741363026,
+      "base_ap50": 0.6307724789231918,
+      "checkpoint_id": "iid_r03",
+      "checkpoint_sha256": "aeac018303e31b58793fd6c8572679c345c44da5c0e83708ecf383eb88b24cdc",
+      "eligible_acmd80": true,
+      "formal_report_sha256": "7e667975866545bb3feb6914a998f04455dac3db59f501641f71279a9ee09d3a",
+      "round": 3,
+      "trajectory": "iid"
+    },
+    {
+      "base_adaptation": 0.06402455991139444,
+      "base_ap50": 0.6300112646982836,
+      "checkpoint_id": "iid_r04",
+      "checkpoint_sha256": "418f94c326bed09bdf3f0ff24b7f977170e0148446ebe62f043b91bf0c366f07",
+      "eligible_acmd80": true,
+      "formal_report_sha256": "d8fb96af4ffeb28c381508d28a116fbf5200282efca4cc1c22dc9685c78eb5f7",
+      "round": 4,
+      "trajectory": "iid"
+    },
+    {
+      "base_adaptation": 0.0635660388663466,
+      "base_ap50": 0.6295527436532358,
+      "checkpoint_id": "iid_r05",
+      "checkpoint_sha256": "8951d04032a1ba621de0cb93f5cd6608069660372d839348af62efff684f4c35",
+      "eligible_acmd80": true,
+      "formal_report_sha256": "644fec3456188956b358f26b66745ef6d8d05c89b101eb026effb78f397913eb",
+      "round": 5,
+      "trajectory": "iid"
+    },
+    {
+      "base_adaptation": 0.06066169361363971,
+      "base_ap50": 0.6266483984005289,
+      "checkpoint_id": "iid_r06",
+      "checkpoint_sha256": "2820b1c3dd2ad278a2ec25545e103e530fb00cabc8f9fc0cf1ff71e3914c864d",
+      "eligible_acmd80": true,
+      "formal_report_sha256": "c407c26b80239f2d76898ee1bb49b6a43c15302db3d8b980e4444c9c5038b533",
+      "round": 6,
+      "trajectory": "iid"
+    },
+    {
+      "base_adaptation": 0.06165688956072557,
+      "base_ap50": 0.6276435943476147,
+      "checkpoint_id": "iid_r07",
+      "checkpoint_sha256": "7969e003a294facd7d55734324224dfae3a786ff5190dc304149625da43fcbc3",
+      "eligible_acmd80": true,
+      "formal_report_sha256": "a435abce7af78f2ebf0f55cb4b1571b46bcbab3f6113a9c08d87e6019d9879c2",
+      "round": 7,
+      "trajectory": "iid"
+    },
+    {
+      "base_adaptation": 0.06051578405884461,
+      "base_ap50": 0.6265024888457338,
+      "checkpoint_id": "iid_r08",
+      "checkpoint_sha256": "3450f74424d8d95af1b94976266907e84d341efaeaded011bfab428e912819a6",
+      "eligible_acmd80": true,
+      "formal_report_sha256": "42c552be3c1a249bb59132ceab8e11ee51a9923601ebe1b94a21d9d93109ea81",
+      "round": 8,
+      "trajectory": "iid"
+    },
+    {
+      "base_adaptation": 0.05812381339127293,
+      "base_ap50": 0.6241105181781621,
+      "checkpoint_id": "iid_r09",
+      "checkpoint_sha256": "62a6be1ff7aeafdeec269eadbc81f1e41c927c0fb5f4d44945ba3f865a5ef49e",
+      "eligible_acmd80": true,
+      "formal_report_sha256": "117193218400629571560cc00e50f5500a2c524e46c1b9b860249826329e19d6",
+      "round": 9,
+      "trajectory": "iid"
+    },
+    {
+      "base_adaptation": 0.053470951794330035,
+      "base_ap50": 0.6194576565812192,
+      "checkpoint_id": "iid_r10",
+      "checkpoint_sha256": "a55d3e0c81395f03e0f8fd9e5445aa93a7559cd395fdc35c8516260d1b05ead6",
+      "eligible_acmd80": true,
+      "formal_report_sha256": "85bd07291b81b771f1c9f0f390b9b663c07e20e252b958bdfdbe5908c12673bb",
+      "round": 10,
+      "trajectory": "iid"
+    },
+    {
+      "base_adaptation": 0.0517759221935693,
+      "base_ap50": 0.6177626269804585,
+      "checkpoint_id": "iid_r11",
+      "checkpoint_sha256": "220e1bf750770b306c5cf355f03ebcf6ad5a393f65e9021a91c364ab4afc4597",
+      "eligible_acmd80": false,
+      "formal_report_sha256": "f72b03315380214906a2ac3ff28cc5170fd6f2f553ea1cc85eba0c43a35a5473",
+      "round": 11,
+      "trajectory": "iid"
+    },
+    {
+      "base_adaptation": 0.048298410317951346,
+      "base_ap50": 0.6142851151048405,
+      "checkpoint_id": "iid_r12",
+      "checkpoint_sha256": "24243d80aafa2728dd04f69c14b4df74df40b3f8b8c710b013a60d4385d08e3c",
+      "eligible_acmd80": false,
+      "formal_report_sha256": "08294b65516340767143e94637ece7333b03ec9d887ebacfabb0f7c5c49ac811",
+      "round": 12,
+      "trajectory": "iid"
+    }
+  ],
+  "created_unix": 1787549042.4988043,
+  "eligible_checkpoint_ids": [
+    "iid_r01",
+    "iid_r02",
+    "iid_r03",
+    "iid_r04",
+    "iid_r05",
+    "iid_r06",
+    "iid_r07",
+    "iid_r08",
+    "iid_r09",
+    "iid_r10"
+  ],
+  "fixed_round_checkpoint_id": "iid_r02",
+  "frozen_payload_sha256": "88465d13d3bbd64649c9fb9b8e266e472e54afae3ec9b4b83655cf3c23c5ec73",
+  "kind": "p1_2_acmd80_base_only_candidate_manifest",
+  "peak_base_adaptation": 0.0647857741363026,
+  "retention_fraction": 0.8,
+  "round_count": 12,
+  "schema_version": 1,
+  "selector_field_whitelist": [
+    "checkpoint_id",
+    "trajectory",
+    "round",
+    "checkpoint_sha256",
+    "base_ap50",
+    "base_adaptation",
+    "eligible_acmd80"
+  ],
+  "source_sha256": {
+    "analysis_code": "b0846f5b65bdde50edace992c05375c7c347b965f6062e2223aa97730241e502",
+    "base_projection": "7f8fa76f6efa5cd1f00a50938d9cf4dcc108d04b85fca6e45bb049226f2f5750",
+    "p0_3_inventory_template": "f20489576fd2d5f642078e215408d32cb80a51e423c45d587a87994b59c55cbf",
+    "run_manifest": "88340b0d222ade7d2d6e1e398ef49224a470c3ded89792977b72ec7f8ef9ebf7",
+    "zero_shot_formal_report": "a659e4f44b5b5009c1980a9a03acd39035c7e6cc93726d89d7a95c778d3f7d2a"
+  },
+  "status": "LOCKED_BASE_ONLY_BEFORE_DRIFT_SELECTION",
+  "training_seed": 1729,
+  "trajectory": "iid",
+  "zero_shot_base_ap50": 0.5659867047868892
+}

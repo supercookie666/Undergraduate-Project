@@ -1,0 +1,9 @@
+{
+  "files": [
+    "p0_2_novel_pipeline.png",
+    "p0_2_semantic_vs_calibration.png",
+    "p0_2_per_class_top1_drop.png",
+    "p0_2_novel_size_robustness.png"
+  ],
+  "status": "PASS"
+}

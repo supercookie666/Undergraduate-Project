@@ -1,0 +1,693 @@
+{
+  "schema_version": 1,
+  "status": "complete",
+  "method": "gated",
+  "title": "Prompt-aware Gated Residual YOLOE",
+  "description": "Frozen original YOLOE plus zero-initialized P3/P4/P5 and text residuals. A learned text-embedding gate is trained from Model-189 positive anchors and COCO/miniLVIS negative anchors to route each arbitrary prompt independently.",
+  "configuration": {
+    "model": "YOLOE-v8l-seg-det",
+    "target_dataset": "Stanford Cars Model-189",
+    "target_granularity": "model",
+    "target_classes": 189,
+    "prompt_mode": "text",
+    "arbitrary_vocabulary_without_retraining": true,
+    "epochs": 60,
+    "batch": 64,
+    "gpus": 1,
+    "optimizer": "AdamW",
+    "lr0_high": 0.001,
+    "lr0_low": 0.0,
+    "lrf": 0.01,
+    "weight_decay": 0.0005,
+    "warmup_epochs": 1.0,
+    "warmup_bias_lr": 0.0,
+    "evaluation_period": 5,
+    "original_yoloe_frozen": true,
+    "batchnorm_buffers_frozen": true,
+    "trainable_parameter_count": 919553,
+    "frozen_parameter_count": 51165430,
+    "trainable_parameter_names": [
+      "retention_prompt_gate.0.bias",
+      "retention_prompt_gate.0.weight",
+      "retention_prompt_gate.2.bias",
+      "retention_prompt_gate.2.weight",
+      "retention_text_high.bias",
+      "retention_text_high.weight",
+      "retention_visual_high.0.bias",
+      "retention_visual_high.0.weight",
+      "retention_visual_high.1.bias",
+      "retention_visual_high.1.weight",
+      "retention_visual_high.2.bias",
+      "retention_visual_high.2.weight"
+    ],
+    "lambda_zil": 0.0,
+    "lambda_gate": 0.25,
+    "gate_threshold": 0.5,
+    "gate_training_vocab_per_step": 64,
+    "zira_scale_initial": null,
+    "zira_zero_interference_loss": null,
+    "lambda_kd": 0.0,
+    "kd_temperature": 2.0,
+    "kd_topk": 128,
+    "kd_class_anchor_selection": "top-k teacher-confidence locations per pyramid level",
+    "kd_localization_response": "raw DFL distribution logits at the same top-k locations",
+    "source_dataset": null,
+    "source_batch": 0,
+    "source_vocab_size": 0,
+    "general_vocabulary_size": 1232,
+    "retention_protocol_scope": "transductive_known_benchmark_vocabularies",
+    "retention_vocabulary_anchors": [
+      "COCO categories",
+      "miniLVIS categories"
+    ],
+    "unseen_vocabulary_claim": false,
+    "future_fl_aggregation": "FedAvg additive residual and router tensors",
+    "seed": 3407
+  },
+  "input_checkpoint": {
+    "path": "${YOLOE_REPO}/yoloe-v8l-seg-det.pt",
+    "sha256": "654db9322833dcd3b71893938edb181500fe17abb381d1b37d25c2b823fa6c4a",
+    "state_sha256": "cb6532a74d8f1447c5a8003ceb7d54c30450dc97bf99bb03e6c331c9a7084679",
+    "head": {
+      "python_object_id": 22953621151872,
+      "class": "ultralytics.nn.modules.head.YOLOEDetect",
+      "embed": 512,
+      "nc": 80,
+      "is_fused": false,
+      "reprta_class": "Residual",
+      "has_lrpc": false,
+      "cv3_out_channels": [
+        512,
+        512,
+        512
+      ],
+      "parameter_shapes": {
+        "cv2.0.0.conv.weight": [
+          64,
+          256,
+          3,
+          3
+        ],
+        "cv2.0.0.bn.weight": [
+          64
+        ],
+        "cv2.0.0.bn.bias": [
+          64
+        ],
+        "cv2.0.1.conv.weight": [
+          64,
+          64,
+          3,
+          3
+        ],
+        "cv2.0.1.bn.weight": [
+          64
+        ],
+        "cv2.0.1.bn.bias": [
+          64
+        ],
+        "cv2.0.2.weight": [
+          64,
+          64,
+          1,
+          1
+        ],
+        "cv2.0.2.bias": [
+          64
+        ],
+        "cv2.1.0.conv.weight": [
+          64,
+          512,
+          3,
+          3
+        ],
+        "cv2.1.0.bn.weight": [
+          64
+        ],
+        "cv2.1.0.bn.bias": [
+          64
+        ],
+        "cv2.1.1.conv.weight": [
+          64,
+          64,
+          3,
+          3
+        ],
+        "cv2.1.1.bn.weight": [
+          64
+        ],
+        "cv2.1.1.bn.bias": [
+          64
+        ],
+        "cv2.1.2.weight": [
+          64,
+          64,
+          1,
+          1
+        ],
+        "cv2.1.2.bias": [
+          64
+        ],
+        "cv2.2.0.conv.weight": [
+          64,
+          512,
+          3,
+          3
+        ],
+        "cv2.2.0.bn.weight": [
+          64
+        ],
+        "cv2.2.0.bn.bias": [
+          64
+        ],
+        "cv2.2.1.conv.weight": [
+          64,
+          64,
+          3,
+          3
+        ],
+        "cv2.2.1.bn.weight": [
+          64
+        ],
+        "cv2.2.1.bn.bias": [
+          64
+        ],
+        "cv2.2.2.weight": [
+          64,
+          64,
+          1,
+          1
+        ],
+        "cv2.2.2.bias": [
+          64
+        ],
+        "cv3.0.0.conv.weight": [
+          256,
+          256,
+          3,
+          3
+        ],
+        "cv3.0.0.bn.weight": [
+          256
+        ],
+        "cv3.0.0.bn.bias": [
+          256
+        ],
+        "cv3.0.1.conv.weight": [
+          256,
+          256,
+          3,
+          3
+        ],
+        "cv3.0.1.bn.weight": [
+          256
+        ],
+        "cv3.0.1.bn.bias": [
+          256
+        ],
+        "cv3.0.2.weight": [
+          512,
+          256,
+          1,
+          1
+        ],
+        "cv3.0.2.bias": [
+          512
+        ],
+        "cv3.1.0.conv.weight": [
+          256,
+          512,
+          3,
+          3
+        ],
+        "cv3.1.0.bn.weight": [
+          256
+        ],
+        "cv3.1.0.bn.bias": [
+          256
+        ],
+        "cv3.1.1.conv.weight": [
+          256,
+          256,
+          3,
+          3
+        ],
+        "cv3.1.1.bn.weight": [
+          256
+        ],
+        "cv3.1.1.bn.bias": [
+          256
+        ],
+        "cv3.1.2.weight": [
+          512,
+          256,
+          1,
+          1
+        ],
+        "cv3.1.2.bias": [
+          512
+        ],
+        "cv3.2.0.conv.weight": [
+          256,
+          512,
+          3,
+          3
+        ],
+        "cv3.2.0.bn.weight": [
+          256
+        ],
+        "cv3.2.0.bn.bias": [
+          256
+        ],
+        "cv3.2.1.conv.weight": [
+          256,
+          256,
+          3,
+          3
+        ],
+        "cv3.2.1.bn.weight": [
+          256
+        ],
+        "cv3.2.1.bn.bias": [
+          256
+        ],
+        "cv3.2.2.weight": [
+          512,
+          256,
+          1,
+          1
+        ],
+        "cv3.2.2.bias": [
+          512
+        ],
+        "dfl.conv.weight": [
+          1,
+          16,
+          1,
+          1
+        ],
+        "cv4.0.bias": [
+          1
+        ],
+        "cv4.0.logit_scale": [],
+        "cv4.0.norm.weight": [
+          512
+        ],
+        "cv4.0.norm.bias": [
+          512
+        ],
+        "cv4.1.bias": [
+          1
+        ],
+        "cv4.1.logit_scale": [],
+        "cv4.1.norm.weight": [
+          512
+        ],
+        "cv4.1.norm.bias": [
+          512
+        ],
+        "cv4.2.bias": [
+          1
+        ],
+        "cv4.2.logit_scale": [],
+        "cv4.2.norm.weight": [
+          512
+        ],
+        "cv4.2.norm.bias": [
+          512
+        ],
+        "reprta.m.w12.weight": [
+          2048,
+          512
+        ],
+        "reprta.m.w12.bias": [
+          2048
+        ],
+        "reprta.m.w3.weight": [
+          512,
+          1024
+        ],
+        "reprta.m.w3.bias": [
+          512
+        ],
+        "savpe.cv1.0.0.conv.weight": [
+          256,
+          256,
+          3,
+          3
+        ],
+        "savpe.cv1.0.0.bn.weight": [
+          256
+        ],
+        "savpe.cv1.0.0.bn.bias": [
+          256
+        ],
+        "savpe.cv1.0.1.conv.weight": [
+          256,
+          256,
+          3,
+          3
+        ],
+        "savpe.cv1.0.1.bn.weight": [
+          256
+        ],
+        "savpe.cv1.0.1.bn.bias": [
+          256
+        ],
+        "savpe.cv1.1.0.conv.weight": [
+          256,
+          512,
+          3,
+          3
+        ],
+        "savpe.cv1.1.0.bn.weight": [
+          256
+        ],
+        "savpe.cv1.1.0.bn.bias": [
+          256
+        ],
+        "savpe.cv1.1.1.conv.weight": [
+          256,
+          256,
+          3,
+          3
+        ],
+        "savpe.cv1.1.1.bn.weight": [
+          256
+        ],
+        "savpe.cv1.1.1.bn.bias": [
+          256
+        ],
+        "savpe.cv1.2.0.conv.weight": [
+          256,
+          512,
+          3,
+          3
+        ],
+        "savpe.cv1.2.0.bn.weight": [
+          256
+        ],
+        "savpe.cv1.2.0.bn.bias": [
+          256
+        ],
+        "savpe.cv1.2.1.conv.weight": [
+          256,
+          256,
+          3,
+          3
+        ],
+        "savpe.cv1.2.1.bn.weight": [
+          256
+        ],
+        "savpe.cv1.2.1.bn.bias": [
+          256
+        ],
+        "savpe.cv2.0.0.conv.weight": [
+          256,
+          256,
+          1,
+          1
+        ],
+        "savpe.cv2.0.0.bn.weight": [
+          256
+        ],
+        "savpe.cv2.0.0.bn.bias": [
+          256
+        ],
+        "savpe.cv2.1.0.conv.weight": [
+          256,
+          512,
+          1,
+          1
+        ],
+        "savpe.cv2.1.0.bn.weight": [
+          256
+        ],
+        "savpe.cv2.1.0.bn.bias": [
+          256
+        ],
+        "savpe.cv2.2.0.conv.weight": [
+          256,
+          512,
+          1,
+          1
+        ],
+        "savpe.cv2.2.0.bn.weight": [
+          256
+        ],
+        "savpe.cv2.2.0.bn.bias": [
+          256
+        ],
+        "savpe.cv3.weight": [
+          512,
+          768,
+          1,
+          1
+        ],
+        "savpe.cv3.bias": [
+          512
+        ],
+        "savpe.cv4.weight": [
+          16,
+          768,
+          3,
+          3
+        ],
+        "savpe.cv4.bias": [
+          16
+        ],
+        "savpe.cv5.weight": [
+          16,
+          1,
+          3,
+          3
+        ],
+        "savpe.cv5.bias": [
+          16
+        ],
+        "savpe.cv6.0.conv.weight": [
+          16,
+          32,
+          3,
+          3
+        ],
+        "savpe.cv6.0.bn.weight": [
+          16
+        ],
+        "savpe.cv6.0.bn.bias": [
+          16
+        ],
+        "savpe.cv6.1.weight": [
+          16,
+          16,
+          3,
+          3
+        ],
+        "savpe.cv6.1.bias": [
+          16
+        ]
+      }
+    }
+  },
+  "embedding_cache": {
+    "path": "${YOLOE_REPO}/tools/mobileclip:blt/train_label_embeddings.pt",
+    "sha256": "915fbf7d46f3112e6e0f9466093c59703136206788370dfe8f2228826dfa3180",
+    "aliases": 1423,
+    "added": [],
+    "width": 512
+  },
+  "zero_shot_AP50": {
+    "model189": 0.005493405281868127,
+    "coco": 0.5777005702273139,
+    "minilvis": 0.27530320218957377
+  },
+  "evaluated_epochs": [
+    5,
+    10,
+    15,
+    20,
+    25,
+    30,
+    35,
+    40,
+    45,
+    50,
+    55,
+    58,
+    60
+  ],
+  "best_harmonic": {
+    "epoch": 60,
+    "checkpoint_sha256": "92280812f3fe26ffe49ede458c16a34e272acdbd64572ebfcd0e3d35c33ec259",
+    "model189_AP": 0.19736581084806254,
+    "model189_AP50": 0.20818391473314266,
+    "model189_AP75": 0.20718111397312747,
+    "coco_AP": 0.4151621148898547,
+    "coco_AP50": 0.5777005702273139,
+    "coco_AP75": 0.45445567444111373,
+    "minilvis_AP": 0.19736078192125767,
+    "minilvis_AP50": 0.27530320218957377,
+    "minilvis_AP75": 0.20902833425148945,
+    "H_model189_coco_AP50": 0.3060703412653389,
+    "H_model189_minilvis_AP50": 0.2370846972518473,
+    "H_all_AP50": 0.2950779701001882,
+    "model189_adaptation_AP50": 0.20269050945127454,
+    "coco_forgetting_AP50": 0.0,
+    "minilvis_forgetting_AP50": 0.0,
+    "coco_retention_ratio": 1.0,
+    "minilvis_retention_ratio": 1.0,
+    "general_metrics_source": "measured",
+    "model189_gate_adapted_classes": 189,
+    "model189_gate_frozen_base_classes": 0,
+    "model189_gate_probability_mean": 0.99998539686203,
+    "coco_gate_adapted_classes": 0,
+    "coco_gate_frozen_base_classes": 80,
+    "coco_gate_probability_mean": 3.640556678874418e-05,
+    "minilvis_gate_adapted_classes": 0,
+    "minilvis_gate_frozen_base_classes": 1203,
+    "minilvis_gate_probability_mean": 2.7460288038128056e-05,
+    "aux_zil": 1.4380469228707107,
+    "aux_kd_total": 0.0,
+    "aux_kd_cls": 0.0,
+    "aux_kd_dfl_response": 0.0,
+    "aux_weighted_zil": 0.0,
+    "aux_weighted_kd": 0.0,
+    "aux_detection_loss": 176.7982856900084,
+    "aux_combined_loss": 176.79871832155715,
+    "aux_gate_loss": 2.7125005723135865e-05,
+    "aux_weighted_gate": 6.781251430783966e-06
+  },
+  "best_model189": {
+    "epoch": 60,
+    "checkpoint_sha256": "92280812f3fe26ffe49ede458c16a34e272acdbd64572ebfcd0e3d35c33ec259",
+    "model189_AP": 0.19736581084806254,
+    "model189_AP50": 0.20818391473314266,
+    "model189_AP75": 0.20718111397312747,
+    "coco_AP": 0.4151621148898547,
+    "coco_AP50": 0.5777005702273139,
+    "coco_AP75": 0.45445567444111373,
+    "minilvis_AP": 0.19736078192125767,
+    "minilvis_AP50": 0.27530320218957377,
+    "minilvis_AP75": 0.20902833425148945,
+    "H_model189_coco_AP50": 0.3060703412653389,
+    "H_model189_minilvis_AP50": 0.2370846972518473,
+    "H_all_AP50": 0.2950779701001882,
+    "model189_adaptation_AP50": 0.20269050945127454,
+    "coco_forgetting_AP50": 0.0,
+    "minilvis_forgetting_AP50": 0.0,
+    "coco_retention_ratio": 1.0,
+    "minilvis_retention_ratio": 1.0,
+    "general_metrics_source": "measured",
+    "model189_gate_adapted_classes": 189,
+    "model189_gate_frozen_base_classes": 0,
+    "model189_gate_probability_mean": 0.99998539686203,
+    "coco_gate_adapted_classes": 0,
+    "coco_gate_frozen_base_classes": 80,
+    "coco_gate_probability_mean": 3.640556678874418e-05,
+    "minilvis_gate_adapted_classes": 0,
+    "minilvis_gate_frozen_base_classes": 1203,
+    "minilvis_gate_probability_mean": 2.7460288038128056e-05,
+    "aux_zil": 1.4380469228707107,
+    "aux_kd_total": 0.0,
+    "aux_kd_cls": 0.0,
+    "aux_kd_dfl_response": 0.0,
+    "aux_weighted_zil": 0.0,
+    "aux_weighted_kd": 0.0,
+    "aux_detection_loss": 176.7982856900084,
+    "aux_combined_loss": 176.79871832155715,
+    "aux_gate_loss": 2.7125005723135865e-05,
+    "aux_weighted_gate": 6.781251430783966e-06
+  },
+  "best_model189_with_both_retention_at_least_80pct": {
+    "epoch": 60,
+    "checkpoint_sha256": "92280812f3fe26ffe49ede458c16a34e272acdbd64572ebfcd0e3d35c33ec259",
+    "model189_AP": 0.19736581084806254,
+    "model189_AP50": 0.20818391473314266,
+    "model189_AP75": 0.20718111397312747,
+    "coco_AP": 0.4151621148898547,
+    "coco_AP50": 0.5777005702273139,
+    "coco_AP75": 0.45445567444111373,
+    "minilvis_AP": 0.19736078192125767,
+    "minilvis_AP50": 0.27530320218957377,
+    "minilvis_AP75": 0.20902833425148945,
+    "H_model189_coco_AP50": 0.3060703412653389,
+    "H_model189_minilvis_AP50": 0.2370846972518473,
+    "H_all_AP50": 0.2950779701001882,
+    "model189_adaptation_AP50": 0.20269050945127454,
+    "coco_forgetting_AP50": 0.0,
+    "minilvis_forgetting_AP50": 0.0,
+    "coco_retention_ratio": 1.0,
+    "minilvis_retention_ratio": 1.0,
+    "general_metrics_source": "measured",
+    "model189_gate_adapted_classes": 189,
+    "model189_gate_frozen_base_classes": 0,
+    "model189_gate_probability_mean": 0.99998539686203,
+    "coco_gate_adapted_classes": 0,
+    "coco_gate_frozen_base_classes": 80,
+    "coco_gate_probability_mean": 3.640556678874418e-05,
+    "minilvis_gate_adapted_classes": 0,
+    "minilvis_gate_frozen_base_classes": 1203,
+    "minilvis_gate_probability_mean": 2.7460288038128056e-05,
+    "aux_zil": 1.4380469228707107,
+    "aux_kd_total": 0.0,
+    "aux_kd_cls": 0.0,
+    "aux_kd_dfl_response": 0.0,
+    "aux_weighted_zil": 0.0,
+    "aux_weighted_kd": 0.0,
+    "aux_detection_loss": 176.7982856900084,
+    "aux_combined_loss": 176.79871832155715,
+    "aux_gate_loss": 2.7125005723135865e-05,
+    "aux_weighted_gate": 6.781251430783966e-06
+  },
+  "selected_checkpoints": {
+    "best_harmonic": "${YOLOE_FRAMEWORK_ROOT}/stanford_car/results/central_retention60/prompt_gated_residual/selected_checkpoints/best_harmonic_epoch60.pt",
+    "best_model189": "${YOLOE_FRAMEWORK_ROOT}/stanford_car/results/central_retention60/prompt_gated_residual/selected_checkpoints/best_harmonic_epoch60.pt",
+    "final_epoch60": "${YOLOE_FRAMEWORK_ROOT}/stanford_car/results/central_retention60/prompt_gated_residual/selected_checkpoints/best_harmonic_epoch60.pt",
+    "best_retention80": "${YOLOE_FRAMEWORK_ROOT}/stanford_car/results/central_retention60/prompt_gated_residual/selected_checkpoints/best_harmonic_epoch60.pt"
+  },
+  "frozen_original_audit": {
+    "status": "pass_bit_exact",
+    "stage": "custom_model_train_start_vs_train_end",
+    "original_tensors_checked": 688,
+    "original_tensors_missing": 0,
+    "original_tensors_extra": 0,
+    "original_tensors_changed": 0
+  },
+  "serialized_checkpoint_audit": {
+    "status": "pass_with_serialization_tolerance",
+    "purpose": "secondary check after checkpoint half-precision serialization",
+    "rtol": 0.001,
+    "atol": 0.001,
+    "original_tensors_checked": 688,
+    "original_tensors_missing": 0,
+    "original_tensors_changed": 0,
+    "adapter_tensors": 12,
+    "adapter_state_names": [
+      "retention_prompt_gate.0.bias",
+      "retention_prompt_gate.0.weight",
+      "retention_prompt_gate.2.bias",
+      "retention_prompt_gate.2.weight",
+      "retention_text_high.bias",
+      "retention_text_high.weight",
+      "retention_visual_high.0.bias",
+      "retention_visual_high.0.weight",
+      "retention_visual_high.1.bias",
+      "retention_visual_high.1.weight",
+      "retention_visual_high.2.bias",
+      "retention_visual_high.2.weight"
+    ]
+  },
+  "prompt_router": {
+    "type": "learned_text_embedding_gate",
+    "threshold": 0.5,
+    "positive_anchor_vocabulary_size": 191,
+    "negative_anchor_vocabulary_size": 1232,
+    "routing_and_general_AP": "measured independently at every retained epoch"
+  },
+  "files": {
+    "curve": "${YOLOE_FRAMEWORK_ROOT}/stanford_car/results/central_retention60/prompt_gated_residual/central_retention_curve.csv",
+    "training_curve": "${YOLOE_FRAMEWORK_ROOT}/stanford_car/results/central_retention60/prompt_gated_residual/ultralytics_results.csv",
+    "auxiliary_curve": "${YOLOE_FRAMEWORK_ROOT}/stanford_car/results/central_retention60/prompt_gated_residual/retention_aux.csv",
+    "evaluations": "${YOLOE_FRAMEWORK_ROOT}/stanford_car/results/central_retention60/prompt_gated_residual/periodic_evaluations"
+  }
+}

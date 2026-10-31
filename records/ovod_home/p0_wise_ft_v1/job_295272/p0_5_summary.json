@@ -1,0 +1,651 @@
+{
+  "analysis_code": {
+    "path": "${YOLOE_FRAMEWORK_ROOT}/OVOD/scripts/p0_wise_ft_report.py",
+    "sha256": "d9043a49f1f18c2d24504c4a350072995b94bd756fb6430f5b18cb1c61ff3d7d"
+  },
+  "created_unix": 1787532610.2595825,
+  "decision": "INCONCLUSIVE",
+  "decision_details": {
+    "claim_boundary": "single-seed descriptive mechanism/intervention screening; not causal proof",
+    "decision": "INCONCLUSIVE",
+    "interpretation": "The two endpoint paths or matched-Base comparisons disagree; no expensive controller should be trained from this single-seed screen.",
+    "per_path": [
+      {
+        "all_interior_dominated": false,
+        "direction_pass": true,
+        "matched_pareto_candidate_ids": [
+          "central_a050",
+          "central_a075"
+        ],
+        "matched_pareto_pass": true,
+        "path": "central",
+        "retention_candidate_ids": [
+          "central_a050",
+          "central_a075"
+        ],
+        "retention_target_pass": true
+      },
+      {
+        "all_interior_dominated": false,
+        "direction_pass": true,
+        "matched_pareto_candidate_ids": [],
+        "matched_pareto_pass": false,
+        "path": "iid",
+        "retention_candidate_ids": [
+          "iid_a050",
+          "iid_a075"
+        ],
+        "retention_target_pass": true
+      }
+    ],
+    "thresholds": {
+      "base_adaptation_retained_fraction": 0.8,
+      "endpoint_forgetting_reduction_fraction": 0.3,
+      "novel_ap50_practical_margin": 0.005,
+      "primary_base_caliper": 0.002,
+      "required_concordant_edges_of_four": 3,
+      "rho": 0.9
+    }
+  },
+  "design": {
+    "alpha_selected_before_metrics": true,
+    "alphas": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "base_calipers": [
+      0.001,
+      0.002,
+      0.005
+    ],
+    "bootstrap_replicates": 2000,
+    "bootstrap_seed": 3407,
+    "causal_claim_permitted": false,
+    "early_stop_comparator": "same-path saved checkpoints plus zero-shot",
+    "k_values": [
+      50,
+      100,
+      300
+    ],
+    "new_interior_evaluations": 6,
+    "paths": [
+      "central",
+      "iid"
+    ],
+    "reused_endpoints": 4,
+    "single_training_seed": true
+  },
+  "elapsed_seconds_before_wandb": 2.495283842086792,
+  "kind": "p0_5_wise_ft_diagnostic",
+  "limitations": [
+    "One training seed; alpha points are not independent training replicates.",
+    "Image bootstrap intervals measure evaluation-subset uncertainty only.",
+    "WiSE interpolation is a fixed-endpoint intervention diagnostic, not causal proof.",
+    "Novel AP50 is used for scientific analysis and was not used to add alpha points."
+  ],
+  "next_stage": "P0-6 integrated GO/PIVOT/STOP decision",
+  "outputs": {
+    "correlations": "p0_5_correlations.csv",
+    "early_stop_frontiers": "p0_5_early_stop_frontiers.csv",
+    "figure": "p0_5_wise_curves.png",
+    "pareto_matches": "p0_5_pareto_matches.csv",
+    "points": "p0_5_wise_points.csv",
+    "report": "P0_5_WISE_FT_REPORT.md"
+  },
+  "p0_4_decision": "INCONCLUSIVE",
+  "provenance": {
+    "endpoints_reused": {
+      "central": {
+        "endpoint_checkpoint_sha256": "80fe08b377cc965f54f86d15cff3879c8392072376a36e1e77420eb2f53feae2",
+        "endpoint_id": "central_final",
+        "zero_shot_checkpoint_sha256": "654db9322833dcd3b71893938edb181500fe17abb381d1b37d25c2b823fa6c4a"
+      },
+      "iid": {
+        "endpoint_checkpoint_sha256": "d71bf755ef3ed03789d7c50dcd4057587f71896091567e47780d38acd03207be",
+        "endpoint_id": "iid_r12",
+        "zero_shot_checkpoint_sha256": "654db9322833dcd3b71893938edb181500fe17abb381d1b37d25c2b823fa6c4a"
+      }
+    },
+    "interior": {
+      "central_a025": {
+        "alpha": 0.25,
+        "formal_report": {
+          "checkpoint_sha256": "47deb87a612e862d6b7eca21deec0af66d84cbcaa3b8eeabb314b75c34a8281e",
+          "checks": {
+            "all65_order": true,
+            "all_ap50_valid": true,
+            "all_category_count": true,
+            "all_image_count": true,
+            "annotation_sha": true,
+            "base_ap50_valid": true,
+            "base_category_count": true,
+            "base_image_count": true,
+            "checkpoint_sha": true,
+            "checkpoint_sha_after": true,
+            "class_aware_nms": true,
+            "conf_0001": true,
+            "float32_inference": true,
+            "full_evaluation": true,
+            "images_4836": true,
+            "imgsz_640": true,
+            "iou_07": true,
+            "max_det_300": true,
+            "no_augmentation": true,
+            "novel_ap50_valid": true,
+            "novel_category_count": true,
+            "novel_image_count": true,
+            "prediction_file_retained_during_validation": true,
+            "prediction_file_sha": true,
+            "prediction_sha_recorded": true,
+            "prompt_guard": true,
+            "read_only_guard": true,
+            "single_prediction_set": true,
+            "unfused": true,
+            "vocabulary_all65": true
+          },
+          "path": "/tmp/RESEARCH_USER_ovod_p0_5_295272/p0_wise_ft_295272/formal_evaluations/central_a025/metrics.base_novel_all.json",
+          "prediction_sha256": "623b6b1cc10e895280d8ccf31ebc497a96922d9f645fdb22a78641b4e3240853",
+          "sha256": "9899d5bcaf1e6cb80824371420e9264bb9d61617648488a21c3d9c420223ead9",
+          "status": "VALID"
+        },
+        "path": "central",
+        "student": {
+          "checkpoint_sha256": "47deb87a612e862d6b7eca21deec0af66d84cbcaa3b8eeabb314b75c34a8281e",
+          "checks": {
+            "build_checkpoint_path": true,
+            "build_checkpoint_sha": true,
+            "checkpoint_id": true,
+            "checkpoint_read_only": true,
+            "checkpoint_sha_consistent": true,
+            "current_teacher_manifest": true,
+            "derived_inventory": true,
+            "image_count": true,
+            "image_ids": true,
+            "k_values": true,
+            "kind": true,
+            "learned_read_only": true,
+            "path_prefix": true,
+            "scale_layout": true,
+            "status": true,
+            "teacher_checkpoint": true
+          },
+          "manifest": "/tmp/RESEARCH_USER_ovod_p0_5_295272/p0_wise_ft_295272/students/central_a025/student.manifest.json",
+          "manifest_sha256": "ab416bbe2272c1aac0e15fa3e622ddc1bde6bfd1d18b4430634bc1bbefc26a12",
+          "per_image": "/tmp/RESEARCH_USER_ovod_p0_5_295272/p0_wise_ft_295272/students/central_a025/per_image_drift.csv.gz",
+          "per_image_sha256": "5fc22b1db54f4bcef9dc505702c7cdb7a166a1a882c8562b02fda6da4e41245e"
+        }
+      },
+      "central_a050": {
+        "alpha": 0.5,
+        "formal_report": {
+          "checkpoint_sha256": "08495f290e2b54a81b27f2a5d88dd172e8a7afd1ba98e05d57c830a497a21f80",
+          "checks": {
+            "all65_order": true,
+            "all_ap50_valid": true,
+            "all_category_count": true,
+            "all_image_count": true,
+            "annotation_sha": true,
+            "base_ap50_valid": true,
+            "base_category_count": true,
+            "base_image_count": true,
+            "checkpoint_sha": true,
+            "checkpoint_sha_after": true,
+            "class_aware_nms": true,
+            "conf_0001": true,
+            "float32_inference": true,
+            "full_evaluation": true,
+            "images_4836": true,
+            "imgsz_640": true,
+            "iou_07": true,
+            "max_det_300": true,
+            "no_augmentation": true,
+            "novel_ap50_valid": true,
+            "novel_category_count": true,
+            "novel_image_count": true,
+            "prediction_file_retained_during_validation": true,
+            "prediction_file_sha": true,
+            "prediction_sha_recorded": true,
+            "prompt_guard": true,
+            "read_only_guard": true,
+            "single_prediction_set": true,
+            "unfused": true,
+            "vocabulary_all65": true
+          },
+          "path": "/tmp/RESEARCH_USER_ovod_p0_5_295272/p0_wise_ft_295272/formal_evaluations/central_a050/metrics.base_novel_all.json",
+          "prediction_sha256": "da9efba90074e6b57099fe7a1ceeda752052b9d74fc55d602351715defa42a60",
+          "sha256": "3783e1ecbe05ccc9ef72ef4554d8314f0524367a5b38db53fcf1de045dab04fe",
+          "status": "VALID"
+        },
+        "path": "central",
+        "student": {
+          "checkpoint_sha256": "08495f290e2b54a81b27f2a5d88dd172e8a7afd1ba98e05d57c830a497a21f80",
+          "checks": {
+            "build_checkpoint_path": true,
+            "build_checkpoint_sha": true,
+            "checkpoint_id": true,
+            "checkpoint_read_only": true,
+            "checkpoint_sha_consistent": true,
+            "current_teacher_manifest": true,
+            "derived_inventory": true,
+            "image_count": true,
+            "image_ids": true,
+            "k_values": true,
+            "kind": true,
+            "learned_read_only": true,
+            "path_prefix": true,
+            "scale_layout": true,
+            "status": true,
+            "teacher_checkpoint": true
+          },
+          "manifest": "/tmp/RESEARCH_USER_ovod_p0_5_295272/p0_wise_ft_295272/students/central_a050/student.manifest.json",
+          "manifest_sha256": "d5d1e0d29a69df6ad5b8648b6aabc423317ba65120a1c554d5658ca2850c05bd",
+          "per_image": "/tmp/RESEARCH_USER_ovod_p0_5_295272/p0_wise_ft_295272/students/central_a050/per_image_drift.csv.gz",
+          "per_image_sha256": "732e20d105f8d14a51537b6c545bc581d8591265c44ca0ccc072510d398ac36d"
+        }
+      },
+      "central_a075": {
+        "alpha": 0.75,
+        "formal_report": {
+          "checkpoint_sha256": "60e4886e751c8de65366cb233a9aa130c4ab8418230d61a4dcea4890b79155b2",
+          "checks": {
+            "all65_order": true,
+            "all_ap50_valid": true,
+            "all_category_count": true,
+            "all_image_count": true,
+            "annotation_sha": true,
+            "base_ap50_valid": true,
+            "base_category_count": true,
+            "base_image_count": true,
+            "checkpoint_sha": true,
+            "checkpoint_sha_after": true,
+            "class_aware_nms": true,
+            "conf_0001": true,
+            "float32_inference": true,
+            "full_evaluation": true,
+            "images_4836": true,
+            "imgsz_640": true,
+            "iou_07": true,
+            "max_det_300": true,
+            "no_augmentation": true,
+            "novel_ap50_valid": true,
+            "novel_category_count": true,
+            "novel_image_count": true,
+            "prediction_file_retained_during_validation": true,
+            "prediction_file_sha": true,
+            "prediction_sha_recorded": true,
+            "prompt_guard": true,
+            "read_only_guard": true,
+            "single_prediction_set": true,
+            "unfused": true,
+            "vocabulary_all65": true
+          },
+          "path": "/tmp/RESEARCH_USER_ovod_p0_5_295272/p0_wise_ft_295272/formal_evaluations/central_a075/metrics.base_novel_all.json",
+          "prediction_sha256": "ce5f09e9515bab9165da666736381481031786581263480ce27ec5ed70ac7292",
+          "sha256": "ec34f7ff31fbd50494525e6d5f6345701b89146c1ee224b11f7be954c978739f",
+          "status": "VALID"
+        },
+        "path": "central",
+        "student": {
+          "checkpoint_sha256": "60e4886e751c8de65366cb233a9aa130c4ab8418230d61a4dcea4890b79155b2",
+          "checks": {
+            "build_checkpoint_path": true,
+            "build_checkpoint_sha": true,
+            "checkpoint_id": true,
+            "checkpoint_read_only": true,
+            "checkpoint_sha_consistent": true,
+            "current_teacher_manifest": true,
+            "derived_inventory": true,
+            "image_count": true,
+            "image_ids": true,
+            "k_values": true,
+            "kind": true,
+            "learned_read_only": true,
+            "path_prefix": true,
+            "scale_layout": true,
+            "status": true,
+            "teacher_checkpoint": true
+          },
+          "manifest": "/tmp/RESEARCH_USER_ovod_p0_5_295272/p0_wise_ft_295272/students/central_a075/student.manifest.json",
+          "manifest_sha256": "af7082232680ccdcfdeebcd6a29bbdff57fa7251f2291d4abe39aee3952d1e32",
+          "per_image": "/tmp/RESEARCH_USER_ovod_p0_5_295272/p0_wise_ft_295272/students/central_a075/per_image_drift.csv.gz",
+          "per_image_sha256": "1fd5b3c5d80d6794f1b54fb6084bd4b90926f32c615fdceacbee0657d1d7ac5b"
+        }
+      },
+      "iid_a025": {
+        "alpha": 0.25,
+        "formal_report": {
+          "checkpoint_sha256": "f9f61c94805fc3c8ef000133907237fdbb88502093d810cbe326ad3293a5c02b",
+          "checks": {
+            "all65_order": true,
+            "all_ap50_valid": true,
+            "all_category_count": true,
+            "all_image_count": true,
+            "annotation_sha": true,
+            "base_ap50_valid": true,
+            "base_category_count": true,
+            "base_image_count": true,
+            "checkpoint_sha": true,
+            "checkpoint_sha_after": true,
+            "class_aware_nms": true,
+            "conf_0001": true,
+            "float32_inference": true,
+            "full_evaluation": true,
+            "images_4836": true,
+            "imgsz_640": true,
+            "iou_07": true,
+            "max_det_300": true,
+            "no_augmentation": true,
+            "novel_ap50_valid": true,
+            "novel_category_count": true,
+            "novel_image_count": true,
+            "prediction_file_retained_during_validation": true,
+            "prediction_file_sha": true,
+            "prediction_sha_recorded": true,
+            "prompt_guard": true,
+            "read_only_guard": true,
+            "single_prediction_set": true,
+            "unfused": true,
+            "vocabulary_all65": true
+          },
+          "path": "/tmp/RESEARCH_USER_ovod_p0_5_295272/p0_wise_ft_295272/formal_evaluations/iid_a025/metrics.base_novel_all.json",
+          "prediction_sha256": "9a2fb793aaa2485a5dd431d1af3714f90bda979e001f6968471b3bd0403dfadb",
+          "sha256": "dcc6445e9ea6b6bf31b039fc4bbf428c5dbe0a71b86a2c75b4cff9b5cec5349e",
+          "status": "VALID"
+        },
+        "path": "iid",
+        "student": {
+          "checkpoint_sha256": "f9f61c94805fc3c8ef000133907237fdbb88502093d810cbe326ad3293a5c02b",
+          "checks": {
+            "build_checkpoint_path": true,
+            "build_checkpoint_sha": true,
+            "checkpoint_id": true,
+            "checkpoint_read_only": true,
+            "checkpoint_sha_consistent": true,
+            "current_teacher_manifest": true,
+            "derived_inventory": true,
+            "image_count": true,
+            "image_ids": true,
+            "k_values": true,
+            "kind": true,
+            "learned_read_only": true,
+            "path_prefix": true,
+            "scale_layout": true,
+            "status": true,
+            "teacher_checkpoint": true
+          },
+          "manifest": "/tmp/RESEARCH_USER_ovod_p0_5_295272/p0_wise_ft_295272/students/iid_a025/student.manifest.json",
+          "manifest_sha256": "6ad55769203fa7ee86facb48010235c105794ace4fddd8b465f97dd4e62f60c3",
+          "per_image": "/tmp/RESEARCH_USER_ovod_p0_5_295272/p0_wise_ft_295272/students/iid_a025/per_image_drift.csv.gz",
+          "per_image_sha256": "14e9bb74595c1aba635f26dfddd81a1ef45af9118abe77812beb0e374d86fea4"
+        }
+      },
+      "iid_a050": {
+        "alpha": 0.5,
+        "formal_report": {
+          "checkpoint_sha256": "679d71ff85b493c3c73b6f5abae51b1660c5ef60edeffedc3cb17a4067655c6b",
+          "checks": {
+            "all65_order": true,
+            "all_ap50_valid": true,
+            "all_category_count": true,
+            "all_image_count": true,
+            "annotation_sha": true,
+            "base_ap50_valid": true,
+            "base_category_count": true,
+            "base_image_count": true,
+            "checkpoint_sha": true,
+            "checkpoint_sha_after": true,
+            "class_aware_nms": true,
+            "conf_0001": true,
+            "float32_inference": true,
+            "full_evaluation": true,
+            "images_4836": true,
+            "imgsz_640": true,
+            "iou_07": true,
+            "max_det_300": true,
+            "no_augmentation": true,
+            "novel_ap50_valid": true,
+            "novel_category_count": true,
+            "novel_image_count": true,
+            "prediction_file_retained_during_validation": true,
+            "prediction_file_sha": true,
+            "prediction_sha_recorded": true,
+            "prompt_guard": true,
+            "read_only_guard": true,
+            "single_prediction_set": true,
+            "unfused": true,
+            "vocabulary_all65": true
+          },
+          "path": "/tmp/RESEARCH_USER_ovod_p0_5_295272/p0_wise_ft_295272/formal_evaluations/iid_a050/metrics.base_novel_all.json",
+          "prediction_sha256": "c5fe40bc1edba1292887d42480cf89d14cfa2374edbf2775b4ce06cc594ea64f",
+          "sha256": "a85a501394455eb3447049df96bb0b4414079f73b7c1ed53d7a51116f4e9a2c7",
+          "status": "VALID"
+        },
+        "path": "iid",
+        "student": {
+          "checkpoint_sha256": "679d71ff85b493c3c73b6f5abae51b1660c5ef60edeffedc3cb17a4067655c6b",
+          "checks": {
+            "build_checkpoint_path": true,
+            "build_checkpoint_sha": true,
+            "checkpoint_id": true,
+            "checkpoint_read_only": true,
+            "checkpoint_sha_consistent": true,
+            "current_teacher_manifest": true,
+            "derived_inventory": true,
+            "image_count": true,
+            "image_ids": true,
+            "k_values": true,
+            "kind": true,
+            "learned_read_only": true,
+            "path_prefix": true,
+            "scale_layout": true,
+            "status": true,
+            "teacher_checkpoint": true
+          },
+          "manifest": "/tmp/RESEARCH_USER_ovod_p0_5_295272/p0_wise_ft_295272/students/iid_a050/student.manifest.json",
+          "manifest_sha256": "bd786b3216e3116a3d909d29b7e0e1407f2b808effe9d9c944ce02358208d680",
+          "per_image": "/tmp/RESEARCH_USER_ovod_p0_5_295272/p0_wise_ft_295272/students/iid_a050/per_image_drift.csv.gz",
+          "per_image_sha256": "8361d8c76d7be94042dc84e6a5d5b0cbe47ac7872ec1bcd78653a0a9723e2753"
+        }
+      },
+      "iid_a075": {
+        "alpha": 0.75,
+        "formal_report": {
+          "checkpoint_sha256": "f2b0c034091102ec9eb37682c1ab74d0819be9b3f04499f37ca9cec0478848dc",
+          "checks": {
+            "all65_order": true,
+            "all_ap50_valid": true,
+            "all_category_count": true,
+            "all_image_count": true,
+            "annotation_sha": true,
+            "base_ap50_valid": true,
+            "base_category_count": true,
+            "base_image_count": true,
+            "checkpoint_sha": true,
+            "checkpoint_sha_after": true,
+            "class_aware_nms": true,
+            "conf_0001": true,
+            "float32_inference": true,
+            "full_evaluation": true,
+            "images_4836": true,
+            "imgsz_640": true,
+            "iou_07": true,
+            "max_det_300": true,
+            "no_augmentation": true,
+            "novel_ap50_valid": true,
+            "novel_category_count": true,
+            "novel_image_count": true,
+            "prediction_file_retained_during_validation": true,
+            "prediction_file_sha": true,
+            "prediction_sha_recorded": true,
+            "prompt_guard": true,
+            "read_only_guard": true,
+            "single_prediction_set": true,
+            "unfused": true,
+            "vocabulary_all65": true
+          },
+          "path": "/tmp/RESEARCH_USER_ovod_p0_5_295272/p0_wise_ft_295272/formal_evaluations/iid_a075/metrics.base_novel_all.json",
+          "prediction_sha256": "d2e410261327cb129ddbbb61504fcbc176d120b69ce652a7ffbbc245aa19caa2",
+          "sha256": "8af3ba30319a8e0578eb05e193c18fe66674961e0560a92cf4ac9b3b7c794263",
+          "status": "VALID"
+        },
+        "path": "iid",
+        "student": {
+          "checkpoint_sha256": "f2b0c034091102ec9eb37682c1ab74d0819be9b3f04499f37ca9cec0478848dc",
+          "checks": {
+            "build_checkpoint_path": true,
+            "build_checkpoint_sha": true,
+            "checkpoint_id": true,
+            "checkpoint_read_only": true,
+            "checkpoint_sha_consistent": true,
+            "current_teacher_manifest": true,
+            "derived_inventory": true,
+            "image_count": true,
+            "image_ids": true,
+            "k_values": true,
+            "kind": true,
+            "learned_read_only": true,
+            "path_prefix": true,
+            "scale_layout": true,
+            "status": true,
+            "teacher_checkpoint": true
+          },
+          "manifest": "/tmp/RESEARCH_USER_ovod_p0_5_295272/p0_wise_ft_295272/students/iid_a075/student.manifest.json",
+          "manifest_sha256": "6003c40c5faee2de9985817b4fbc745eb8a6d4032f70f489b3fba620d1e3ec79",
+          "per_image": "/tmp/RESEARCH_USER_ovod_p0_5_295272/p0_wise_ft_295272/students/iid_a075/per_image_drift.csv.gz",
+          "per_image_sha256": "df0bf820e57d3613988a5d323be34c1e324fd26c799959d897aa55390e9307a8"
+        }
+      }
+    },
+    "interpolation_identity": {
+      "build_manifest": {
+        "checks": {
+          "alphas": true,
+          "formula": true,
+          "kind": true,
+          "parent_inventory": true,
+          "status": true,
+          "targets": true,
+          "teacher_sha": true
+        },
+        "path": "/tmp/RESEARCH_USER_ovod_p0_5_295272/p0_wise_ft_295272/interpolation_build_manifest.json",
+        "sha256": "6984743235c5118906f9241da47ea75cb9375a65015a6ff36e31ed532a090dd3"
+      },
+      "current_teacher_manifest": {
+        "checks": {
+          "all_ann_sha": true,
+          "category_ids": true,
+          "gt_free": true,
+          "kind": true,
+          "status": true,
+          "subset_hash": true,
+          "subset_size": true,
+          "teacher_sha": true,
+          "top_k": true
+        },
+        "path": "/tmp/RESEARCH_USER_ovod_p0_5_295272/p0_wise_ft_295272/teacher_cache/teacher.manifest.json",
+        "sha256": "8a6dcd06693d18a6922508a87b6c78fa08886498ae71350501d8f09ef550c8f6"
+      },
+      "current_teacher_sha256": "8a6dcd06693d18a6922508a87b6c78fa08886498ae71350501d8f09ef550c8f6",
+      "derived_inventory_sha256": "a541bce38650064a51e19f09c37cb3fe07fb0da99bd05cedb081de8151a8382a",
+      "drift_inventory": {
+        "checks": {
+          "build_sha": true,
+          "derived_kind": true,
+          "kind": true,
+          "parent_inventory": true,
+          "status": true,
+          "teacher_sha": true
+        },
+        "path": "/tmp/RESEARCH_USER_ovod_p0_5_295272/p0_wise_ft_295272/interpolation_drift_inventory.json",
+        "sha256": "a541bce38650064a51e19f09c37cb3fe07fb0da99bd05cedb081de8151a8382a"
+      },
+      "h0": {
+        "central_a025": {
+          "checks": {
+            "after_sha": true,
+            "before_sha": true,
+            "passed": true,
+            "path": true
+          },
+          "path": "/tmp/RESEARCH_USER_ovod_p0_5_295272/p0_wise_ft_295272/h0/central_a025.json",
+          "sha256": "77ba1cd7ce386d5712de2ab0a99a7511667c9f857634e6c8f1389e2978f078d0"
+        },
+        "central_a050": {
+          "checks": {
+            "after_sha": true,
+            "before_sha": true,
+            "passed": true,
+            "path": true
+          },
+          "path": "/tmp/RESEARCH_USER_ovod_p0_5_295272/p0_wise_ft_295272/h0/central_a050.json",
+          "sha256": "ab9baac535c9e7210c22bdec1267d8d4c21e9f43d71dba4a1b0ed4fbec293fc7"
+        },
+        "central_a075": {
+          "checks": {
+            "after_sha": true,
+            "before_sha": true,
+            "passed": true,
+            "path": true
+          },
+          "path": "/tmp/RESEARCH_USER_ovod_p0_5_295272/p0_wise_ft_295272/h0/central_a075.json",
+          "sha256": "4387fc4f48137c03392f1b102f6083f848a46991da954d557b32cfec1cc0b686"
+        },
+        "iid_a025": {
+          "checks": {
+            "after_sha": true,
+            "before_sha": true,
+            "passed": true,
+            "path": true
+          },
+          "path": "/tmp/RESEARCH_USER_ovod_p0_5_295272/p0_wise_ft_295272/h0/iid_a025.json",
+          "sha256": "42f6ab4c6b97cb8ecaf89b192afd71a69571ca1c21d369ececd6d4f3441c7bd1"
+        },
+        "iid_a050": {
+          "checks": {
+            "after_sha": true,
+            "before_sha": true,
+            "passed": true,
+            "path": true
+          },
+          "path": "/tmp/RESEARCH_USER_ovod_p0_5_295272/p0_wise_ft_295272/h0/iid_a050.json",
+          "sha256": "2bdd4194f4ce2494d8b0967c4db80dbfa0b92365975804f0f1bf53c655434b03"
+        },
+        "iid_a075": {
+          "checks": {
+            "after_sha": true,
+            "before_sha": true,
+            "passed": true,
+            "path": true
+          },
+          "path": "/tmp/RESEARCH_USER_ovod_p0_5_295272/p0_wise_ft_295272/h0/iid_a075.json",
+          "sha256": "79d148b2cf4984dc4635861d3d5c54e3c3420a77ab7e3cb6d905654442b0e4ac"
+        }
+      }
+    },
+    "p0_3_checkpoint_table": {
+      "path": "${OVOD_FL_RESULTS}/p0_prompt_feature_drift_v1/job_295210/p0_3_checkpoints.csv",
+      "sha256": "5afd9d3e5076c3db832db41ac6180624fc30099ebc966b20322065727203ebcf"
+    },
+    "p0_3_summary": {
+      "path": "${OVOD_FL_RESULTS}/p0_prompt_feature_drift_v1/job_295210/p0_3_summary.json",
+      "sha256": "3fa6a5eeaf0c9e4576c61d4a70cb279d90131024dca375260af1ce1ac80e39b6"
+    },
+    "p0_3_teacher_manifest": {
+      "path": "${OVOD_FL_RESULTS}/p0_prompt_feature_drift_v1/job_295210/teacher_cache_manifest.json",
+      "sha256": "5eb8ea730d6c712398e1dda31d97210649773a6a95c5d571ad01975e2978fc54"
+    },
+    "p0_4_checkpoint_table": {
+      "path": "${OVOD_FL_RESULTS}/p0_confounder_association_v1/job_295229/p0_4_checkpoint_table.csv",
+      "sha256": "317db1ea31b715c0daa6cb5c63b4b4e458174e497f9a0b064931cf25cd6e73f1"
+    },
+    "p0_4_summary": {
+      "path": "${OVOD_FL_RESULTS}/p0_confounder_association_v1/job_295229/p0_4_summary.json",
+      "sha256": "35befe6db48702028c1f8ba3f1617ea015576ae8e2e583f353d4eaf6f0e20794"
+    }
+  },
+  "schema_version": 1,
+  "status": "PASS"
+}

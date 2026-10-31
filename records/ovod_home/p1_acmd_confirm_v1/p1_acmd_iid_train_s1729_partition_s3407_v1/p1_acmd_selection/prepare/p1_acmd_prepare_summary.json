@@ -1,0 +1,17 @@
+{
+  "base_projection_sha256": "7f8fa76f6efa5cd1f00a50938d9cf4dcc108d04b85fca6e45bb049226f2f5750",
+  "candidate_manifest": {
+    "path": "/tmp/RESEARCH_USER_p1_acmd_295317_0/p1_acmd_295317_0/selection_prepare/p1_acmd_candidate_manifest.base_only.json",
+    "sha256": "011b9f6c26254594f90b78275cba8d54066c7950fd3ffeff438fe077a31bf741"
+  },
+  "checkpoint_queue": {
+    "count": 10,
+    "path": "/tmp/RESEARCH_USER_p1_acmd_295317_0/p1_acmd_295317_0/selection_prepare/p1_acmd_checkpoint_queue.txt",
+    "sha256": "ccda2e2136c1259eee934d40e97ccd18414c02bbb6a14d8bf5f30d77ab9f0fb9"
+  },
+  "eligible_count": 10,
+  "kind": "p1_2_acmd80_prepare_summary",
+  "schema_version": 1,
+  "status": "PASS",
+  "trajectory": "iid"
+}

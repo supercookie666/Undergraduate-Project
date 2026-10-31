@@ -1,0 +1,28 @@
+# Runtime outputs; historical source/config/compact records are intentionally retained.
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.runtime/
+/wandb/
+*.pt
+*.pth
+*.sif
+*.onnx
+*.engine
+*.whl
+*.out
+*.err
+*.log
+*.zip
+*.tar
+*.tar.gz
+.env.local
+.env.secret
+credentials*
+id_rsa*
+id_ed25519*
+.netrc
+.s3cfg
+
+# Pinned public offline prerequisite, verified against the original recorded SHA256.
+!framework/OVOD/vendor/pycocotools-2.0.11-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl

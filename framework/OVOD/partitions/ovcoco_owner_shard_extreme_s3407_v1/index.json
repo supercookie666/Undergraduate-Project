@@ -1,0 +1,61 @@
+{
+  "schema_version": "ovcoco-owner-shard-partition/v1",
+  "seed": 3407,
+  "num_clients": 4,
+  "pass": false,
+  "condition": "noniid_severe",
+  "selected_candidate": "candidate_b_capacity_plus_or_minus_10_percent",
+  "conditions": {
+    "noniid_severe": {
+      "directory": "${YOLOE_FRAMEWORK_ROOT}/OVOD/partitions/ovcoco_owner_shard_extreme_s3407_v1/noniid_severe",
+      "meta": "${YOLOE_FRAMEWORK_ROOT}/OVOD/partitions/ovcoco_owner_shard_extreme_s3407_v1/noniid_severe/meta.json",
+      "audit": "${YOLOE_FRAMEWORK_ROOT}/OVOD/partitions/ovcoco_owner_shard_extreme_s3407_v1/noniid_severe/audit.json",
+      "pass": false,
+      "alpha": null,
+      "method": "base_category_owner_shards",
+      "clients": {
+        "0": {
+          "client_id": 0,
+          "sample_count": 29634,
+          "annotation_count": 161232,
+          "box_count": 161232,
+          "category_coverage": 46,
+          "yaml": "${YOLOE_FRAMEWORK_ROOT}/OVOD/partitions/ovcoco_owner_shard_extreme_s3407_v1/noniid_severe/client_0.yaml",
+          "image_list": "${YOLOE_FRAMEWORK_ROOT}/OVOD/partitions/ovcoco_owner_shard_extreme_s3407_v1/noniid_severe/client_0.txt",
+          "yolo_root": "${YOLOE_FRAMEWORK_ROOT}/OVOD/partitions/ovcoco_owner_shard_extreme_s3407_v1/noniid_severe/yolo/client_0"
+        },
+        "1": {
+          "client_id": 1,
+          "sample_count": 29635,
+          "annotation_count": 223866,
+          "box_count": 223866,
+          "category_coverage": 43,
+          "yaml": "${YOLOE_FRAMEWORK_ROOT}/OVOD/partitions/ovcoco_owner_shard_extreme_s3407_v1/noniid_severe/client_1.yaml",
+          "image_list": "${YOLOE_FRAMEWORK_ROOT}/OVOD/partitions/ovcoco_owner_shard_extreme_s3407_v1/noniid_severe/client_1.txt",
+          "yolo_root": "${YOLOE_FRAMEWORK_ROOT}/OVOD/partitions/ovcoco_owner_shard_extreme_s3407_v1/noniid_severe/yolo/client_1"
+        },
+        "2": {
+          "client_id": 2,
+          "sample_count": 24246,
+          "annotation_count": 119563,
+          "box_count": 119563,
+          "category_coverage": 48,
+          "yaml": "${YOLOE_FRAMEWORK_ROOT}/OVOD/partitions/ovcoco_owner_shard_extreme_s3407_v1/noniid_severe/client_2.yaml",
+          "image_list": "${YOLOE_FRAMEWORK_ROOT}/OVOD/partitions/ovcoco_owner_shard_extreme_s3407_v1/noniid_severe/client_2.txt",
+          "yolo_root": "${YOLOE_FRAMEWORK_ROOT}/OVOD/partitions/ovcoco_owner_shard_extreme_s3407_v1/noniid_severe/yolo/client_2"
+        },
+        "3": {
+          "client_id": 3,
+          "sample_count": 24246,
+          "annotation_count": 151570,
+          "box_count": 151570,
+          "category_coverage": 45,
+          "yaml": "${YOLOE_FRAMEWORK_ROOT}/OVOD/partitions/ovcoco_owner_shard_extreme_s3407_v1/noniid_severe/client_3.yaml",
+          "image_list": "${YOLOE_FRAMEWORK_ROOT}/OVOD/partitions/ovcoco_owner_shard_extreme_s3407_v1/noniid_severe/client_3.txt",
+          "yolo_root": "${YOLOE_FRAMEWORK_ROOT}/OVOD/partitions/ovcoco_owner_shard_extreme_s3407_v1/noniid_severe/yolo/client_3"
+        }
+      }
+    }
+  },
+  "elapsed_seconds": 85.51173186302185
+}

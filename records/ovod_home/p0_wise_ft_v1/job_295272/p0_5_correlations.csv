@@ -1,0 +1,7 @@
+path,k,n,pearson_alpha_drift,spearman_alpha_drift,pearson_alpha_forgetting,spearman_alpha_forgetting,pearson_drift_forgetting,spearman_drift_forgetting,alpha_drift_increasing_edges,drift_forgetting_same_direction_edges,edge_count,descriptive_only
+central,50,5,0.994992975636,1,0.943669971437,1,0.967282155881,1,4,4,4,1
+central,100,5,0.99425166893,1,0.943669971437,1,0.969276834216,1,4,4,4,1
+central,300,5,0.993381376846,1,0.943669971437,1,0.971425912579,1,4,4,4,1
+iid,50,5,0.984677507318,1,0.951447111822,1,0.98820474363,1,4,4,4,1
+iid,100,5,0.982531276986,1,0.951447111822,1,0.990010745066,1,4,4,4,1
+iid,300,5,0.979845543096,1,0.951447111822,1,0.992051170166,1,4,4,4,1

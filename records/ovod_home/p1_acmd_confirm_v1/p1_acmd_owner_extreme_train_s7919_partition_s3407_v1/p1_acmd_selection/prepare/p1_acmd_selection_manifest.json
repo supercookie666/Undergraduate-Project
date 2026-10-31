@@ -1,0 +1,32 @@
+{
+  "candidate_manifest_sha256": "2544076df0d9528b14d359d0a7e52f15948db5d8372da770bf0cd0cadfeab389",
+  "created_unix": 1787549037.531154,
+  "drift_projection_sha256": "f17c38c4b6e9091379b6303a67b2557bf5d2f8ae32a0bca50f623519896d8873",
+  "eligible_count": 10,
+  "frozen_payload_sha256": "1fd9a2b5c4f7385575ee4746363aebb9dd591715b9da715d0401d4a8dbc53e7b",
+  "kind": "p1_2_acmd80_selection_manifest",
+  "retention_fraction": 0.8,
+  "rule": "min K300 bootstrap CI high among ACMD-80 Base-eligible rounds",
+  "schema_version": 1,
+  "selected": {
+    "base_adaptation": 0.03357962405820347,
+    "base_ap50": 0.5995663288450926,
+    "checkpoint_id": "extreme_r02",
+    "checkpoint_sha256": "f965109b4cf846656aefc103065ae579ce309e806ef1e2d14bf82a772bf9a332",
+    "drift_k300_ci_high": 0.09515991818845375,
+    "drift_k300_ci_low": 0.09313587281834373,
+    "drift_k300_point": 0.09417603377284998,
+    "round": 2,
+    "trajectory": "extreme"
+  },
+  "status": "LOCKED_BEFORE_OUTCOME_JOIN",
+  "tie_break_order": [
+    "drift_k300_ci_high ascending",
+    "drift_k300_point ascending",
+    "base_ap50 descending",
+    "round ascending",
+    "checkpoint_id ascending"
+  ],
+  "training_seed": 7919,
+  "trajectory": "extreme"
+}

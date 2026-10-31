@@ -1,0 +1,166 @@
+{
+  "adaptation_threshold": 0.03133502456879729,
+  "base80_earliest_checkpoint_id": "extreme_r02",
+  "candidates": [
+    {
+      "base_adaptation": 0.02781245743781391,
+      "base_ap50": 0.5937991622247031,
+      "checkpoint_id": "extreme_r01",
+      "checkpoint_sha256": "95d45e5d6bec136123257572eb25e57d065e54d0e3efe43ccb850b86f7756947",
+      "eligible_acmd80": false,
+      "formal_report_sha256": "cccbf62d231c35c7795ac5f602cce8d771f5db647e9224fa5eff0f298528b63f",
+      "round": 1,
+      "trajectory": "extreme"
+    },
+    {
+      "base_adaptation": 0.03357962405820347,
+      "base_ap50": 0.5995663288450926,
+      "checkpoint_id": "extreme_r02",
+      "checkpoint_sha256": "f965109b4cf846656aefc103065ae579ce309e806ef1e2d14bf82a772bf9a332",
+      "eligible_acmd80": true,
+      "formal_report_sha256": "622d2b34f37b55a3ea42d94b91f536d3d0ff881f8a491721ac83092f8d5b23c1",
+      "round": 2,
+      "trajectory": "extreme"
+    },
+    {
+      "base_adaptation": 0.0370695153339633,
+      "base_ap50": 0.6030562201208525,
+      "checkpoint_id": "extreme_r03",
+      "checkpoint_sha256": "cbe1b7860b1aa2d1806c5acf44c042f53c3bc9b15260f95a6c747b943cd93190",
+      "eligible_acmd80": true,
+      "formal_report_sha256": "e8e6bf53ca049723a83e130df46d843baf4430e1716911ad0a35e162950632aa",
+      "round": 3,
+      "trajectory": "extreme"
+    },
+    {
+      "base_adaptation": 0.037439978838644694,
+      "base_ap50": 0.6034266836255339,
+      "checkpoint_id": "extreme_r04",
+      "checkpoint_sha256": "df14d725fd480777ec77ead6cff811dca19b2074a5f54ab137c3c7eaec84b48e",
+      "eligible_acmd80": true,
+      "formal_report_sha256": "9a54e3bacdc8a421ea079614cc90c0d8a99f1247f74812c429004e09b9b67d60",
+      "round": 4,
+      "trajectory": "extreme"
+    },
+    {
+      "base_adaptation": 0.038051470044392466,
+      "base_ap50": 0.6040381748312816,
+      "checkpoint_id": "extreme_r05",
+      "checkpoint_sha256": "3879745ee8870b9dbc588bc2e34eff137646ffcebd158a4f854607e740bfc41c",
+      "eligible_acmd80": true,
+      "formal_report_sha256": "d895be4aaf291faecf57f3ee1c15ca80a2ebc75629c5448bb3545bae1cdb5731",
+      "round": 5,
+      "trajectory": "extreme"
+    },
+    {
+      "base_adaptation": 0.03916878071099661,
+      "base_ap50": 0.6051554854978858,
+      "checkpoint_id": "extreme_r06",
+      "checkpoint_sha256": "970c34b59ebc97391a317f3804f62340d81725e7f859b188a807615d96ae80eb",
+      "eligible_acmd80": true,
+      "formal_report_sha256": "3223da8084a3c3a6ac1c90d74161d66cb3120c7aa44b41b75596efff7b5d3aae",
+      "round": 6,
+      "trajectory": "extreme"
+    },
+    {
+      "base_adaptation": 0.03690580939684529,
+      "base_ap50": 0.6028925141837345,
+      "checkpoint_id": "extreme_r07",
+      "checkpoint_sha256": "1f359098ae9d6939d67a552271370decf70b0a36914f9a0b64d490d6b19df651",
+      "eligible_acmd80": true,
+      "formal_report_sha256": "88f30a530730c720ab74601ffd7f675a4c9e0b35b01e0a6565ed14ea86efcea5",
+      "round": 7,
+      "trajectory": "extreme"
+    },
+    {
+      "base_adaptation": 0.033601917945164095,
+      "base_ap50": 0.5995886227320533,
+      "checkpoint_id": "extreme_r08",
+      "checkpoint_sha256": "232878fdd1c133232223c1b2d4fbbfa44c33085f76c7dddc327425e7210fd938",
+      "eligible_acmd80": true,
+      "formal_report_sha256": "224a264227925b87ed69e8e2f52b5a499a0124b96b17ad0648074ecb17aa2740",
+      "round": 8,
+      "trajectory": "extreme"
+    },
+    {
+      "base_adaptation": 0.032693694942549145,
+      "base_ap50": 0.5986803997294383,
+      "checkpoint_id": "extreme_r09",
+      "checkpoint_sha256": "649b027b6b85f1c2326721736603a3458b9c41d1a7e754aa4b6fe9f85660bbcf",
+      "eligible_acmd80": true,
+      "formal_report_sha256": "a4b883bf863d96ae0beb91e1ffda3715f0b654474431e4ca2a6b3f5620c9f34b",
+      "round": 9,
+      "trajectory": "extreme"
+    },
+    {
+      "base_adaptation": 0.032984754046364695,
+      "base_ap50": 0.5989714588332539,
+      "checkpoint_id": "extreme_r10",
+      "checkpoint_sha256": "fd5a537a39e887d561ec332041658d1612316ef41479d1f4184218487b33ae47",
+      "eligible_acmd80": true,
+      "formal_report_sha256": "0fd0b90bbc5fea4af4bc4947b3bf7ba393a2a50f60c7c9ca9049a23a026268c0",
+      "round": 10,
+      "trajectory": "extreme"
+    },
+    {
+      "base_adaptation": 0.032443823081392376,
+      "base_ap50": 0.5984305278682815,
+      "checkpoint_id": "extreme_r11",
+      "checkpoint_sha256": "89e51fb7bfc76494afea2e20de138031319ede6359fda671d9d344e45af2acab",
+      "eligible_acmd80": true,
+      "formal_report_sha256": "09d99d52913e011d9859901007f775e8d6eb89452fa1f8af0d8d08a62d6c6cf1",
+      "round": 11,
+      "trajectory": "extreme"
+    },
+    {
+      "base_adaptation": 0.02936926611209434,
+      "base_ap50": 0.5953559708989835,
+      "checkpoint_id": "extreme_r12",
+      "checkpoint_sha256": "6e539ce9d9f5c609f1b296910328da21e0729e1cf4f233a09941319f34665b1c",
+      "eligible_acmd80": false,
+      "formal_report_sha256": "f9d4d7e88b95d616bbaa81c76bee3609cc5f37154720060538d16a3c5eb9e160",
+      "round": 12,
+      "trajectory": "extreme"
+    }
+  ],
+  "created_unix": 1787548924.7900524,
+  "eligible_checkpoint_ids": [
+    "extreme_r02",
+    "extreme_r03",
+    "extreme_r04",
+    "extreme_r05",
+    "extreme_r06",
+    "extreme_r07",
+    "extreme_r08",
+    "extreme_r09",
+    "extreme_r10",
+    "extreme_r11"
+  ],
+  "fixed_round_checkpoint_id": "extreme_r02",
+  "frozen_payload_sha256": "c861e47d1deb07164181dc0a8d5a23762d913a952da7b9b70723c7eace079691",
+  "kind": "p1_2_acmd80_base_only_candidate_manifest",
+  "peak_base_adaptation": 0.03916878071099661,
+  "retention_fraction": 0.8,
+  "round_count": 12,
+  "schema_version": 1,
+  "selector_field_whitelist": [
+    "checkpoint_id",
+    "trajectory",
+    "round",
+    "checkpoint_sha256",
+    "base_ap50",
+    "base_adaptation",
+    "eligible_acmd80"
+  ],
+  "source_sha256": {
+    "analysis_code": "b0846f5b65bdde50edace992c05375c7c347b965f6062e2223aa97730241e502",
+    "base_projection": "30db2c08874327dc05c517f25d85e9fb0935e0872b83b071c1ae8308ad4c67aa",
+    "p0_3_inventory_template": "f20489576fd2d5f642078e215408d32cb80a51e423c45d587a87994b59c55cbf",
+    "run_manifest": "40cf60d780c2f02ec6479d79173a3e12cc76928025f55fb601794cd16b8ea394",
+    "zero_shot_formal_report": "a659e4f44b5b5009c1980a9a03acd39035c7e6cc93726d89d7a95c778d3f7d2a"
+  },
+  "status": "LOCKED_BASE_ONLY_BEFORE_DRIFT_SELECTION",
+  "training_seed": 7919,
+  "trajectory": "extreme",
+  "zero_shot_base_ap50": 0.5659867047868892
+}

@@ -1,0 +1,46 @@
+{
+  "schema_version": 2,
+  "dataset": "model189",
+  "evaluator": "coco",
+  "checkpoint": "/tmp/stanford_c60_gate_377252/training/gated/weights/epoch44.pt",
+  "checkpoint_sha256": "a0a9e34f6c0d42fc28fda05ce50bafe6328dcf89fabc03641c7e284f6a8de4a5",
+  "annotation": "${DATA_ROOT}/stanford_car_model189/annotations/val.json",
+  "annotation_sha256": "95c8f49bfac3f54ab6ef9b1ac68e1eec9f2c6effb7a2a59b6edacbda5dae9cb3",
+  "classes": 189,
+  "class_names_sha256": "f79243904604a89ca52ffeca84a2e08ced87ac91b63d16d31340feed21709295",
+  "images": 1629,
+  "predictions": 5316,
+  "metrics": {
+    "AP": 0.17833898158226885,
+    "AP50": 0.18789563531142678,
+    "AP75": 0.1871608035038636,
+    "AP_small": -1.0,
+    "AP_medium": 0.3732306563989732,
+    "AP_large": 0.17859318937154564,
+    "AR_1": 0.36202198734153623,
+    "AR_10": 0.36211017076305296,
+    "AR_100": 0.36211017076305296,
+    "AR_small": -1.0,
+    "AR_medium": 0.4222222222222222,
+    "AR_large": 0.3629667253288807
+  },
+  "retention": {
+    "method": "gated",
+    "router": "learned_text_embedding_gate",
+    "threshold": 0.5,
+    "adapted_classes": 189,
+    "frozen_base_classes": 0,
+    "gate_probability_min": 0.9994807839393616,
+    "gate_probability_mean": 0.9999800324440002,
+    "gate_probability_max": 0.9999998807907104
+  },
+  "inference": {
+    "device": "0",
+    "batch": 16,
+    "imgsz": 640,
+    "conf": 0.001,
+    "iou": 0.7,
+    "max_det": 300,
+    "fuse": false
+  }
+}

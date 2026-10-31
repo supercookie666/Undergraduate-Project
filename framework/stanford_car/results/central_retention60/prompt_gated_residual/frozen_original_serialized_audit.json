@@ -1,0 +1,24 @@
+{
+  "status": "pass_with_serialization_tolerance",
+  "purpose": "secondary check after checkpoint half-precision serialization",
+  "rtol": 0.001,
+  "atol": 0.001,
+  "original_tensors_checked": 688,
+  "original_tensors_missing": 0,
+  "original_tensors_changed": 0,
+  "adapter_tensors": 12,
+  "adapter_state_names": [
+    "retention_prompt_gate.0.bias",
+    "retention_prompt_gate.0.weight",
+    "retention_prompt_gate.2.bias",
+    "retention_prompt_gate.2.weight",
+    "retention_text_high.bias",
+    "retention_text_high.weight",
+    "retention_visual_high.0.bias",
+    "retention_visual_high.0.weight",
+    "retention_visual_high.1.bias",
+    "retention_visual_high.1.weight",
+    "retention_visual_high.2.bias",
+    "retention_visual_high.2.weight"
+  ]
+}

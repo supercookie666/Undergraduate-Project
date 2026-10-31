@@ -1,0 +1,79 @@
+{
+  "code": {
+    "interpolation": {
+      "path": "${YOLOE_FRAMEWORK_ROOT}/OVOD/scripts/p0_wise_ft_interpolation.py",
+      "sha256": "b0f21623a037239e5f8e73616f8acd1b2a59441f29d4c2c4aa14f8d2b40e7478"
+    },
+    "report": {
+      "path": "${YOLOE_FRAMEWORK_ROOT}/OVOD/scripts/p0_wise_ft_report.py",
+      "sha256": "d9043a49f1f18c2d24504c4a350072995b94bd756fb6430f5b18cb1c61ff3d7d"
+    },
+    "slurm": {
+      "path": "${YOLOE_FRAMEWORK_ROOT}/OVOD/jobs/p0_wise_ft_v1.slurm",
+      "sha256": "0e95a8c76da25f270e2d85bd10588f3d3c2f77a1b18e6b6caaceb869af66c139"
+    }
+  },
+  "completed_utc": "2026-08-24T00:50:28.059008+00:00",
+  "created_utc": "2026-08-24T00:43:07.110818+00:00",
+  "hostname": "COMPUTE_NODE",
+  "inputs": {
+    "central": {
+      "path": "${OVOD_CENTRAL_RESULTS}/exp02_central_base_s3407_v2/training/central_base/weights/last.pt",
+      "sha256": "80fe08b377cc965f54f86d15cff3879c8392072376a36e1e77420eb2f53feae2"
+    },
+    "iid": {
+      "path": "${OVOD_FL_RESULTS}/exp04_fl_iid_s3407_v2/global_checkpoints/global_round_0012.pt",
+      "sha256": "d71bf755ef3ed03789d7c50dcd4057587f71896091567e47780d38acd03207be"
+    },
+    "p0_3_root": "${OVOD_FL_RESULTS}/p0_prompt_feature_drift_v1/job_295210",
+    "p0_4_root": "${OVOD_FL_RESULTS}/p0_confounder_association_v1/job_295229",
+    "pretrained": {
+      "path": "${YOLOE_REPO}/yoloe-v8l-seg-det.pt",
+      "sha256": "654db9322833dcd3b71893938edb181500fe17abb381d1b37d25c2b823fa6c4a"
+    }
+  },
+  "job_id": "295272",
+  "protocol": {
+    "alpha_endpoints": "reuse formal alpha=0 and alpha=1; no endpoint inference",
+    "alpha_interior": [
+      0.25,
+      0.5,
+      0.75
+    ],
+    "alpha_selected_before_metrics": true,
+    "base_adaptation_retained_fraction": 0.8,
+    "base_calipers": [
+      0.001,
+      0.002,
+      0.005
+    ],
+    "early_stop_comparator": "same-path saved checkpoints plus zero-shot",
+    "endpoint_forgetting_reduction_fraction": 0.3,
+    "formal_vocabulary": "All-65",
+    "formula": "theta_alpha=(1-alpha)*theta_pretrained+alpha*theta_adapted",
+    "interior_models": 6,
+    "k_values": [
+      50,
+      100,
+      300
+    ],
+    "novel_ap50_practical_margin": 0.005,
+    "primary_base_caliper": 0.002,
+    "required_concordant_edges_of_four": 3,
+    "rho_threshold": 0.9,
+    "seed": 3407,
+    "targets": [
+      "central_final",
+      "iid_r12"
+    ],
+    "teacher_passes": 1
+  },
+  "schema_version": 1,
+  "stage": "P0-5_WiSE-FT_interpolation_control",
+  "status": "complete",
+  "storage": {
+    "final": "${OVOD_FL_RESULTS}/p0_wise_ft_v1/job_295272",
+    "temporary": "/tmp/RESEARCH_USER_ovod_p0_5_295272/p0_wise_ft_295272",
+    "writes_to_work": false
+  }
+}

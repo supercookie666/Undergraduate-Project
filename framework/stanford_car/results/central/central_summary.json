@@ -1,0 +1,234 @@
+{
+  "experiment": "E0+E1 central Stanford Cars Model-189",
+  "e0": {
+    "phase": "E0",
+    "checkpoint": "${YOLOE_REPO}/yoloe-v8l-seg-det.pt",
+    "reports": {
+      "stanford_model189": {
+        "schema_version": 1,
+        "dataset": "stanford_model189",
+        "evaluator": "coco",
+        "checkpoint": "${YOLOE_REPO}/yoloe-v8l-seg-det.pt",
+        "checkpoint_sha256": "654db9322833dcd3b71893938edb181500fe17abb381d1b37d25c2b823fa6c4a",
+        "annotation": "${DATA_ROOT}/stanford_car_model189/annotations/val.json",
+        "annotation_sha256": "95c8f49bfac3f54ab6ef9b1ac68e1eec9f2c6effb7a2a59b6edacbda5dae9cb3",
+        "classes": 189,
+        "class_names_sha256": "f79243904604a89ca52ffeca84a2e08ced87ac91b63d16d31340feed21709295",
+        "images": 1629,
+        "predictions": 58058,
+        "metrics": {
+          "AP": 0.005063739715259417,
+          "AP50": 0.005493405281868127,
+          "AP75": 0.005396263957018924,
+          "AP_small": -1.0,
+          "AP_medium": 0.15096938948289934,
+          "AP_large": 0.004900809219685843,
+          "AR_1": 0.03577628504111378,
+          "AR_10": 0.0363979781628069,
+          "AR_100": 0.0363979781628069,
+          "AR_small": -1.0,
+          "AR_medium": 0.20555555555555555,
+          "AR_large": 0.03706459178681401
+        },
+        "inference": {
+          "device": "0",
+          "batch": 16,
+          "imgsz": 640,
+          "conf": 0.001,
+          "iou": 0.7,
+          "max_det": 300,
+          "fuse": false
+        }
+      },
+      "coco_val": {
+        "schema_version": 1,
+        "dataset": "coco_val",
+        "evaluator": "coco",
+        "checkpoint": "${YOLOE_REPO}/yoloe-v8l-seg-det.pt",
+        "checkpoint_sha256": "654db9322833dcd3b71893938edb181500fe17abb381d1b37d25c2b823fa6c4a",
+        "annotation": "${DATA_ROOT}/coco/annotations/instances_val2017.json",
+        "annotation_sha256": "e8c7f7908f1d7278341fae127d0da654f102f11bd7b21d8aeefa635b8c810b6f",
+        "classes": 80,
+        "class_names_sha256": "d7654b26101572841ed1cd80aa03aa60e35f1b8acb4aea6906c4066886f16e07",
+        "images": 5000,
+        "predictions": 608865,
+        "metrics": {
+          "AP": 0.4151621148898547,
+          "AP50": 0.5777005702273139,
+          "AP75": 0.45445567444111373,
+          "AP_small": 0.24654648018725833,
+          "AP_medium": 0.45803018395633704,
+          "AP_large": 0.5538016129534156,
+          "AR_1": 0.3452282265085034,
+          "AR_10": 0.5672784436104749,
+          "AR_100": 0.6131253386890666,
+          "AR_small": 0.42660838930617495,
+          "AR_medium": 0.6699671746839562,
+          "AR_large": 0.7672901448295866
+        },
+        "inference": {
+          "device": "1",
+          "batch": 16,
+          "imgsz": 640,
+          "conf": 0.001,
+          "iou": 0.7,
+          "max_det": 300,
+          "fuse": false
+        }
+      },
+      "minilvis_minival": {
+        "schema_version": 1,
+        "dataset": "minilvis_minival",
+        "evaluator": "lvis",
+        "checkpoint": "${YOLOE_REPO}/yoloe-v8l-seg-det.pt",
+        "checkpoint_sha256": "654db9322833dcd3b71893938edb181500fe17abb381d1b37d25c2b823fa6c4a",
+        "annotation": "${DATA_ROOT}/minilvis/annotations/lvis_v1_minival_inserted_image_name.json",
+        "annotation_sha256": "02301f6ccd89d1ee3d35112cb57d000c3396f34e4073066c90b2c1fbf47b55ce",
+        "classes": 1203,
+        "class_names_sha256": "ec0290d86a7d76b7f7057c9af07ea20fb7888b3e1a81f5c3200aa07106281b8d",
+        "images": 4809,
+        "predictions": 1245736,
+        "metrics": {
+          "AP": 0.19736078192125767,
+          "AP50": 0.27530320218957377,
+          "AP75": 0.20902833425148945,
+          "APs": 0.14465736137177146,
+          "APm": 0.2684381984159642,
+          "APl": 0.3129944990694258,
+          "APr": 0.08363551559237556,
+          "APc": 0.1553775597030463,
+          "APf": 0.25505996009170656,
+          "AR@300": 0.25020285175155893,
+          "ARs@300": 0.17953505372669218,
+          "ARm@300": 0.3260842559764487,
+          "ARl@300": 0.3676461370542052
+        },
+        "inference": {
+          "device": "2",
+          "batch": 4,
+          "imgsz": 640,
+          "conf": 0.001,
+          "iou": 0.7,
+          "max_det": 300,
+          "fuse": false
+        }
+      }
+    }
+  },
+  "e1": {
+    "phase": "E1",
+    "checkpoint": "${YOLOE_FRAMEWORK_ROOT}/stanford_car/results/central/model189_central_final.pt",
+    "reports": {
+      "stanford_model189": {
+        "schema_version": 1,
+        "dataset": "stanford_model189",
+        "evaluator": "coco",
+        "checkpoint": "${YOLOE_FRAMEWORK_ROOT}/stanford_car/results/central/model189_central_final.pt",
+        "checkpoint_sha256": "d5d084e6b146140d1e2a737888730e0c70439a85a7629acd288d61e178c11f73",
+        "annotation": "${DATA_ROOT}/stanford_car_model189/annotations/val.json",
+        "annotation_sha256": "95c8f49bfac3f54ab6ef9b1ac68e1eec9f2c6effb7a2a59b6edacbda5dae9cb3",
+        "classes": 189,
+        "class_names_sha256": "f79243904604a89ca52ffeca84a2e08ced87ac91b63d16d31340feed21709295",
+        "images": 1629,
+        "predictions": 4476,
+        "metrics": {
+          "AP": 0.3556573514927686,
+          "AP50": 0.3727622232938636,
+          "AP75": 0.3700260270829838,
+          "AP_small": -1.0,
+          "AP_medium": 0.4166666666666666,
+          "AP_large": 0.3564407710337613,
+          "AR_1": 0.569769437414592,
+          "AR_10": 0.5715683792135337,
+          "AR_100": 0.5715683792135337,
+          "AR_small": -1.0,
+          "AR_medium": 0.45555555555555555,
+          "AR_large": 0.572979633419274
+        },
+        "inference": {
+          "device": "0",
+          "batch": 16,
+          "imgsz": 640,
+          "conf": 0.001,
+          "iou": 0.7,
+          "max_det": 300,
+          "fuse": false
+        }
+      },
+      "coco_val": {
+        "schema_version": 1,
+        "dataset": "coco_val",
+        "evaluator": "coco",
+        "checkpoint": "${YOLOE_FRAMEWORK_ROOT}/stanford_car/results/central/model189_central_final.pt",
+        "checkpoint_sha256": "d5d084e6b146140d1e2a737888730e0c70439a85a7629acd288d61e178c11f73",
+        "annotation": "${DATA_ROOT}/coco/annotations/instances_val2017.json",
+        "annotation_sha256": "e8c7f7908f1d7278341fae127d0da654f102f11bd7b21d8aeefa635b8c810b6f",
+        "classes": 80,
+        "class_names_sha256": "d7654b26101572841ed1cd80aa03aa60e35f1b8acb4aea6906c4066886f16e07",
+        "images": 5000,
+        "predictions": 7442,
+        "metrics": {
+          "AP": 0.0033827178371764375,
+          "AP50": 0.004234321177386774,
+          "AP75": 0.0036256833953995666,
+          "AP_small": 0.0,
+          "AP_medium": 0.0005681568156815682,
+          "AP_large": 0.006477163700371002,
+          "AR_1": 0.008900957751882963,
+          "AR_10": 0.009486917677903885,
+          "AR_100": 0.009486917677903885,
+          "AR_small": 0.0,
+          "AR_medium": 0.0005689157392503566,
+          "AR_large": 0.021629702101110367
+        },
+        "inference": {
+          "device": "1",
+          "batch": 16,
+          "imgsz": 640,
+          "conf": 0.001,
+          "iou": 0.7,
+          "max_det": 300,
+          "fuse": false
+        }
+      },
+      "minilvis_minival": {
+        "schema_version": 1,
+        "dataset": "minilvis_minival",
+        "evaluator": "lvis",
+        "checkpoint": "${YOLOE_FRAMEWORK_ROOT}/stanford_car/results/central/model189_central_final.pt",
+        "checkpoint_sha256": "d5d084e6b146140d1e2a737888730e0c70439a85a7629acd288d61e178c11f73",
+        "annotation": "${DATA_ROOT}/minilvis/annotations/lvis_v1_minival_inserted_image_name.json",
+        "annotation_sha256": "02301f6ccd89d1ee3d35112cb57d000c3396f34e4073066c90b2c1fbf47b55ce",
+        "classes": 1203,
+        "class_names_sha256": "ec0290d86a7d76b7f7057c9af07ea20fb7888b3e1a81f5c3200aa07106281b8d",
+        "images": 4809,
+        "predictions": 9624,
+        "metrics": {
+          "AP": 0.0011279014341783785,
+          "AP50": 0.0012632121421097336,
+          "AP75": 0.0011923112517910803,
+          "APs": 0.0,
+          "APm": 0.00010134871754892024,
+          "APl": 0.003046024562000437,
+          "APr": 0.0,
+          "APc": 0.0018123116659492036,
+          "APf": 0.0007238694815602613,
+          "AR@300": 0.0015628667896341374,
+          "ARs@300": 0.0,
+          "ARm@300": 9.973753280839895e-05,
+          "ARl@300": 0.004252977670241098
+        },
+        "inference": {
+          "device": "2",
+          "batch": 4,
+          "imgsz": 640,
+          "conf": 0.001,
+          "iou": 0.7,
+          "max_det": 300,
+          "fuse": false
+        }
+      }
+    }
+  },
+  "final_checkpoint": "${YOLOE_FRAMEWORK_ROOT}/stanford_car/results/central/model189_central_final.pt"
+}

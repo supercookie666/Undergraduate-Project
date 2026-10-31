@@ -1,0 +1,8 @@
+{
+  "package": "pycocotools",
+  "version": "2.0.11",
+  "source": "https://pypi.org/project/pycocotools/2.0.11/",
+  "sha256": "e40a3a898c6e5340b8d70cf7984868b9bff8c3d80187de9a3b661d504d665978",
+  "purpose": "Original offline preparation job requires this exact Linux CPython 3.10 wheel.",
+  "license": "See bundled wheel dist-info license."
+}

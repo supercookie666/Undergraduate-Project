@@ -1,0 +1,414 @@
+{
+  "completed_utc": "2026-08-24T05:23:58.380877+00:00",
+  "created_utc": "2026-08-24T02:13:01.810709+00:00",
+  "environment": {
+    "hostname": "COMPUTE_NODE",
+    "python": "3.10.20 (main, Mar 11 2026, 17:46:40) [GCC 14.3.0]",
+    "slurm_job_id": "295318",
+    "slurm_job_name": "p1_acmd_confirm",
+    "slurm_node_list": "COMPUTE_NODE"
+  },
+  "final_checkpoint": "${OVOD_FL_RESULTS}/p1_acmd_confirm_v1/p1_acmd_iid_train_s1729_partition_s3407_v1/global_checkpoints/global_round_0012.pt",
+  "final_checkpoint_sha256": "24243d80aafa2728dd04f69c14b4df74df40b3f8b8c710b013a60d4385d08e3c",
+  "protocol": {
+    "aggregation": "sample_size_weighted_fedavg",
+    "artifact_retention": "compact",
+    "batch_per_client": 16,
+    "client_count": 4,
+    "client_data_view": {
+      "kind": "p1_node_local_client_data_view",
+      "protocol_payload": {
+        "canonical_inputs": {
+          "assignment_sha256": "ab7ec6b1f360df3a1f5061976d57c1f1ec0e2da27db2e8ee49023442e111f324",
+          "audit_sha256": "d1cea2b56fc189fe954ddeff3357a507f07883dc227cde0dfa4fae376a96befe",
+          "index_sha256": "ac9e654dde39d2e49ea4eda99308163c6816fa54f548198f2bd5c78875350c5c",
+          "meta_sha256": "eaaf4a57c8b2a34295d552cb3d22769796d16eab720127b88d33023e54e9e3bc",
+          "validation_list_sha256": "92adf5a9eb067aa3aaa0d139e7750fa139d92371712cc287ad46526277018216"
+        },
+        "canonical_partition_root": "${DATA_ROOT}/ovcoco_yoloe/partitions/seed_3407",
+        "clients": [
+          {
+            "client_id": 1,
+            "data_yaml_relative": "client_0/data.yaml",
+            "normalized_data_yaml_sha256": "6396259b38b8e623fe58ccd6024c2f65755a2e034186eba752954be7a041af33",
+            "sample_count": 26941,
+            "source_client_id": 0,
+            "source_yaml_sha256": "b7ce0b011eebc2c492b60588a3f090d76c3028e5cee47d2fd5d2a77ffd1099b8",
+            "train": {
+              "image_count": 26941,
+              "mappings": [
+                {
+                  "dataset_root": "${DATA_ROOT}/ovcoco_yoloe/partitions/seed_3407/iid/yolo/client_0",
+                  "label_cache_relative": "client_0/sources/source_a2b06ceb780cdefb/labels/train2017.cache",
+                  "local_source_relative": "client_0/sources/source_a2b06ceb780cdefb",
+                  "source_images": "${DATA_ROOT}/ovcoco_yoloe/partitions/seed_3407/iid/yolo/client_0/images/train2017",
+                  "source_labels": "${DATA_ROOT}/ovcoco_yoloe/partitions/seed_3407/iid/yolo/client_0/labels/train2017",
+                  "split": "train2017"
+                }
+              ],
+              "normalized_output_sha256": "659d7d9dddb256c58af45ccc5329ed69c49c43527ff7f31dc1f200cb3bc90200",
+              "source_sha256": "4de9e6c52296ff7eb686330bb6b2b64bc3725ae33af9bd3fbf1b9571de2df404"
+            },
+            "val": {
+              "image_count": 4533,
+              "mappings": [
+                {
+                  "dataset_root": "${DATA_ROOT}/ovcoco_yoloe/central",
+                  "label_cache_relative": "client_0/sources/source_b3395bc535b76144/labels/val2017.cache",
+                  "local_source_relative": "client_0/sources/source_b3395bc535b76144",
+                  "source_images": "${DATA_ROOT}/ovcoco_yoloe/central/images/val2017",
+                  "source_labels": "${DATA_ROOT}/ovcoco_yoloe/central/labels/val2017",
+                  "split": "val2017"
+                }
+              ],
+              "normalized_output_sha256": "3f520862ff2c6c73a4b2efe45dabc535aa57782e3415be908277a1a52e280b9c",
+              "source_sha256": "92adf5a9eb067aa3aaa0d139e7750fa139d92371712cc287ad46526277018216"
+            }
+          },
+          {
+            "client_id": 2,
+            "data_yaml_relative": "client_1/data.yaml",
+            "normalized_data_yaml_sha256": "423ad738ccc0f897021d6ab84d18cc333bcdc6abbd632298fa4cb8086d0a6cb3",
+            "sample_count": 26940,
+            "source_client_id": 1,
+            "source_yaml_sha256": "cc535b810f80f1f34c4a9bf33c8166dd58f7131de1a87c0a08720ea7282843fa",
+            "train": {
+              "image_count": 26940,
+              "mappings": [
+                {
+                  "dataset_root": "${DATA_ROOT}/ovcoco_yoloe/partitions/seed_3407/iid/yolo/client_1",
+                  "label_cache_relative": "client_1/sources/source_37dab633db58e298/labels/train2017.cache",
+                  "local_source_relative": "client_1/sources/source_37dab633db58e298",
+                  "source_images": "${DATA_ROOT}/ovcoco_yoloe/partitions/seed_3407/iid/yolo/client_1/images/train2017",
+                  "source_labels": "${DATA_ROOT}/ovcoco_yoloe/partitions/seed_3407/iid/yolo/client_1/labels/train2017",
+                  "split": "train2017"
+                }
+              ],
+              "normalized_output_sha256": "1b5426b044541fd68b340152bfab9cf0a7bbad4150893fe9fcab8e1d3d377880",
+              "source_sha256": "39dc70e0576572215a9588ad170201aec3de69101ecf2d1d55c28cd685a2c50d"
+            },
+            "val": {
+              "image_count": 4533,
+              "mappings": [
+                {
+                  "dataset_root": "${DATA_ROOT}/ovcoco_yoloe/central",
+                  "label_cache_relative": "client_1/sources/source_b3395bc535b76144/labels/val2017.cache",
+                  "local_source_relative": "client_1/sources/source_b3395bc535b76144",
+                  "source_images": "${DATA_ROOT}/ovcoco_yoloe/central/images/val2017",
+                  "source_labels": "${DATA_ROOT}/ovcoco_yoloe/central/labels/val2017",
+                  "split": "val2017"
+                }
+              ],
+              "normalized_output_sha256": "a9799f018a0ace394dbff244556a77527638d35537d773346bf554ae3e51bee2",
+              "source_sha256": "92adf5a9eb067aa3aaa0d139e7750fa139d92371712cc287ad46526277018216"
+            }
+          },
+          {
+            "client_id": 3,
+            "data_yaml_relative": "client_2/data.yaml",
+            "normalized_data_yaml_sha256": "3dd9510bbf06b8d01494fa7a3279681cb10f3ceee4dfe9f481e5fc802be0bde3",
+            "sample_count": 26940,
+            "source_client_id": 2,
+            "source_yaml_sha256": "4e1fa8d338cbfac6c28a7310a4b4b6d5b2e6b4c6baf325744608b7e1eabde8b1",
+            "train": {
+              "image_count": 26940,
+              "mappings": [
+                {
+                  "dataset_root": "${DATA_ROOT}/ovcoco_yoloe/partitions/seed_3407/iid/yolo/client_2",
+                  "label_cache_relative": "client_2/sources/source_9af11b02a6f9af0c/labels/train2017.cache",
+                  "local_source_relative": "client_2/sources/source_9af11b02a6f9af0c",
+                  "source_images": "${DATA_ROOT}/ovcoco_yoloe/partitions/seed_3407/iid/yolo/client_2/images/train2017",
+                  "source_labels": "${DATA_ROOT}/ovcoco_yoloe/partitions/seed_3407/iid/yolo/client_2/labels/train2017",
+                  "split": "train2017"
+                }
+              ],
+              "normalized_output_sha256": "bb484e52015c2c9c361a9087a6ac90910cbf10269c3ab8524e9ae1a611ab2837",
+              "source_sha256": "d0de63af902532a3fcaf64089a96c6f4e2cc8891dba5da5d82c6b4a4065b9914"
+            },
+            "val": {
+              "image_count": 4533,
+              "mappings": [
+                {
+                  "dataset_root": "${DATA_ROOT}/ovcoco_yoloe/central",
+                  "label_cache_relative": "client_2/sources/source_b3395bc535b76144/labels/val2017.cache",
+                  "local_source_relative": "client_2/sources/source_b3395bc535b76144",
+                  "source_images": "${DATA_ROOT}/ovcoco_yoloe/central/images/val2017",
+                  "source_labels": "${DATA_ROOT}/ovcoco_yoloe/central/labels/val2017",
+                  "split": "val2017"
+                }
+              ],
+              "normalized_output_sha256": "50d6e3beaceb27675e91cf81b6294b5afee26239b9a09fc5b504c023c2ec4bda",
+              "source_sha256": "92adf5a9eb067aa3aaa0d139e7750fa139d92371712cc287ad46526277018216"
+            }
+          },
+          {
+            "client_id": 4,
+            "data_yaml_relative": "client_3/data.yaml",
+            "normalized_data_yaml_sha256": "d8f5d54960bd91e35d3ad3ace6eadbfe1a261ee886871dec8510a18a569200cb",
+            "sample_count": 26940,
+            "source_client_id": 3,
+            "source_yaml_sha256": "41ff2e1188acfb3d941b1e7388d4671ea2694bf72c5c3f514d9ffb60a77d51af",
+            "train": {
+              "image_count": 26940,
+              "mappings": [
+                {
+                  "dataset_root": "${DATA_ROOT}/ovcoco_yoloe/partitions/seed_3407/iid/yolo/client_3",
+                  "label_cache_relative": "client_3/sources/source_a70419834d410aef/labels/train2017.cache",
+                  "local_source_relative": "client_3/sources/source_a70419834d410aef",
+                  "source_images": "${DATA_ROOT}/ovcoco_yoloe/partitions/seed_3407/iid/yolo/client_3/images/train2017",
+                  "source_labels": "${DATA_ROOT}/ovcoco_yoloe/partitions/seed_3407/iid/yolo/client_3/labels/train2017",
+                  "split": "train2017"
+                }
+              ],
+              "normalized_output_sha256": "e46674046079801b3b0d0baf55c5ac767ccf3070f6c0f3b24f0e81dba8241124",
+              "source_sha256": "10b41924b91aad1739cb2252c3fb30f401a7ed6af0e02747dd090810ed659402"
+            },
+            "val": {
+              "image_count": 4533,
+              "mappings": [
+                {
+                  "dataset_root": "${DATA_ROOT}/ovcoco_yoloe/central",
+                  "label_cache_relative": "client_3/sources/source_b3395bc535b76144/labels/val2017.cache",
+                  "local_source_relative": "client_3/sources/source_b3395bc535b76144",
+                  "source_images": "${DATA_ROOT}/ovcoco_yoloe/central/images/val2017",
+                  "source_labels": "${DATA_ROOT}/ovcoco_yoloe/central/labels/val2017",
+                  "split": "val2017"
+                }
+              ],
+              "normalized_output_sha256": "8c972b466f5137034e3fd5ec76aeab63dc2037d11f31e37026ae833dd37be465",
+              "source_sha256": "92adf5a9eb067aa3aaa0d139e7750fa139d92371712cc287ad46526277018216"
+            }
+          }
+        ],
+        "condition_dir": "iid",
+        "kind": "p1_node_local_client_data_view",
+        "label_cache_policy": "unique node-local client/source/split parent",
+        "partition_seed": 3407,
+        "schema_version": 1,
+        "writes_to_canonical_partition": false
+      },
+      "protocol_sha256": "285c10b9b2cfadb6d07067f0bbecfe6ad578baf83aac932b350da9784185e07f",
+      "runtime_paths_excluded_from_protocol_fingerprint": true
+    },
+    "client_wandb": false,
+    "clients": [
+      {
+        "client_id": 1,
+        "data_yaml_relative": "client_0/data.yaml",
+        "normalized_data_yaml_sha256": "6396259b38b8e623fe58ccd6024c2f65755a2e034186eba752954be7a041af33",
+        "sample_count": 26941,
+        "source_client_id": 0,
+        "source_yaml_sha256": "b7ce0b011eebc2c492b60588a3f090d76c3028e5cee47d2fd5d2a77ffd1099b8",
+        "train": {
+          "image_count": 26941,
+          "mappings": [
+            {
+              "dataset_root": "${DATA_ROOT}/ovcoco_yoloe/partitions/seed_3407/iid/yolo/client_0",
+              "label_cache_relative": "client_0/sources/source_a2b06ceb780cdefb/labels/train2017.cache",
+              "local_source_relative": "client_0/sources/source_a2b06ceb780cdefb",
+              "source_images": "${DATA_ROOT}/ovcoco_yoloe/partitions/seed_3407/iid/yolo/client_0/images/train2017",
+              "source_labels": "${DATA_ROOT}/ovcoco_yoloe/partitions/seed_3407/iid/yolo/client_0/labels/train2017",
+              "split": "train2017"
+            }
+          ],
+          "normalized_output_sha256": "659d7d9dddb256c58af45ccc5329ed69c49c43527ff7f31dc1f200cb3bc90200",
+          "source_sha256": "4de9e6c52296ff7eb686330bb6b2b64bc3725ae33af9bd3fbf1b9571de2df404"
+        },
+        "val": {
+          "image_count": 4533,
+          "mappings": [
+            {
+              "dataset_root": "${DATA_ROOT}/ovcoco_yoloe/central",
+              "label_cache_relative": "client_0/sources/source_b3395bc535b76144/labels/val2017.cache",
+              "local_source_relative": "client_0/sources/source_b3395bc535b76144",
+              "source_images": "${DATA_ROOT}/ovcoco_yoloe/central/images/val2017",
+              "source_labels": "${DATA_ROOT}/ovcoco_yoloe/central/labels/val2017",
+              "split": "val2017"
+            }
+          ],
+          "normalized_output_sha256": "3f520862ff2c6c73a4b2efe45dabc535aa57782e3415be908277a1a52e280b9c",
+          "source_sha256": "92adf5a9eb067aa3aaa0d139e7750fa139d92371712cc287ad46526277018216"
+        }
+      },
+      {
+        "client_id": 2,
+        "data_yaml_relative": "client_1/data.yaml",
+        "normalized_data_yaml_sha256": "423ad738ccc0f897021d6ab84d18cc333bcdc6abbd632298fa4cb8086d0a6cb3",
+        "sample_count": 26940,
+        "source_client_id": 1,
+        "source_yaml_sha256": "cc535b810f80f1f34c4a9bf33c8166dd58f7131de1a87c0a08720ea7282843fa",
+        "train": {
+          "image_count": 26940,
+          "mappings": [
+            {
+              "dataset_root": "${DATA_ROOT}/ovcoco_yoloe/partitions/seed_3407/iid/yolo/client_1",
+              "label_cache_relative": "client_1/sources/source_37dab633db58e298/labels/train2017.cache",
+              "local_source_relative": "client_1/sources/source_37dab633db58e298",
+              "source_images": "${DATA_ROOT}/ovcoco_yoloe/partitions/seed_3407/iid/yolo/client_1/images/train2017",
+              "source_labels": "${DATA_ROOT}/ovcoco_yoloe/partitions/seed_3407/iid/yolo/client_1/labels/train2017",
+              "split": "train2017"
+            }
+          ],
+          "normalized_output_sha256": "1b5426b044541fd68b340152bfab9cf0a7bbad4150893fe9fcab8e1d3d377880",
+          "source_sha256": "39dc70e0576572215a9588ad170201aec3de69101ecf2d1d55c28cd685a2c50d"
+        },
+        "val": {
+          "image_count": 4533,
+          "mappings": [
+            {
+              "dataset_root": "${DATA_ROOT}/ovcoco_yoloe/central",
+              "label_cache_relative": "client_1/sources/source_b3395bc535b76144/labels/val2017.cache",
+              "local_source_relative": "client_1/sources/source_b3395bc535b76144",
+              "source_images": "${DATA_ROOT}/ovcoco_yoloe/central/images/val2017",
+              "source_labels": "${DATA_ROOT}/ovcoco_yoloe/central/labels/val2017",
+              "split": "val2017"
+            }
+          ],
+          "normalized_output_sha256": "a9799f018a0ace394dbff244556a77527638d35537d773346bf554ae3e51bee2",
+          "source_sha256": "92adf5a9eb067aa3aaa0d139e7750fa139d92371712cc287ad46526277018216"
+        }
+      },
+      {
+        "client_id": 3,
+        "data_yaml_relative": "client_2/data.yaml",
+        "normalized_data_yaml_sha256": "3dd9510bbf06b8d01494fa7a3279681cb10f3ceee4dfe9f481e5fc802be0bde3",
+        "sample_count": 26940,
+        "source_client_id": 2,
+        "source_yaml_sha256": "4e1fa8d338cbfac6c28a7310a4b4b6d5b2e6b4c6baf325744608b7e1eabde8b1",
+        "train": {
+          "image_count": 26940,
+          "mappings": [
+            {
+              "dataset_root": "${DATA_ROOT}/ovcoco_yoloe/partitions/seed_3407/iid/yolo/client_2",
+              "label_cache_relative": "client_2/sources/source_9af11b02a6f9af0c/labels/train2017.cache",
+              "local_source_relative": "client_2/sources/source_9af11b02a6f9af0c",
+              "source_images": "${DATA_ROOT}/ovcoco_yoloe/partitions/seed_3407/iid/yolo/client_2/images/train2017",
+              "source_labels": "${DATA_ROOT}/ovcoco_yoloe/partitions/seed_3407/iid/yolo/client_2/labels/train2017",
+              "split": "train2017"
+            }
+          ],
+          "normalized_output_sha256": "bb484e52015c2c9c361a9087a6ac90910cbf10269c3ab8524e9ae1a611ab2837",
+          "source_sha256": "d0de63af902532a3fcaf64089a96c6f4e2cc8891dba5da5d82c6b4a4065b9914"
+        },
+        "val": {
+          "image_count": 4533,
+          "mappings": [
+            {
+              "dataset_root": "${DATA_ROOT}/ovcoco_yoloe/central",
+              "label_cache_relative": "client_2/sources/source_b3395bc535b76144/labels/val2017.cache",
+              "local_source_relative": "client_2/sources/source_b3395bc535b76144",
+              "source_images": "${DATA_ROOT}/ovcoco_yoloe/central/images/val2017",
+              "source_labels": "${DATA_ROOT}/ovcoco_yoloe/central/labels/val2017",
+              "split": "val2017"
+            }
+          ],
+          "normalized_output_sha256": "50d6e3beaceb27675e91cf81b6294b5afee26239b9a09fc5b504c023c2ec4bda",
+          "source_sha256": "92adf5a9eb067aa3aaa0d139e7750fa139d92371712cc287ad46526277018216"
+        }
+      },
+      {
+        "client_id": 4,
+        "data_yaml_relative": "client_3/data.yaml",
+        "normalized_data_yaml_sha256": "d8f5d54960bd91e35d3ad3ace6eadbfe1a261ee886871dec8510a18a569200cb",
+        "sample_count": 26940,
+        "source_client_id": 3,
+        "source_yaml_sha256": "41ff2e1188acfb3d941b1e7388d4671ea2694bf72c5c3f514d9ffb60a77d51af",
+        "train": {
+          "image_count": 26940,
+          "mappings": [
+            {
+              "dataset_root": "${DATA_ROOT}/ovcoco_yoloe/partitions/seed_3407/iid/yolo/client_3",
+              "label_cache_relative": "client_3/sources/source_a70419834d410aef/labels/train2017.cache",
+              "local_source_relative": "client_3/sources/source_a70419834d410aef",
+              "source_images": "${DATA_ROOT}/ovcoco_yoloe/partitions/seed_3407/iid/yolo/client_3/images/train2017",
+              "source_labels": "${DATA_ROOT}/ovcoco_yoloe/partitions/seed_3407/iid/yolo/client_3/labels/train2017",
+              "split": "train2017"
+            }
+          ],
+          "normalized_output_sha256": "e46674046079801b3b0d0baf55c5ac767ccf3070f6c0f3b24f0e81dba8241124",
+          "source_sha256": "10b41924b91aad1739cb2252c3fb30f401a7ed6af0e02747dd090810ed659402"
+        },
+        "val": {
+          "image_count": 4533,
+          "mappings": [
+            {
+              "dataset_root": "${DATA_ROOT}/ovcoco_yoloe/central",
+              "label_cache_relative": "client_3/sources/source_b3395bc535b76144/labels/val2017.cache",
+              "local_source_relative": "client_3/sources/source_b3395bc535b76144",
+              "source_images": "${DATA_ROOT}/ovcoco_yoloe/central/images/val2017",
+              "source_labels": "${DATA_ROOT}/ovcoco_yoloe/central/labels/val2017",
+              "split": "val2017"
+            }
+          ],
+          "normalized_output_sha256": "8c972b466f5137034e3fd5ec76aeab63dc2037d11f31e37026ae833dd37be465",
+          "source_sha256": "92adf5a9eb067aa3aaa0d139e7750fa139d92371712cc287ad46526277018216"
+        }
+      }
+    ],
+    "condition": "iid",
+    "cpus_per_client": 12,
+    "final_validation_command": "python ${YOLOE_FRAMEWORK_ROOT}/OVOD/scripts/h0_promptability_integrity.py --repo-root ${YOLOE_REPO} --checkpoint {checkpoint} --source ${DATA_ROOT}/coco/val2017/000000448263.jpg --vocab-a person bicycle dog --vocab-b microscope stethoscope 'wind turbine' 'soldering iron' harpsichord --device 0 --imgsz 640 --conf 0.001 --iou 0.7 --max-det 300 --output {output}",
+    "imgsz": 640,
+    "initial_checkpoint": "${YOLOE_REPO}/yoloe-v8l-seg-det.pt",
+    "initial_checkpoint_sha256": "654db9322833dcd3b71893938edb181500fe17abb381d1b37d25c2b823fa6c4a",
+    "local_epochs": 1,
+    "name": "ovod_strict_fedavg",
+    "non_floating_policy": "require-equal",
+    "participation_rate": 1.0,
+    "partition_manifest": "${DATA_ROOT}/ovcoco_yoloe/partitions/seed_3407/iid/meta.json",
+    "partition_manifest_sha256": "eaaf4a57c8b2a34295d552cb3d22769796d16eab720127b88d33023e54e9e3bc",
+    "partition_qa_evidence": {
+      "audit": "${DATA_ROOT}/ovcoco_yoloe/partitions/seed_3407/iid/audit.json",
+      "audit_sha256": "d1cea2b56fc189fe954ddeff3357a507f07883dc227cde0dfa4fae376a96befe",
+      "condition_pass": true,
+      "index": "${DATA_ROOT}/ovcoco_yoloe/partitions/seed_3407/index.json",
+      "index_pass": true,
+      "index_sha256": "ac9e654dde39d2e49ea4eda99308163c6816fa54f548198f2bd5c78875350c5c",
+      "meta": "${DATA_ROOT}/ovcoco_yoloe/partitions/seed_3407/iid/meta.json",
+      "meta_audit_pass": true,
+      "meta_sha256": "eaaf4a57c8b2a34295d552cb3d22769796d16eab720127b88d33023e54e9e3bc",
+      "seed": 3407
+    },
+    "post_aggregate_command": "python ${YOLOE_FRAMEWORK_ROOT}/OVOD/scripts/evaluate_ovcoco_distributed.py --repo-root ${YOLOE_REPO} --checkpoint {checkpoint} --all-ann ${DATA_ROOT}/ovcoco_yoloe/annotations/ovd_ins_val2017_all.json --base-ann ${DATA_ROOT}/ovcoco_yoloe/annotations/ovd_ins_val2017_b.json --novel-ann ${DATA_ROOT}/ovcoco_yoloe/annotations/ovd_ins_val2017_t.json --images-dir ${DATA_ROOT}/coco/val2017 --output-dir {attempt_dir}/ovcoco_evaluation --report-output {output} --batch 16 --imgsz 640 --conf 0.001 --iou 0.7 --max-det 300 --workers 8 --wandb-project ovod_p1_acmd_confirm_v1 --wandb-group p1_acmd_iid_train_s1729_partition_s3407_v1 --wandb-run-name p1_iid_s1729_round_{round} --wandb-mode disabled --no-wandb-required --cleanup-shards",
+    "prompt_guard_required": true,
+    "prompt_guard_script": "${YOLOE_FRAMEWORK_ROOT}/OVOD/scripts/prompt_guard.py",
+    "prompt_guard_script_sha256": "e2a9b2ef60bc90b643ebcd526dd4a8966226e618e0bca5fdbc26fce631ea6405",
+    "repo_root": "${YOLOE_REPO}",
+    "seed": 1729,
+    "strict_fedavg_script": "${YOLOE_FRAMEWORK_ROOT}/OVOD/scripts/strict_fedavg.py",
+    "strict_fedavg_script_sha256": "47323f96ed6dac22294b5ec937a0d2ed83fd517e85c885c44098d5a2128c0f6b",
+    "total_rounds": 12,
+    "train_extra_args": [
+      "--optimizer",
+      "AdamW",
+      "--lr0",
+      "0.0002",
+      "--lrf",
+      "1.0",
+      "--weight-decay",
+      "0.025",
+      "--patience",
+      "0",
+      "--close-mosaic",
+      "0",
+      "--save-period",
+      "-1",
+      "--val-interval",
+      "1",
+      "--no-plots",
+      "--deterministic",
+      "--amp",
+      "--embedding-cache-policy",
+      "check"
+    ],
+    "train_script": "${YOLOE_FRAMEWORK_ROOT}/OVOD/scripts/train_prompt_preserving.py",
+    "train_script_sha256": "2c97ec9436ebe69cfd31c295a9a69fa8e0f172c918478edc5099843da46663dd",
+    "version": 1,
+    "wandb_layout": "single_global_run_with_embedded_client_curves",
+    "workers_per_client": 8
+  },
+  "protocol_fingerprint": "b361b2d69a56a9e4afdf87c09e1bdce8803dc2f340d3e4c87250eff6a9763dbd",
+  "run_id": "p1_acmd_iid_train_s1729_partition_s3407_v1",
+  "status": "complete",
+  "wandb_run_id": "5879a8bd0ab650cb"
+}

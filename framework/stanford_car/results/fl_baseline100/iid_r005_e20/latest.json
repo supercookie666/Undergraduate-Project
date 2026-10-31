@@ -1,0 +1,22 @@
+{
+  "round": 5,
+  "checkpoint": "${YOLOE_FRAMEWORK_ROOT}/stanford_car/results/fl_baseline100/iid_r005_e20/global.pt",
+  "logged": {
+    "round": 5.0,
+    "global_epoch": 100.0,
+    "schedule/global_epoch_start": 80.0,
+    "schedule/lr0": 2.0799999999999997e-05,
+    "schedule/local_lrf": 0.04807692307692313,
+    "schedule/warmup_epochs": 0.0,
+    "schedule/close_mosaic": 5.0,
+    "eval/stanford_model189/AP": 0.723246996049878,
+    "eval/stanford_model189/AP50": 0.7566853474445547,
+    "eval/coco_val/AP": 0.00138197269554277,
+    "eval/coco_val/AP50": 0.0015621220216509141,
+    "eval/minilvis_minival/AP": 0.0005702159647837676,
+    "eval/minilvis_minival/AP50": 0.0007713084741309952,
+    "adaptation/model189_AP50_gain": 0.7511919421626866,
+    "forgetting/coco_val_AP50_drop": 0.576138448205663,
+    "forgetting/minilvis_minival_AP50_drop": 0.2745318937154428
+  }
+}

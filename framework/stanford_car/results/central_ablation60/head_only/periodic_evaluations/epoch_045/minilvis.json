@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "dataset": "minilvis",
+  "evaluator": "lvis",
+  "checkpoint": "${YOLOE_FRAMEWORK_ROOT}/stanford_car/results/central_ablation60/head_only/train/head_only/weights/epoch44.pt",
+  "checkpoint_sha256": "78213e89cc05acb5188c469c8eb1187f94110377c3646276bd0241cce8ea219c",
+  "annotation": "${DATA_ROOT}/minilvis/annotations/lvis_v1_minival_inserted_image_name.json",
+  "annotation_sha256": "02301f6ccd89d1ee3d35112cb57d000c3396f34e4073066c90b2c1fbf47b55ce",
+  "classes": 1203,
+  "class_names_sha256": "ec0290d86a7d76b7f7057c9af07ea20fb7888b3e1a81f5c3200aa07106281b8d",
+  "images": 4809,
+  "predictions": 4586,
+  "metrics": {
+    "AP": 0.0013820486788227561,
+    "AP50": 0.001493901382109296,
+    "AP75": 0.001493901382109296,
+    "APs": 0.0,
+    "APm": 0.0002837615595080318,
+    "APl": 0.0037019995510199307,
+    "APr": 0.0,
+    "APc": 0.0018962548428755918,
+    "APf": 0.001174702357278706,
+    "AR@300": 0.001909439984261879,
+    "ARs@300": 0.0,
+    "ARm@300": 0.00027964686232402765,
+    "ARl@300": 0.004968329368840878
+  },
+  "inference": {
+    "device": "0",
+    "batch": 4,
+    "imgsz": 640,
+    "conf": 0.001,
+    "iou": 0.7,
+    "max_det": 300,
+    "fuse": false
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "code": {
+    "prompt_guard_script": "${YOLOE_FRAMEWORK_ROOT}/OVOD/scripts/prompt_guard.py",
+    "prompt_guard_script_sha256": "e2a9b2ef60bc90b643ebcd526dd4a8966226e618e0bca5fdbc26fce631ea6405",
+    "python_script": "${YOLOE_FRAMEWORK_ROOT}/OVOD/scripts/p0_prompt_feature_drift.py",
+    "python_script_sha256": "6c6b53a95fc7f6fa9f183659f93b67de7281b59f2c51d2cb539cac8d4b0af0c1",
+    "slurm_script": "${YOLOE_FRAMEWORK_ROOT}/OVOD/jobs/p0_prompt_feature_drift_v1.slurm",
+    "slurm_script_sha256": "559c7fa43ba4c88ba48d273306a77af0cc0cc39a305799342351ec9a5bc7e700"
+  },
+  "completed_utc": "2026-08-23T23:22:06.722538+00:00",
+  "created_utc": "2026-08-23T23:17:22.727511+00:00",
+  "hostname": "COMPUTE_NODE",
+  "inputs": {
+    "all_annotation": "${DATA_ROOT}/ovcoco_yoloe/annotations/ovd_ins_val2017_all.json",
+    "all_annotation_sha256": "76effd047355360fbc0bbfa08b94727c3cab092ddc7e669275206e3caafec575",
+    "central_root": "${OVOD_CENTRAL_RESULTS}/exp02_central_base_s3407_v2",
+    "dirichlet_severe_root": "${OVOD_FL_RESULTS}/exp07_fl_severe_s3407_v2",
+    "fl_iid_root": "${OVOD_FL_RESULTS}/exp04_fl_iid_s3407_v2",
+    "owner_extreme_root": "${OVOD_FL_RESULTS}/exp08_fl_noniid_owner_extreme_s3407_v2",
+    "teacher_checkpoint": "${YOLOE_REPO}/yoloe-v8l-seg-det.pt",
+    "teacher_checkpoint_sha256": "654db9322833dcd3b71893938edb181500fe17abb381d1b37d25c2b823fa6c4a",
+    "teacher_formal_report": "${OVOD_CENTRAL_RESULTS}/exp01_zeroshot_s3407_v2/summary.json",
+    "teacher_formal_report_sha256": "a659e4f44b5b5009c1980a9a03acd39035c7e6cc93726d89d7a95c778d3f7d2a"
+  },
+  "job_id": "295210",
+  "job_name": "ovod_p0_3_drift",
+  "protocol": {
+    "direct_drift": "1-cosine(student_visual_feature,teacher_visual_feature)",
+    "feature_inference_batch": 16,
+    "formal_ap_policy": "reuse canonical FL reports; do not rerun zero-shot or FL AP; central intermediate AP unavailable",
+    "image_size": 640,
+    "reported_k": [
+      50,
+      100,
+      300
+    ],
+    "seed": 3407,
+    "states": {
+      "central": 5,
+      "extreme": 12,
+      "iid": 12,
+      "severe": 12
+    },
+    "student_locations": "identical teacher-selected scale/anchor locations",
+    "subset_method": "deterministic_hash_without_GT_selection",
+    "subset_size": 2000,
+    "teacher_cache_dtype": "float16",
+    "teacher_selection": "top semantic activity under frozen All-65 text vocabulary",
+    "teacher_top_k": 300
+  },
+  "resources": {
+    "cpus": 12,
+    "gpus": 4,
+    "nodes": 1
+  },
+  "schema_version": 1,
+  "stage": "P0-3_prompt_aligned_feature_drift",
+  "status": "complete",
+  "storage": {
+    "final": "${OVOD_FL_RESULTS}/p0_prompt_feature_drift_v1/job_295210",
+    "temporary": "/tmp/RESEARCH_USER_ovod_p0_3_295210/p0_prompt_feature_drift_295210",
+    "writes_to_work": false
+  }
+}

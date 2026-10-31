@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "dataset": "minilvis_minival",
+  "evaluator": "lvis",
+  "checkpoint": "${YOLOE_FRAMEWORK_ROOT}/stanford_car/results/central_upper_bound_100ep/model189_central_100ep_best_custom.pt",
+  "checkpoint_sha256": "4c8bccf85baa86154ff8284438a63ff90dd8fd794828d9561aa9c0e9390214ff",
+  "annotation": "${DATA_ROOT}/minilvis/annotations/lvis_v1_minival_inserted_image_name.json",
+  "annotation_sha256": "02301f6ccd89d1ee3d35112cb57d000c3396f34e4073066c90b2c1fbf47b55ce",
+  "classes": 1203,
+  "class_names_sha256": "ec0290d86a7d76b7f7057c9af07ea20fb7888b3e1a81f5c3200aa07106281b8d",
+  "images": 4809,
+  "predictions": 1018,
+  "metrics": {
+    "AP": 0.0009553100832471304,
+    "AP50": 0.0010005664745579034,
+    "AP75": 0.0010005664745579034,
+    "APs": 0.0,
+    "APm": 0.0,
+    "APl": 0.0022336418424451147,
+    "APr": 0.0,
+    "APc": 0.0021294303343377817,
+    "APf": 8.590190638601135e-05,
+    "AR@300": 0.0013457084109622314,
+    "ARs@300": 0.0,
+    "ARm@300": 0.0,
+    "ARl@300": 0.003059172285514996
+  },
+  "inference": {
+    "device": "0",
+    "batch": 4,
+    "imgsz": 640,
+    "conf": 0.001,
+    "iou": 0.7,
+    "max_det": 300,
+    "fuse": false
+  }
+}
