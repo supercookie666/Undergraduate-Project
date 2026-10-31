@@ -1,0 +1,21 @@
+#!/usr/bin/env bash
+# Source this file before calling project scripts; override storage/environment paths as needed.
+export PROJECT_ROOT="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.." && pwd)"
+export YOLOE_FRAMEWORK_ROOT="${PROJECT_ROOT}/framework"
+export YOLOV9_REPO="${PROJECT_ROOT}/yolov9"
+export YOLOE_REPO="${PROJECT_ROOT}/vendor/yoloe"
+export GROUNDINGCLIP_REPO="${PROJECT_ROOT}/groundingCLIP"
+export GD_RUNS="${PROJECT_ROOT}/records/groundingCLIP_runs"
+export WORK_ROOT="${WORK_ROOT:-${PROJECT_ROOT}/.runtime/work}"
+export HOME_ROOT="${HOME_ROOT:-${PROJECT_ROOT}/.runtime/home}"
+export DATA_ROOT="${DATA_ROOT:-${WORK_ROOT}/datasets}"
+export CONDA_ROOT="${CONDA_ROOT:-${HOME}/miniconda3}"
+export SLGROUND_RUNTIME="${SLGROUND_RUNTIME:-${WORK_ROOT}/slground_runtime}"
+export OVOD_FL_RESULTS="${PROJECT_ROOT}/records/ovod_home"
+export OVOD_CENTRAL_RESULTS="${PROJECT_ROOT}/records/ovod_work"
+export EXTERNAL_HOME="${EXTERNAL_HOME:-${HOME_ROOT}}"
+export EXTERNAL_WORK="${EXTERNAL_WORK:-${WORK_ROOT}}"
+export LOCAL_WORKSPACE="${PROJECT_ROOT}"
+export WANDB_MODE="${WANDB_MODE:-disabled}"
+export PYTHONPATH="${YOLOE_REPO}:${YOLOV9_REPO}:${GROUNDINGCLIP_REPO}:${PYTHONPATH:-}"
+# Set SLURM_ACCOUNT to your own allocation before using scripts/submit_job.sh.

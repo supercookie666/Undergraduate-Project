@@ -1,0 +1,90 @@
+{
+  "experiment": "random_unequal_seed114160",
+  "seed": 114160,
+  "method": "shuffle all Cityscapes images, sample unequal client sizes with gamma alpha=1.5, then split by sampled counts",
+  "sampled_client_image_counts": [
+    434,
+    1211,
+    1320
+  ],
+  "clients": {
+    "client0": {
+      "images": 434,
+      "dominant_images": {
+        "small": 90,
+        "medium": 234,
+        "large": 110,
+        "no_object": 0
+      },
+      "dominant_ratio": {
+        "small": 0.207373,
+        "medium": 0.539171,
+        "large": 0.253456,
+        "no_object": 0.0
+      },
+      "object_size_counts": {
+        "small": 1634,
+        "medium": 3938,
+        "large": 2432,
+        "total": 8004
+      },
+      "object_size_ratio": {
+        "small": 0.204148,
+        "medium": 0.492004,
+        "large": 0.303848
+      }
+    },
+    "client1": {
+      "images": 1211,
+      "dominant_images": {
+        "small": 306,
+        "medium": 617,
+        "large": 288,
+        "no_object": 0
+      },
+      "dominant_ratio": {
+        "small": 0.252684,
+        "medium": 0.509496,
+        "large": 0.23782,
+        "no_object": 0.0
+      },
+      "object_size_counts": {
+        "small": 4864,
+        "medium": 10367,
+        "large": 6236,
+        "total": 21467
+      },
+      "object_size_ratio": {
+        "small": 0.22658,
+        "medium": 0.482927,
+        "large": 0.290492
+      }
+    },
+    "client2": {
+      "images": 1320,
+      "dominant_images": {
+        "small": 303,
+        "medium": 704,
+        "large": 313,
+        "no_object": 0
+      },
+      "dominant_ratio": {
+        "small": 0.229545,
+        "medium": 0.533333,
+        "large": 0.237121,
+        "no_object": 0.0
+      },
+      "object_size_counts": {
+        "small": 4936,
+        "medium": 11265,
+        "large": 6797,
+        "total": 22998
+      },
+      "object_size_ratio": {
+        "small": 0.214627,
+        "medium": 0.489825,
+        "large": 0.295547
+      }
+    }
+  }
+}

@@ -1,0 +1,181 @@
+{
+  "classes": [
+    "person",
+    "car",
+    "truck",
+    "rider",
+    "motorcycle",
+    "bicycle",
+    "bus",
+    "train"
+  ],
+  "city_split": "trainval",
+  "bdd_split": "val",
+  "city_images": 2965,
+  "bdd_val_images": 5258,
+  "dominant_rule": "small if small_ratio>=0.30, else argmax(medium,large); bbox area thresholds 32^2 and 96^2 pixels",
+  "experiments": {
+    "random": {
+      "client0": {
+        "images": 989,
+        "dominant": {
+          "large": 238,
+          "medium": 511,
+          "small": 240
+        },
+        "objects": {
+          "bicycle": 1325,
+          "bus": 143,
+          "car": 9187,
+          "motorcycle": 227,
+          "person": 5946,
+          "rider": 606,
+          "train": 58,
+          "truck": 175
+        }
+      },
+      "client1": {
+        "images": 988,
+        "dominant": {
+          "large": 237,
+          "medium": 519,
+          "small": 232
+        },
+        "objects": {
+          "bicycle": 1249,
+          "bus": 130,
+          "car": 8829,
+          "motorcycle": 278,
+          "person": 6232,
+          "rider": 605,
+          "train": 59,
+          "truck": 169
+        }
+      },
+      "client2": {
+        "images": 988,
+        "dominant": {
+          "large": 236,
+          "medium": 525,
+          "small": 227
+        },
+        "objects": {
+          "bicycle": 1155,
+          "bus": 112,
+          "car": 9139,
+          "motorcycle": 234,
+          "person": 5816,
+          "rider": 596,
+          "train": 54,
+          "truck": 145
+        }
+      }
+    },
+    "size": {
+      "client0": {
+        "images": 699,
+        "dominant": {
+          "small": 699
+        },
+        "objects": {
+          "bicycle": 957,
+          "bus": 152,
+          "car": 6919,
+          "motorcycle": 196,
+          "person": 6039,
+          "rider": 550,
+          "train": 49,
+          "truck": 141
+        }
+      },
+      "client1": {
+        "images": 1555,
+        "dominant": {
+          "medium": 1555
+        },
+        "objects": {
+          "bicycle": 2205,
+          "bus": 187,
+          "car": 14546,
+          "motorcycle": 394,
+          "person": 9506,
+          "rider": 1011,
+          "train": 92,
+          "truck": 243
+        }
+      },
+      "client2": {
+        "images": 711,
+        "dominant": {
+          "large": 711
+        },
+        "objects": {
+          "bicycle": 567,
+          "bus": 46,
+          "car": 5690,
+          "motorcycle": 149,
+          "person": 2449,
+          "rider": 246,
+          "train": 30,
+          "truck": 105
+        }
+      }
+    },
+    "balanced": {
+      "client0": {
+        "images": 989,
+        "dominant": {
+          "large": 237,
+          "medium": 519,
+          "small": 233
+        },
+        "objects": {
+          "bicycle": 1155,
+          "bus": 131,
+          "car": 8916,
+          "motorcycle": 223,
+          "person": 6120,
+          "rider": 547,
+          "train": 63,
+          "truck": 176
+        }
+      },
+      "client1": {
+        "images": 988,
+        "dominant": {
+          "large": 237,
+          "medium": 518,
+          "small": 233
+        },
+        "objects": {
+          "bicycle": 1274,
+          "bus": 124,
+          "car": 9192,
+          "motorcycle": 271,
+          "person": 6031,
+          "rider": 652,
+          "train": 52,
+          "truck": 141
+        }
+      },
+      "client2": {
+        "images": 988,
+        "dominant": {
+          "large": 237,
+          "medium": 518,
+          "small": 233
+        },
+        "objects": {
+          "bicycle": 1300,
+          "bus": 130,
+          "car": 9047,
+          "motorcycle": 245,
+          "person": 5843,
+          "rider": 608,
+          "train": 56,
+          "truck": 172
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,60 @@
+#!/bin/bash
+#SBATCH --job-name=city_yolov9_300e
+#SBATCH --partition=8gpus
+#SBATCH --nodes=1
+#SBATCH --ntasks-per-node=1
+#SBATCH --gpus-per-node=8
+#SBATCH --cpus-per-task=96
+#SBATCH --time=24:00:00
+#SBATCH --output=logs/%x_%j.out
+#SBATCH --error=logs/%x_%j.err
+
+set -euo pipefail
+
+REPO_ROOT="${REPO_ROOT:-${YOLOV9_REPO}}"
+USE_SIF="${USE_SIF:-1}"
+#SIF="${SIF:-${HOME_ROOT}/yolo9t2_ngc2306_20241226.sif}"
+eval "$(conda shell.bash hook)"
+conda activate yolov9
+EXEC_ENV=""
+
+CONTAINER_CMD="${CONTAINER_CMD:-singularity}"
+BIND_PATHS="${BIND_PATHS:-${HOME_ROOT}:${HOME_ROOT},${WORK_ROOT}:${WORK_ROOT}}"
+SIF_PYDEPS="${SIF_PYDEPS:-${HOME_ROOT}/sif_pydeps}"
+CONDA_SH="${CONDA_SH:-${CONDA_ROOT}/etc/profile.d/conda.sh}"
+CONDA_ENV="${CONDA_ENV:-yolov9}"
+
+export RUN_TAG="${RUN_TAG:-city_yolov9c_300e_b256_8gpu}"
+export EPOCHS="${EPOCHS:-300}"
+export BATCH="${BATCH:-256}"
+export WORKERS="${WORKERS:-8}"
+export IMG_SIZE="${IMG_SIZE:-640}"
+export DEVICE="${DEVICE:-0,1,2,3,4,5,6,7}"
+export NPROC_PER_NODE="${NPROC_PER_NODE:-8}"
+export PRETRAIN="${PRETRAIN:-${REPO_ROOT}/yolov9-c.pt}"
+export DATA="${DATA:-data/city_source_trainval.yaml}"
+export PROJECT="${PROJECT:-runs/city_yolov9_baseline}"
+export NAME="${NAME:-${RUN_TAG}}"
+export WANDB_MODE="${WANDB_MODE:-online}"
+export PYTHONPATH="${SIF_PYDEPS}:${PYTHONPATH:-}"
+export SINGULARITYENV_PYTHONPATH="$PYTHONPATH"
+export APPTAINERENV_PYTHONPATH="$PYTHONPATH"
+
+cd "$REPO_ROOT"
+mkdir -p "$PROJECT"
+
+echo "[Slurm] job=${SLURM_JOB_ID:-manual} host=$(hostname) partition=8gpus nodes=1 gpus=8 cpus=${SLURM_CPUS_PER_TASK:-96}"
+echo "[Slurm] run_tag=${RUN_TAG} batch=${BATCH} epochs=${EPOCHS}"
+
+if [[ "$USE_SIF" == "1" ]]; then
+  srun -N 1 --ntasks=1 --gpus-per-task=8 --cpus-per-task="${SLURM_CPUS_PER_TASK:-96}" \
+    --kill-on-bad-exit=1 \
+    "$CONTAINER_CMD" exec --nv -B "$BIND_PATHS" "$SIF" \
+    bash scripts/run_city_yolov9_baseline_train.sh
+else
+  source "$CONDA_SH"
+  conda activate "$CONDA_ENV"
+  srun -N 1 --ntasks=1 --gpus-per-task=8 --cpus-per-task="${SLURM_CPUS_PER_TASK:-96}" \
+    --kill-on-bad-exit=1 \
+    bash scripts/run_city_yolov9_baseline_train.sh
+fi

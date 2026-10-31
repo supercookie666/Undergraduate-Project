@@ -1,0 +1,10 @@
+experiment,client,images,small_dominant_images,small_dominant_percent,medium_dominant_images,medium_dominant_percent,large_dominant_images,large_dominant_percent,no_object_dominant_images,no_object_dominant_percent
+size,client0,699,699,100.0000,0,0.0000,0,0.0000,0,0.0000
+size,client1,1555,0,0.0000,1555,100.0000,0,0.0000,0,0.0000
+size,client2,711,0,0.0000,0,0.0000,711,100.0000,0,0.0000
+random,client0,434,90,20.7373,234,53.9171,110,25.3456,0,0.0000
+random,client1,1211,306,25.2684,617,50.9496,288,23.7820,0,0.0000
+random,client2,1320,303,22.9545,704,53.3333,313,23.7121,0,0.0000
+balanced,client0,989,233,23.5592,519,52.4772,237,23.9636,0,0.0000
+balanced,client1,988,233,23.5830,518,52.4291,237,23.9879,0,0.0000
+balanced,client2,988,233,23.5830,518,52.4291,237,23.9879,0,0.0000

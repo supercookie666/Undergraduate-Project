@@ -1,0 +1,233 @@
+{
+  "classes": [
+    "person",
+    "car",
+    "truck",
+    "rider",
+    "motorcycle",
+    "bicycle",
+    "bus",
+    "train"
+  ],
+  "city_source_split": {
+    "source": "VOC2007/ImageSets/Main/trainval.txt",
+    "seed": 2026,
+    "train_ratio": 0.8,
+    "val_ratio": 0.2,
+    "train_images": 2372,
+    "val_images": 593
+  },
+  "random_unequal": {
+    "seed": 114160,
+    "alpha": 1.5
+  },
+  "experiments": {
+    "size": {
+      "client0": {
+        "images": 559,
+        "dominant": {
+          "small": 559
+        },
+        "object_size": {
+          "small": 5225,
+          "medium": 4703,
+          "large": 2060
+        },
+        "objects": {
+          "car": 5584,
+          "person": 4815,
+          "bicycle": 742,
+          "rider": 434,
+          "bus": 103,
+          "motorcycle": 158,
+          "train": 43,
+          "truck": 109
+        }
+      },
+      "client1": {
+        "images": 1244,
+        "dominant": {
+          "medium": 1244
+        },
+        "object_size": {
+          "small": 3232,
+          "medium": 13419,
+          "large": 5852
+        },
+        "objects": {
+          "bicycle": 1757,
+          "person": 7685,
+          "car": 11509,
+          "rider": 820,
+          "motorcycle": 320,
+          "train": 63,
+          "truck": 199,
+          "bus": 150
+        }
+      },
+      "client2": {
+        "images": 569,
+        "dominant": {
+          "large": 569
+        },
+        "object_size": {
+          "small": 698,
+          "medium": 2294,
+          "large": 4411
+        },
+        "objects": {
+          "car": 4457,
+          "truck": 85,
+          "person": 2004,
+          "bicycle": 468,
+          "rider": 214,
+          "bus": 33,
+          "motorcycle": 116,
+          "train": 26
+        }
+      }
+    },
+    "random": {
+      "client0": {
+        "images": 1157,
+        "dominant": {
+          "medium": 579,
+          "large": 271,
+          "small": 307
+        },
+        "object_size": {
+          "small": 4633,
+          "medium": 9922,
+          "large": 5957
+        },
+        "objects": {
+          "person": 7081,
+          "car": 10521,
+          "truck": 176,
+          "motorcycle": 311,
+          "bus": 150,
+          "train": 63,
+          "rider": 748,
+          "bicycle": 1462
+        }
+      },
+      "client1": {
+        "images": 519,
+        "dominant": {
+          "medium": 271,
+          "large": 136,
+          "small": 112
+        },
+        "object_size": {
+          "small": 1963,
+          "medium": 4567,
+          "large": 2722
+        },
+        "objects": {
+          "car": 4853,
+          "person": 3167,
+          "motorcycle": 137,
+          "rider": 319,
+          "bicycle": 592,
+          "truck": 88,
+          "train": 43,
+          "bus": 53
+        }
+      },
+      "client2": {
+        "images": 696,
+        "dominant": {
+          "medium": 394,
+          "large": 162,
+          "small": 140
+        },
+        "object_size": {
+          "small": 2559,
+          "medium": 5927,
+          "large": 3644
+        },
+        "objects": {
+          "car": 6176,
+          "person": 4256,
+          "bicycle": 913,
+          "motorcycle": 146,
+          "rider": 401,
+          "bus": 83,
+          "train": 26,
+          "truck": 129
+        }
+      }
+    },
+    "balanced": {
+      "client0": {
+        "images": 792,
+        "dominant": {
+          "small": 187,
+          "medium": 415,
+          "large": 190
+        },
+        "object_size": {
+          "small": 2969,
+          "medium": 6775,
+          "large": 4155
+        },
+        "objects": {
+          "person": 4915,
+          "car": 7031,
+          "bicycle": 967,
+          "rider": 469,
+          "motorcycle": 222,
+          "bus": 103,
+          "truck": 136,
+          "train": 56
+        }
+      },
+      "client1": {
+        "images": 791,
+        "dominant": {
+          "medium": 415,
+          "small": 186,
+          "large": 190
+        },
+        "object_size": {
+          "small": 2900,
+          "medium": 6710,
+          "large": 4026
+        },
+        "objects": {
+          "person": 4591,
+          "motorcycle": 185,
+          "train": 38,
+          "bicycle": 930,
+          "car": 7209,
+          "rider": 466,
+          "bus": 95,
+          "truck": 122
+        }
+      },
+      "client2": {
+        "images": 789,
+        "dominant": {
+          "small": 186,
+          "large": 189,
+          "medium": 414
+        },
+        "object_size": {
+          "small": 3286,
+          "medium": 6931,
+          "large": 4142
+        },
+        "objects": {
+          "car": 7310,
+          "person": 4998,
+          "bicycle": 1070,
+          "rider": 533,
+          "truck": 135,
+          "motorcycle": 187,
+          "train": 38,
+          "bus": 88
+        }
+      }
+    }
+  }
+}

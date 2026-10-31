@@ -1,0 +1,23 @@
+{
+  "files": {
+    "yolov9-size-domain": 491,
+    "yoloe-federated-adaptation": 1380,
+    "yoloe-ovod-forgetting": 3016,
+    "groundingclip-central": 771
+  },
+  "python_parsed": 1492,
+  "shell_checked": 185,
+  "json_parsed": 1728,
+  "algorithm_structure_compared": 1492,
+  "scope": "Static syntax, privacy-pattern, content-hash and non-string AST structure checks; not a GPU training or dependency-installation test.",
+  "findings_count": 0,
+  "research_branch": "codex/yolov9-size-domain",
+  "checks_are_global_release_checks": true,
+  "local_archive_verification": {
+    "branch": "codex/yolov9-size-domain",
+    "recorded_files_verified": 480,
+    "python_files_parsed": 93,
+    "status": "PASS",
+    "scope": "Archive hashes and Python syntax only; no model execution."
+  }
+}

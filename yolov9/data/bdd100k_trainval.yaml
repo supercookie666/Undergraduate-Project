@@ -1,0 +1,4 @@
+train: ${WORK_ROOT}/bdd100k_yolov9/images/train
+val: ${WORK_ROOT}/bdd100k_yolov9/images/val
+nc: 8
+names: ['person', 'car', 'truck', 'rider', 'motorcycle', 'bicycle', 'bus', 'train']

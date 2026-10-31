@@ -1,0 +1,29 @@
+{
+  "dataset_name": "bdd100k",
+  "dataset_root": "${WORK_ROOT}/bdd100k/bdd100k",
+  "split": "train",
+  "split_file": "${WORK_ROOT}/bdd100k/bdd100k/ImageSets/Main/train.txt",
+  "size_mode": "relative",
+  "small_threshold": 0.01,
+  "medium_threshold": 0.05,
+  "dominant_min_ratio": 0.5,
+  "num_requested_images": 36728,
+  "num_valid_images": 36728,
+  "num_missing_xml": 0,
+  "num_parse_errors": 0,
+  "num_total_objects": 508808,
+  "avg_objects_per_image": 13.85340884338924,
+  "median_objects_per_image": 13.0,
+  "small_object_ratio": 0.8209756922060973,
+  "medium_object_ratio": 0.12606916557915757,
+  "large_object_ratio": 0.05295514221474505,
+  "dominant_size_distribution": {
+    "small": 33641,
+    "mixed": 1692,
+    "medium": 860,
+    "large": 401,
+    "no_object": 134
+  },
+  "missing_xml_examples": [],
+  "parse_error_examples": []
+}

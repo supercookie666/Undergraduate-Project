@@ -1,0 +1,22 @@
+{
+  "run_tag": "nano4_h200_50e_b192_8gpu",
+  "run_root": "${YOLOV9_REPO}/fed_c2b_runs/nano4_h200_50e_b192_8gpu",
+  "experiments": {
+    "size": 5,
+    "random": 6,
+    "balanced": 6
+  },
+  "client_epoch_rows": 2550,
+  "client_final_rows": 51,
+  "client_best_rows": 51,
+  "bdd_global_rows": 17,
+  "bdd_per_class_rows": 136,
+  "bdd_log": "c2b_bdd_all_rounds_117376.out",
+  "notes": [
+    "size has 5 aggregated global rounds by design/current completed run.",
+    "random and balanced have 6 aggregated global rounds.",
+    "Client metrics are City validation metrics from each client training results.csv.",
+    "BDD metrics are parsed from c2b_bdd_all_rounds Slurm stdout because this YOLOv9 val script does not write results.csv.",
+    "Model weight files are excluded from this package."
+  ]
+}

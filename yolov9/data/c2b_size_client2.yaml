@@ -1,0 +1,4 @@
+train: ${WORK_ROOT}/c2b_yolov9_feddata/size/client2/images
+val: ${WORK_ROOT}/c2b_yolov9_feddata/city_source/val/images
+nc: 8
+names: ['person', 'car', 'truck', 'rider', 'motorcycle', 'bicycle', 'bus', 'train']

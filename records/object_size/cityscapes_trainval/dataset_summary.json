@@ -1,0 +1,28 @@
+{
+  "dataset_name": "cityscapes",
+  "dataset_root": "${WORK_ROOT}/Cityscapes_dataset/Cityscapes_dataset/VOC2007",
+  "split": "trainval",
+  "split_file": "${WORK_ROOT}/Cityscapes_dataset/Cityscapes_dataset/VOC2007/ImageSets/Main/trainval.txt",
+  "size_mode": "relative",
+  "small_threshold": 0.01,
+  "medium_threshold": 0.05,
+  "dominant_min_ratio": 0.5,
+  "num_requested_images": 2965,
+  "num_valid_images": 2965,
+  "num_missing_xml": 0,
+  "num_parse_errors": 0,
+  "num_total_objects": 52469,
+  "avg_objects_per_image": 17.69612141652614,
+  "median_objects_per_image": 15.0,
+  "small_object_ratio": 0.8327583906687759,
+  "medium_object_ratio": 0.13083916217194916,
+  "large_object_ratio": 0.036402447159275,
+  "dominant_size_distribution": {
+    "small": 2749,
+    "mixed": 110,
+    "medium": 86,
+    "large": 20
+  },
+  "missing_xml_examples": [],
+  "parse_error_examples": []
+}

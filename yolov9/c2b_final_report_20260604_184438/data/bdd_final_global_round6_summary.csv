@@ -1,0 +1,4 @@
+experiment,class,images,instances,precision,recall,mAP50,mAP50_95
+size,all,5258,73043,0.58,0.405,0.4,0.232
+random,all,5258,73043,0.578,0.383,0.396,0.225
+balanced,all,5258,73043,0.58,0.376,0.388,0.224

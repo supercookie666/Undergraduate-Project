@@ -1,0 +1,15 @@
+dataset,measure,bucket,count,total,percent
+city_trainval,image_level_dominant,small,699,2965,23.5750
+city_trainval,image_level_dominant,medium,1555,2965,52.4452
+city_trainval,image_level_dominant,large,711,2965,23.9798
+city_trainval,image_level_dominant,no_object,0,2965,0.0000
+city_trainval,object_bbox_size,small,11434,52469,21.7919
+city_trainval,object_bbox_size,medium,25571,52469,48.7354
+city_trainval,object_bbox_size,large,15464,52469,29.4726
+bdd_val,image_level_dominant,small,3536,5258,67.2499
+bdd_val,image_level_dominant,medium,1251,5258,23.7923
+bdd_val,image_level_dominant,large,446,5258,8.4823
+bdd_val,image_level_dominant,no_object,25,5258,0.4755
+bdd_val,object_bbox_size,small,32382,73043,44.3328
+bdd_val,object_bbox_size,medium,27779,73043,38.0310
+bdd_val,object_bbox_size,large,12882,73043,17.6362
