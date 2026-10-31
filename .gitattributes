@@ -1,4 +1,5 @@
-* text=auto
+* text=auto eol=lf
+*.whl -text
 *.sh text eol=lf
 *.slurm text eol=lf
 *.sb text eol=lf
