@@ -11,13 +11,21 @@
   "algorithm_structure_compared": 1492,
   "scope": "Static syntax, privacy-pattern, content-hash and non-string AST structure checks; not a GPU training or dependency-installation test.",
   "findings_count": 0,
-  "research_branch": "codex/yoloe-ovod-forgetting",
+  "research_branch": "yoloe-ovod-forgetting",
   "checks_are_global_release_checks": true,
   "local_archive_verification": {
-    "branch": "codex/yoloe-ovod-forgetting",
+    "branch": "yoloe-ovod-forgetting",
     "recorded_files_verified": 3001,
     "python_files_parsed": 378,
     "status": "PASS",
     "scope": "Archive hashes and Python syntax only; no model execution."
+  },
+  "documentation_validation": {
+    "date": "2026-11-01",
+    "relative_links_checked": 17,
+    "bash_examples_syntax_checked": 6,
+    "privacy_patterns": "PASS",
+    "training_examples_executed": false,
+    "owner_edits_preserved": true
   }
 }
