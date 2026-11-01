@@ -1,5 +1,5 @@
 {
-  "research_branch": "codex/groundingclip-central",
+  "research_branch": "groundingclip-central",
   "scope": "groundingclip-central",
   "files": [
     {
@@ -6089,6 +6089,6 @@
     "GroundingCLIP_reported": "55f2ab0"
   },
   "validation_scope": "Static publication checks only; no training rerun. Original research records are historical evidence, not a fresh reproducibility certification.",
-  "readme_status": "Deferred by repository owner",
+  "readme_status": "Available: README.md; owner edits retained; source hashes unchanged",
   "privacy_changes": "Private user/storage prefixes are configurable variables; literal credentials and personal identifiers are redacted; Slurm allocation/email directives are removed; notebook outputs are stripped. Public third-party attribution is retained."
 }
