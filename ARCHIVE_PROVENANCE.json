@@ -34,7 +34,7 @@
     }
   ],
   "attribution": "Upstream code and public copyright notices are not claimed as original student contributions. Existing licenses are preserved; this archive does not impose a new blanket license on the laboratory fork.",
-  "readmes": "New branch READMEs are deferred by the owner. Existing upstream/historical documents may describe obsolete recipes; refer to experiment-specific configurations and manifests.",
+  "readmes": "Owner-edited root README is the guide; PROJECT_OVERVIEW.md replaces the removed main overview. Nested original documentation remains historical.",
   "runtime": "Source config/paths.example.sh before invoking scripts. scripts/submit_job.sh forwards user-supplied Slurm allocation. Storage and environment paths are examples, not installed dependencies.",
   "excluded_artifacts": [
     "training images",

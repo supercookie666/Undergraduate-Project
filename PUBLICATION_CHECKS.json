@@ -11,13 +11,21 @@
   "algorithm_structure_compared": 1492,
   "scope": "Static syntax, privacy-pattern, content-hash and non-string AST structure checks; not a GPU training or dependency-installation test.",
   "findings_count": 0,
-  "research_branch": "codex/yoloe-federated-adaptation",
+  "research_branch": "yoloe-federated-adaptation",
   "checks_are_global_release_checks": true,
   "local_archive_verification": {
-    "branch": "codex/yoloe-federated-adaptation",
+    "branch": "yoloe-federated-adaptation",
     "recorded_files_verified": 1369,
     "python_files_parsed": 319,
     "status": "PASS",
     "scope": "Archive hashes and Python syntax only; no model execution."
+  },
+  "documentation_validation": {
+    "date": "2026-11-01",
+    "relative_links_checked": 13,
+    "bash_examples_syntax_checked": 5,
+    "privacy_patterns": "PASS",
+    "training_examples_executed": false,
+    "owner_edits_preserved": true
   }
 }
